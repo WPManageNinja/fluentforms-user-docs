@@ -9,6 +9,47 @@ Stay updated with the latest improvements, new features, bug fixes, and performa
 
 <ChangelogFilter />
 
+## Fluent Forms v6.2.18
+
+_Released on December 2, 2026_
+
+::: code-group
+
+```markdown [✨ Newly Added]
+• Added a fluentform_form_submitted DOM event for conversion tracking
+• Added FluentHub MCP access for Fluent Forms managers, limited to the tools they may use
+• Added a FluentHub connection card to the MCP settings screen
+```
+
+```markdown [⚡ Improvements]
+• Improved MCP connection names so one AI app can connect to several sites
+• Improved Install FluentHub to say why an automatic install failed
+```
+
+```markdown [🐞 Bug fixes]
+• Fixed a subscription plan with both a trial and a signup fee charging the fee; the trial now wins, as in the editor
+• Fixed Stripe manual-capture payments running success actions before capture
+• Fixed site-cloning tools failing on the dashboard stats cache
+• Fixed bulk resend using the first entry's page for every entry
+• Fixed AI-generated fields missing default settings
+```
+
+```markdown [🔒 Security]
+• Improved migrator security so entries import only into the migrated form, for users with entry access
+• Improved entry security when changing an entry's user
+• Improved {embed_post.*} SmartCode security for revisions, internal post types and password-protected pages
+• Improved entry navigation security
+• Improved form block security
+• Improved receipt-link security
+• Improved payment and subscription security
+• Improved SmartCode security in confirmation messages, links and attributes
+• Improved {user.*}, {embed_post.*} and {cookie.*} SmartCode security
+• Improved security of submitted values in shortcodes, redirects and email recipients
+• Improved entry-view security for rich text submissions
+```
+
+:::
+
 ## Fluent Forms v6.2.17
 
 _Released on November 2, 2026_
