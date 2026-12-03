@@ -1,15 +1,13 @@
 ---
-description: "Fluent Forms now integrates Mautic, making Email Marketing easier for users. This article will guide you through the integration process of Mautic with…"
+description: "Connect Mautic with Fluent Forms to send form submissions to your Mautic contacts automatically and run email marketing and automation from every entry."
 ---
 
 # Mautic Integration
 
-[Fluent Forms](https://fluentforms.com/) integrates with **Mautic** to make **Email Marketing** easier. This guide walks you through connecting **Mautic** with **Fluent** **Forms**.
-
-## Mautic with Fluent Forms
+Integrating **Mautic** with **Fluent Forms** lets you send form submissions straight to your **Mautic** contacts, so you can run email marketing and automation without adding anyone by hand. This article will guide you through connecting **Mautic** with **Fluent Forms** on your **WordPress Site**.
 
 > [!Note]
-> The Mautic integration is a separate add-on that you install below. It needs the **Fluent Forms** plugin. Pro-only features, such as the **Phone** field and **Conditional Logic**, also need **Fluent Forms Pro**.
+> The Mautic integration is a separate add-on that you install below. It needs the **Fluent Forms** plugin. Pro-only features, such as the **Phone** field and **Conditional Logic**, also need **Fluent Forms Pro**. See [Upgrade to Fluent Forms Pro Add-on](/upgrade-to-pro-add-on).
 
 ## Install and Activate the Mautic Integration Add-on
 
@@ -24,14 +22,14 @@ description: "Fluent Forms now integrates Mautic, making Email Marketing easier 
 
 ## Enable Mautic Integration
 
-In your **Fluent Forms Dashboard**, go to **Integrations**, search for **Mautic**, and click the **Toggle** button to enable the **Mautic** **Integration** module. Then click the **Settings Icon** to open the settings.
+In your **Fluent Forms Dashboard**, go to **Integrations**, search for **Mautic**, and turn on the **Toggle** to enable the **Mautic** integration module. Then click the **Manage** button to open the settings.
 
 ![Enabled Mautic Integrationmodule](/images/integrations/email-marketing/mautic-integration/3.-Enabled-Mautic-IntegrationModule-scaled.webp)
 
-Under **Mautic Settings**, enter the required credentials: **Mautic Account URL**, **Client ID**, and **Client Secret**. Then click **Save**.
+On the **Mautic Settings** page, you will be asked for your **Your Mautic API URL**, **Mautic Client ID**, and **Mautic Client Secret**. Once you have them, enter them and click **Save**.
 
 > [!Tip]
-> Follow the **To Authentic Mautic you have to enable your API first** instructions to get your credentials. Copy the URL shown in the screenshot.
+> Follow the **To Authenticate Mautic you have to enable your API first** instructions to get your credentials. Copy the **app redirect url** shown in the instructions.
 
 ![Copy Mautic URL](/images/integrations/email-marketing/mautic-integration/4.-Copy-Mautic-URL-scaled.webp)
 
