@@ -6,7 +6,11 @@ description: "Fluent Forms ships a built-in MCP server that connects your forms 
 
 Fluent Forms ships with a built-in **MCP (Model Context Protocol)** server that connects your forms to AI clients like **Claude Code, Claude Desktop, Cursor, and Codex**. Once it's set up, your AI assistant can look up a form, read entries, check submission trends, or update a notification as part of an ordinary conversation. No third-party proxy, no extra service to host, and no API keys to manage outside WordPress.
 
-Think of MCP as a bridge between your AI client and Fluent Forms. Instead of you opening the admin and clicking around, the AI calls the same actions you would, but through a secure, authenticated endpoint. You stay in control: every request runs as the WordPress user whose **application password** you generate, with exactly that user's Fluent Forms access and form scope, so an agent can never reach a form its user cannot. Tools that change data run a preview-then-confirm step before they write, and you can revoke access at any time.
+Think of MCP as a bridge between your AI client and Fluent Forms. Instead of you opening the admin and clicking around, the AI calls the same actions you would, but through a secure, authenticated endpoint. 
+
+You can connect in two ways: with **one URL** from **FluentHub**, where you sign in with your WordPress account and have no password to copy, or with a **WordPress application password**. 
+
+Either way, every request runs as a WordPress user, with exactly that user's Fluent Forms access and form scope, so an agent can never reach a form its user cannot. Tools that change data run a preview-then-confirm step before they write, and you can revoke access at any time.
 
 > [!Note]
 > Fluent Forms ships the AI agent tools, but they only become available once the companion **FluentHub** plugin is installed and active. [Step 2](#step-2-install-fluenthub) covers the install.
@@ -31,6 +35,8 @@ Fluent Forms exposes its MCP tools through a small companion plugin called **Flu
 
 Click **Install FluentHub**. WordPress installs and activates the plugin in the background, then the page refreshes into the connected state and the endpoint fields become available.
 
+If the automatic install fails, the page tells you why, for example that the plugin package could not be installed. Automatic install also needs a Fluent Pro plugin. If you don't have one, the page asks you to install FluentHub manually, as described in the note below, and then reload the page.
+
 > [!Note]
 > Prefer to install it yourself? Download FluentHub directly from [https://static.wpmanageninja.com/fluent-toolkit.zip](https://static.wpmanageninja.com/fluent-toolkit.zip), then upload the ZIP via **Plugins → Add New → Upload Plugin** and activate it. Come back to this page afterwards and the endpoint fields appear.
 
@@ -40,7 +46,7 @@ Once the toggle is on, the page shows the details you'll want to keep handy:
 
 | Field | What it shows |
 | --- | --- |
-| **Tools available** | The number of MCP tools exposed, shown next to the toggle (for example, `20 tools available`). |
+| **Tools available** | The number of MCP tools exposed, shown next to the toggle (for example, `23 tools available`). |
 | **Available tools** | The full grid of tool names, each tagged **Read** or **Write** so you can see at a glance what an agent can change. |
 | **Endpoint URL** | The address your AI client connects to, usually `https://your-site.com/wp-json/fluentform/mcp`. Click **Copy** to grab it in one click. |
 
@@ -49,9 +55,103 @@ If the tool count shows `0`, the toggle in Step 1 likely isn't on yet, or Fluent
 > [!Note]
 > The MCP tools are also registered with the **WordPress Abilities REST API**. Any client that reads abilities from WordPress can discover and run them, and every request still runs with the permissions of the authenticated WordPress user.
 
-## Step 4: Generate a WordPress application password
+## Step 4: Connect with one URL (recommended)
 
-AI clients sign in using a **WordPress application password**. This is a feature built directly into WordPress 5.6 and later, so you don't need any extra plugin to use it. Each application gets its own password, which means you can revoke a single AI client without affecting your main login or any of your other tools.
+**FluentHub sign-in** gives your AI app one URL for your site. You sign in with your WordPress account, so there is no password to copy. The same URL also gives the app your other Fluent plugins that have MCP switched on.
+
+On the **MCP for AI Agents** page, scroll to the **Status** section. The **FluentHub sign-in** row shows **On** or **Off**, with the line "One URL for all your Fluent plugins, with no password to copy."
+
+![MCP for AI Agents page with the Status section showing FluentHub sign-in set to Off](/images/modules/mcp-for-ai-agents/mcp-settings-fluenthub-sign-in-off.webp)
+
+### Turn on FluentHub sign-in
+
+Scroll down to the **Connect a client** card. If it says **Connect with one URL** and the FluentHub MCP server is off, a site administrator needs to turn it on first.
+
+1. Click **Turn on FluentHub sign-in**.
+2. Read the confirmation. It explains that every Fluent plugin with MCP switched on becomes reachable through one URL. A site administrator reaches all of them. Anyone else reaches only the plugins that give them access.
+3. Confirm. The card switches to **On**.
+
+![Connect a client card with an arrow pointing at the Turn on FluentHub sign-in button](/images/modules/mcp-for-ai-agents/turn-on-fluenthub-sign-in.webp)
+
+> [!Note]
+> Only a site administrator can turn FluentHub sign-in on. To turn it off again, click **Open FluentHub** and use its MCP settings.
+
+### Connect a client
+
+Once the card is **On**, it shows a button for each AI app: **Claude**, **Claude Code**, **Codex**, **GitHub Copilot**, **Cursor**, and **Generic**. Pick yours, and the card shows a one-line instruction and the snippet or URL to use.
+
+1. Pick your AI app from the list on the card.
+2. Click **Copy snippet**.
+3. Add it to your AI app and sign in with your WordPress account when the app asks.
+
+![Connect a client card with the Claude button selected and an arrow pointing at the Copy snippet button](/images/modules/mcp-for-ai-agents/connect-a-client-claude-copy-snippet.webp)
+
+> [!Tip]
+> Site administrators can connect and reach every tool. Fluent Forms managers can connect too, and reach only the tools their permissions allow, on the forms they are given. A manager does not need an application password.
+
+#### Connect Claude
+
+Open **Settings → Connectors** in Claude, add a custom connector, and paste the URL you copied. Claude asks you to sign in with WordPress.
+
+#### Connect Claude Code
+
+Select the **Claude Code** button. The card shows a command that starts with `claude mcp add --transport http`, followed by the connection name and your site's URL. Click **Copy snippet**.
+
+![Connect a client card with Claude Code selected, showing the claude mcp add command](/images/modules/mcp-for-ai-agents/connect-a-client-claude-code-snippet.webp)
+
+Paste the command into your terminal and press Enter. Claude Code confirms that the HTTP MCP server was added to your local config.
+
+![Terminal showing Claude Code confirming the MCP server was added](/images/modules/mcp-for-ai-agents/claude-code-one-url-added.webp)
+
+Then run `/mcp` in Claude Code, pick the connection you just added, and sign in with your WordPress account.
+
+#### Connect Cursor
+
+Select the **Cursor** button. The card shows a JSON snippet with your site's URL. Click **Copy snippet**.
+
+![Connect a client card with Cursor selected, showing the JSON snippet and an arrow pointing at the Copy snippet button](/images/modules/mcp-for-ai-agents/connect-a-client-cursor-snippet.webp)
+
+1. In Cursor, open **Cursor Settings**, go to the **Customize** tab, and select **MCPs**.
+2. Click **New MCP Server**. Cursor opens its `mcp.json` file.
+
+![Cursor Customize tab with MCPs selected and an arrow pointing at New MCP Server](/images/modules/mcp-for-ai-agents/cursor-new-mcp-server.webp)
+
+3. Paste the snippet into `mcp.json` and save the file. Cursor then asks you to sign in with your WordPress account.
+
+![Cursor mcp.json file with the fluent-form server and URL pasted in](/images/modules/mcp-for-ai-agents/cursor-mcp-json.webp)
+
+#### Connect Codex, GitHub Copilot, or other apps
+
+Select **Codex**, **GitHub Copilot**, or **Generic**. The card shows the exact command or URL for that app, so follow the line above the snippet.
+
+### Manage your connections
+
+Click **Manage connections in FluentHub** (or **Manage your connected apps** if you are not an administrator) to see and remove the apps connected to your site.
+
+FluentHub opens on its **MCP** tab. At the top, the **FluentHub MCP server** toggle controls access for every Fluent plugin. Under **Plugins**, each Fluent plugin has its own toggle and shows how many actions it offers. Turn **FluentForm** on here so your AI apps can use Fluent Forms.
+
+![FluentHub MCP tab showing the FluentHub MCP server toggle and the Plugins list with FluentForm turned on](/images/modules/mcp-for-ai-agents/fluenthub-mcp-manage-connections.webp)
+
+> [!Note]
+> If your site doesn't use HTTPS, FluentHub shows a warning. Most AI apps refuse to sign in over plain HTTP, except on localhost.
+
+### If something is missing
+
+The card tells you why. It may say:
+
+- **Your account has no access to this plugin's AI tools.**
+- **The FluentHub MCP server is off. A site administrator can turn it on.**
+- **FluentHub needs a newer MCP adapter for it.**
+- **Fluent Forms is switched off in the FluentHub MCP server.**
+- **Sign-in needs pretty permalinks.** Change them in **Settings → Permalinks**.
+- **Sign-in needs application passwords**, which are switched off on this site. They need HTTPS, and a security plugin can turn them off.
+- **Sign-in is switched off in FluentHub.**
+
+Prefer a password? Click **Use an application password instead** on the card and follow the next steps. Click **Hide the application password method** to tuck it away again.
+
+## Step 5: Or generate a WordPress application password
+
+If you don't use FluentHub sign-in, AI clients sign in using a **WordPress application password**. This is a feature built directly into WordPress 5.6 and later, so you don't need any extra plugin to use it. Each application gets its own password, so you can revoke a single AI client without affecting your main login or any of your other tools.
 
 The MCP settings page links straight to the right screen: click **Create application password** just under the **Endpoint URL** field.
 
@@ -67,13 +167,13 @@ WordPress generates a one-time password formatted like `xxxx xxxx xxxx xxxx xxxx
 
 ![WordPress profile page showing the newly generated application password with the Copy button](/images/modules/mcp-for-ai-agents/wp-application-password-generated.png)
 
-## Step 5: Connect your AI client
+## Step 6: Connect your AI client with the application password
 
-Back on **MCP for AI Agents**, scroll to the connection fields. Fluent Forms encodes your credentials and pre-fills a ready-to-paste snippet for the AI client you pick.
+Back on **MCP for AI Agents**, click **Use an application password instead** on the **Connect a client** card to show the connection fields. Fluent Forms encodes your credentials and pre-fills a ready-to-paste snippet for the AI client you pick.
 
 1. In the **WordPress username** field, type the username you generated the password for.
 2. Paste the **Application password** (with or without spaces, both work) into the password field.
-3. Pick the tab matching your AI client: **Claude Code**, **Claude Desktop**, **Cursor**, **Codex**, or **Other / curl**.
+3. Pick the tab matching your AI client: **Claude Code**, **Claude Desktop**, **Cursor**, **Codex**, or **Generic**.
 4. Click **Copy snippet**.
 
 ![MCP settings page with the username and application password filled in and an arrow pointing at the Copy snippet button](/images/modules/mcp-for-ai-agents/connect-client-copy-snippet.png)
@@ -91,7 +191,7 @@ Some clients need **Node.js** (which includes `npx`) on your computer:
 | --- | --- |
 | **Claude Code** | Yes — the client itself installs through npm. |
 | **Claude Desktop** | Yes — it reaches your site through a small `npx` helper. |
-| **Codex** | Yes, if your snippet starts with `npx`. |
+| **Codex** | No — you add the URL and header in its settings. |
 | **Cursor** | No — it connects to the URL directly. |
 
 To check whether you already have it, open Terminal (macOS) or Command Prompt (Windows) and run:
@@ -114,17 +214,20 @@ Here's the full Claude Code flow as a worked example. The same idea applies to t
 ```
 claude mcp add \
   --transport http \
-  fluentform https://your-site.com/wp-json/fluentform/mcp \
+  ff-your-site-com https://your-site.com/wp-json/fluentform/mcp \
   --header "Authorization: Basic <encoded-credentials>"
 ```
 
 **2. Run it in your terminal.** Paste the snippet into the terminal where Claude Code is installed and press Enter.
 
-**3. Check the confirmation.** Claude Code confirms that the `fluentform` MCP server was added to your local config, pointed at your endpoint with the Basic auth header:
+**3. Check the confirmation.** Claude Code confirms that the `ff-your-site-com` MCP server was added to your local config, pointed at your endpoint with the Basic auth header:
 
-![Claude Code terminal confirming the fluentform MCP server was added to the local config](/images/modules/mcp-for-ai-agents/claude-code-terminal-confirm.png)
+![Claude Code terminal confirming the MCP server was added to the local config](/images/modules/mcp-for-ai-agents/claude-code-terminal-confirm.png)
 
-You can verify the connection anytime by running `claude mcp list` or `claude mcp get fluentform`.
+You can verify the connection anytime by running `claude mcp list` or `claude mcp get ff-your-site-com`.
+
+> [!Note]
+> The connection name starts with `ff-` and carries your site address, for example `ff-example-com`. This lets one AI app connect to several sites, because an app refuses two connections with the same name. Use the exact name your snippet shows.
 
 ### Connecting Claude Desktop
 
@@ -137,12 +240,12 @@ Claude Desktop reads its MCP servers from a configuration file, and it will open
 
 ### Connecting Cursor
 
-1. In Cursor, open the command palette and search for **Cursor Settings**, then go to **Tools & MCPs** in the left sidebar.
-2. Under **Installed MCP Servers**, click **New MCP Server**. Cursor opens an editor for the `mcp.json` config file.
+1. In Cursor, open **Cursor Settings**, go to the **Customize** tab, and select **MCPs**.
+2. Click **New MCP Server**. Cursor opens an editor for the `mcp.json` config file, as shown in [Step 4](#connect-cursor).
 3. Paste the snippet from the **Cursor** tab in Fluent Forms.
-4. Save `mcp.json` and reload Cursor. Open **Tools & MCPs** again and you'll see the Fluent Forms server listed with all its available tools underneath.
+4. Save `mcp.json` and reload Cursor. Open **MCPs** again and you'll see the Fluent Forms server listed with its available tools.
 
-## Step 6: Verify it's working
+## Step 7: Verify it's working
 
 Open your AI client and ask it something only Fluent Forms would know. For example:
 
@@ -152,7 +255,7 @@ The agent calls your endpoint, fetches the data, and replies with your actual fo
 
 ## What your AI agent can actually do
 
-Once connected, your AI client gets access to **20 Fluent Forms tools**. You don't call these by name. The AI picks the right tool based on what you ask in plain language. Here's an overview of what's available, grouped by area.
+Once connected, your AI client gets access to **23 Fluent Forms tools**. You don't call these by name. The AI picks the right tool based on what you ask in plain language. Here's an overview of what's available, grouped by area.
 
 ### Forms
 
@@ -192,6 +295,9 @@ Tools for the numbers behind your forms, matching the [Reports Dashboard](/repor
 - **Get Submissions Trend** (Read) — Shows how submissions changed over a period of time.
 - **Get Payment Summary** (Read) — Summarizes payments collected through a form, the same data you see in [Payment Reports](/payment-reports).
 - **Get Submissions Report** (Read) — Builds a broader breakdown across entries, similar to [Submission Reports](/submission-reports).
+- **Get Completion Rate** (Read) — Shows how many people who start a form go on to submit it.
+- **Get Revenue Analysis** (Read) — Breaks down the revenue a form collects.
+- **Get Subscription Report** (Read) — Summarizes the subscriptions created through a form.
 
 **Example prompts:**
 
@@ -241,9 +347,10 @@ Each field's label and help message are used to describe it to the browser, so c
 
 ## Security and revoking access
 
-Application passwords are scoped to a single connection, so revoking one only disconnects that AI client. Your main WordPress login and any other connected apps stay untouched.
+With FluentHub sign-in, you manage connected apps through **Manage connections in FluentHub**. Application passwords are scoped to a single connection, so revoking one only disconnects that AI client. Your main WordPress login and any other connected apps stay untouched.
 
-- **Revoke an MCP connection**: go to **Users → Profile → Application Passwords**, find the row by name, and click **Revoke**.
+- **Revoke a FluentHub connection**: click **Manage connections in FluentHub** on the card and remove the app.
+- **Revoke an application password connection**: go to **Users → Profile → Application Passwords**, find the row by name, and click **Revoke**.
 - **Disable MCP entirely**: turn off the **Enable MCP Server** toggle on the settings page. The endpoint stops responding to MCP requests immediately.
 - **Rotate credentials**: revoke the old password, generate a fresh one, then re-copy the snippet from the settings page and paste it back into your AI client.
 - **Writes stay under review**: every tool tagged **Write** runs a preview-then-confirm step, so an agent can't change a form or an entry without your confirmation.
@@ -255,6 +362,8 @@ Application passwords are scoped to a single connection, so revoking one only di
 
 - **Tools available shows 0.** Make sure the **Enable MCP Server** toggle is on and FluentHub is active. The count refreshes the moment the adapter reconnects.
 - **The Install FluentHub notice is still showing after installing.** Hard-refresh the settings page. If it persists, go to **Plugins** and confirm **FluentHub** is both installed and **Active**.
+- **The FluentHub sign-in card is missing or says it isn't available.** Make sure FluentHub is active, then read the reason the card shows. It is usually pretty permalinks, application passwords turned off, or the FluentHub MCP server being off.
+- **The Install FluentHub button shows an error.** Read the reason in the message. If automatic install isn't available, download FluentHub, upload it via **Plugins → Add New → Upload Plugin**, activate it, and reload the page.
 - **"Unauthorized" error in the AI client.** The username or application password is wrong. Generate a new password, copy it immediately, paste it back into the settings page, then re-copy the snippet into your client.
 - **Fluent Forms tools not appearing in the AI client.** Restart the client fully after running the connect command or saving the config file. Closing the window usually isn't enough — quit Claude Desktop from the menu bar or system tray and reopen it.
 - **Claude Desktop or Codex shows a "server failed to start" error.** Node.js is probably missing. Run `node -v` in your terminal; if you get "command not found", install the LTS release from [nodejs.org](https://nodejs.org) and restart the client.
