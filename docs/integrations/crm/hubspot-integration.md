@@ -1,5 +1,5 @@
 ---
-description: "Fluent Forms integrates with HubSpot so form submissions can create or update HubSpot contacts and add them to your lists automatically."
+description: "Integrate HubSpot with Fluent Forms to create or update HubSpot contacts from form submissions and add them to your lists automatically."
 ---
 
 # HubSpot Integration
@@ -125,6 +125,8 @@ In the form's **Configuration** page, go to **Integrations & Add-ons** → **Int
 Click **Save**.
 
 ![Configure HubSpot integration feed](/images/integrations/crm/hubspot-integration/hubspot-feed.webp)
+
+![HubSpot integration feed, other fields, conditional logic, and update options](/images/integrations/crm/hubspot-integration/hubspot-feed-02.webp)
 
 After saving, your HubSpot feed appears in the integrations list. Edit it with the **Settings** icon, delete it with the **Trash** icon, or toggle it on or off as needed.
 
