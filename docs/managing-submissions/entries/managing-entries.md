@@ -1,5 +1,5 @@
 ---
-description: "Fluent Forms allows you to track, view, and manage all your form submissions without opening each form individually."
+description: "Fluent Forms allows you to track, view, filter, and export all your form submissions from one Entries dashboard without opening each form individually."
 ---
 
 # Managing Entries
