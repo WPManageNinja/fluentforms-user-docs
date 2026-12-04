@@ -1,5 +1,5 @@
 ---
-description: "FluentCRM is a popular self-hosted CRM plugin for WordPress, designed to help small businesses manage their subscribers effectively."
+description: "Integrate FluentCRM with Fluent Forms to grow your subscriber list through form submissions and trigger automation funnels from every user action."
 ---
 
 # FluentCRM Integration
@@ -64,15 +64,15 @@ In the **Fluent CRM** Navbar, go to **Automation** and click **+ New Automation*
 
 The **Fluent Forms triggers** for an automation funnel appear under the **Fluent** **Form** plugin categories in the left sidebar:
 
-- Subscription Cancelled (Fluent Form)
-- Subscription Payment Received
-- New Form Submission
+- New Form Submission (Fluent Forms)
+- Subscription Payment Received (Fluent Forms)
+- Subscription Canceled (Fluent Forms)
 
 After you select a **Trigger**, click **Continue** and enter a **Title** in the **Internal Label** field so you can find the automation funnel later.
 
 ![Automation Funnels FluentCRM](/images/integrations/crm/fluentcrm-integration/Automation-Funnels-FluentCRM-04-08-2025_01_17_PM-scaled.webp)
 
-### Subscription Cancelled (Fluent Form) Automation
+### Subscription Canceled (Fluent Forms) Automation
 
 This trigger starts the automation when a subscription is canceled. After you select it, a tab opens on the right-hand side with the trigger options.
 
