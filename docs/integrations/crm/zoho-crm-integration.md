@@ -1,5 +1,5 @@
 ---
-description: "Zoho CRM is an online Sales CRM software that manages your sales, marketing, and support in one CRM platform."
+description: "Integrate Zoho CRM with Fluent Forms to send form submissions to your Zoho CRM modules, such as Leads and Contacts, automatically."
 ---
 
 # Zoho CRM Integration
@@ -23,7 +23,7 @@ Once you enable ZohoCRM, Fluent Forms asks for the **Account URL, Zoho CRM Clien
 
 If you don’t have an account or a registered application, click[ **Zoho Developer Console**](https://api-console.zoho.com/) to register your application.
 
-![Fdsgdh Fluent Forms](/images/integrations/crm/zoho-crm-integration/fdsgdh.webp)
+![Zoho CRM Settings page in Fluent Forms](/images/integrations/crm/zoho-crm-integration/fdsgdh.webp)
 
 ## Get the Zoho CRM Credentials
 
