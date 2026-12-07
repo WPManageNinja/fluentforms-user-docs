@@ -1,5 +1,5 @@
 ---
-description: "Fluent Forms integrates with Drip, a robust e-commerce CRM (ECRM) designed for personalized customer engagement."
+description: "Integrate Drip with Fluent Forms to automatically add the customer information from your form submissions to your Drip list."
 ---
 
 # Drip Integration
@@ -67,6 +67,8 @@ On the form's **Configuration** page, go to **Integrations & Add-ons** → **Int
 
 ### Configure Drip Integration Feed
 
+![Drip integration feed name and field mapping](/images/integrations/crm/drip-integration/add-new-configuration-08-1.webp)
+
 - **Feed Name:** Enter a name for your Drip integration feed.
 - **Map Fields:** Link your **Drip Fields** with the **Form Fields**. Use the **Shortcode Arrow** to select the **value** for each field.
 - **Other Fields:** Map extra preset **Drip fields** (such as address, city, state, ZIP code, country, and phone) with the **Form Fields**. Use the **Shortcode Arrow** to select the **value** for each field. Click the **Plus Icon** to add more fields.
@@ -79,7 +81,7 @@ On the form's **Configuration** page, go to **Integrations & Add-ons** → **Int
 
 Click **Save** when the setup is done. Drip is now connected to this form.
 
-![Add Configuration Drip Integration](/images/integrations/crm/drip-integration/add-new-configuration-08-1.webp)
+![Add Configuration Drip Integration](/images/integrations/crm/drip-integration/add-new-configuration-08-2.webp)
 
 The feed now appears in the list. Click the **Settings Icon** to modify it or the **Trash Icon** to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
 
