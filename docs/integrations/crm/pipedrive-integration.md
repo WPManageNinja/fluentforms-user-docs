@@ -1,5 +1,5 @@
 ---
-description: "Pipedrive is a deal-driven CRM solution designed to manage the entire sales process effectively."
+description: "Integrate Pipedrive with Fluent Forms to send form submissions to your Pipedrive account automatically and streamline your lead management process."
 ---
 
 # Pipedrive Integration
@@ -37,7 +37,7 @@ Once you enable Pipedrive, Fluent Forms asks for the **Pipedrive API Token** of 
 
 1. Return to the **Pipedrive Settings** page. To open it, go to **Integrations** in the top bar and click **Manage** next to the module.
 2. Paste the **API Token** you copied.
-3. Click **Verify Pipedrive API Token** to activate the **Pipedrive Integration** module.
+3. Click **Save** to activate the **Pipedrive Integration** module.
 
 ![Paste Pipedrive API Token](/images/integrations/crm/pipedrive-integration/paste-pipedrive-api-token-04-scaled.webp)
 
@@ -63,11 +63,14 @@ On the form's **Configuration** page, go to **Integrations & Add-ons** → **Int
 - **Feed Name:** Enter a name for your Pipedrive integration feed.
 - **Services:** Select the **Pipedrive** service you want to map to: **Person**, **Leads**, **Organization**, **Deal**, **Activity**, etc. Click the **Dropdown Arrow** to add mapping values.
 
+![Add Integration Feed Pipedrive Integration](/images/integrations/crm/pipedrive-integration/add-new-integration-feed-08-scaled.webp)
+
 When you map a **Person**, you can also set **Email**, **Phone**, and **Marketing Status** (**No consent**, **Unsubscribed**, **Subscribed**, or **Archived**). **Email** is required when the marketing status is anything other than **No consent**. Pipedrive uses **No consent** if you leave the status empty.
 
 Link your **Pipedrive Fields** with the **Form Fields**. Use the **Shortcode Arrow** to select the **value** for each field.
 
-![Add Integration Feed Pipedrive Integration](/images/integrations/crm/pipedrive-integration/add-new-integration-feed-08-scaled.webp)
+
+![Pipedrive Leads service fields](/images/integrations/crm/pipedrive-integration/add-new-integration-feed-08b-scaled.webp)
 
 - **Conditional Logic:** Turn on **Enable Conditional Logic** to run the integration only when your submission values match the conditions you set. See [Set up Forms with Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic).
 - **Status:** Enable this option to activate the feed.
@@ -85,3 +88,7 @@ The feed now appears in the list. Click the **Settings Icon** to modify it or th
 You can see the form submissions that add Pipedrive contacts in the **Entries** section of the form. Learn more about [managing entries in Fluent Forms](/managing-entries).
 
 ![Preview Entries Pipedrive Integration](/images/integrations/crm/pipedrive-integration/preview-entries-11-scaled.webp)
+
+In Pipedrive, the new leads appear in the **Leads Inbox** under **Leads**.
+
+![New leads in the Pipedrive Leads Inbox](/images/integrations/crm/pipedrive-integration/pipedrive-leads-inbox.webp)
