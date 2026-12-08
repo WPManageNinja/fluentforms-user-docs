@@ -13,7 +13,7 @@ The OnePageCRM integration sends your form submissions to OnePageCRM so you can 
 
 Go to **Integrations** in the Fluent Forms Navbar, search for **OnePageCRM**, and find the **OnePageCRM integration module**.
 
-Turn on the **Toggle** to enable the **OnePageCRM** module, then click **Manage** on the right side.
+Turn on the **Toggle** to enable the **OnePageCRM** module, then click **Connect** on the right side.
 
 ![Enable OnePageCRM](/images/integrations/crm/onepagecrm-integration/enable-onepagecrm-01-scaled.webp)
 
@@ -31,11 +31,11 @@ Once you enable OnePageCRM, Fluent Forms asks for the **OnePageCrm User ID** and
 
 ![Apps And Integration](/images/integrations/crm/onepagecrm-integration/apps-and-integration-03-scaled.webp)
 
-3. Scroll down and select **API**.
+3. Scroll down to **Developer and Automation** and click **API**.
 
 ![API Fluent Forms](/images/integrations/crm/onepagecrm-integration/Api-04-scaled.webp)
 
-4. Copy the **User ID** and **API Key** from the Configuration section.
+4. Open the **Configuration** tab and copy the **User ID** and **API Key**.
 
 ![User ID And API Key](/images/integrations/crm/onepagecrm-integration/user-id-and-api-key-05-1-scaled.webp)
 
@@ -66,6 +66,10 @@ On the form's **Configuration** page, go to **Integrations & Add-ons** → **Int
 
 ## Configure OnePageCRM Integration Feed
 
+Set up the feed with these options. Pick the service from the **OnePageCRM Services** dropdown.
+
+![Select OnePageCRM Service](/images/integrations/crm/onepagecrm-integration/select-onepagecrm-service.webp)
+
 - **Feed Name:** Enter a name for your OnePageCRM integration feed.
 - **OnePageCRM Services:** Select the service you want to map to: **Contact**, **Deal**, **Predefined Item**, **Note**, or **Action**. For example, select **Contact**, then map the fields with OnePageCRM. Click the **Dropdown Arrow** to add mapping values.
 - **Conditional Logic:** Turn on **Enable Conditional Logic** to run the integration only when your submission values match the conditions you set. See [Set up Forms with Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic).
@@ -75,7 +79,7 @@ Click **Save** to save the integration feed.
 
 ![Add OnePageCRM Integration Feed](/images/integrations/crm/onepagecrm-integration/Add-New-OnePageCrm-Integration-Feed-10-scaled.webp)
 
-The feed now appears in the list. Click the **Settings Icon** to modify it or the **Trash Icon** to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
+The feed now appears in the list. Click the **Edit** icon to modify it, the **Duplicate** icon to copy it, or the **Trash** icon to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
 
 ![Toggle Integration](/images/integrations/crm/onepagecrm-integration/toggle-integration-11-scaled.webp)
 
