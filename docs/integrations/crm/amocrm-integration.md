@@ -1,5 +1,5 @@
 ---
-description: "amoCRM is a CRM and sales automation tool designed to help you manage customer leads, tasks, and sales teams."
+description: "Integrate amoCRM with Fluent Forms to collect leads and other key information from form submissions and send them to amoCRM automatically."
 ---
 
 # AmoCRM Integration
@@ -26,7 +26,7 @@ Copy the **redirect URL** from the top, as shown in the screenshot.
 ### Get the amoCRM Integration Credentials
 
 1. Log in to your [amoCRM Account](https://www.kommo.com/).
-2. Go to **Settings** in the left sidebar and select **Integrations**.
+2. Click the **Settings** icon in the left sidebar and select **Integration marketplace**.
 3. Click **Create Integration** in the top right corner.
 
 ![Create Integration](/images/integrations/crm/amocrm-integration/create-Integration-03-scaled.webp)
@@ -36,9 +36,17 @@ Copy the **redirect URL** from the top, as shown in the screenshot.
 
 ![Set Redirect URL](/images/integrations/crm/amocrm-integration/set-redirect-url-04.webp)
 
-6. A second popup shows the **Secret Key** and **Integration ID**. **Copy** both for the next step.
+6. A **Confirm integration creation** popup appears. Enter the 6-digit verification code sent to your email and click **Confirm**.
+
+![Confirm integration creation](/images/integrations/crm/amocrm-integration/confirm-integration-creation.webp)
+
+7. Open the **Keys and scopes** tab of your new integration. **Copy** the **Integration ID**, then click **Generate secret key**.
 
 ![Copy Integration ID And Secret Key](/images/integrations/crm/amocrm-integration/copy-integration-id-and-secret-key-05.webp)
+
+8. In the **Secret key** popup, click **Copy**. amoCRM shows the key only once. If you lose it, generate a new one, but all authorizations linked to the old key are removed.
+
+![Copy the secret key](/images/integrations/crm/amocrm-integration/copy-secret-key.webp)
 
 ### Connect amoCRM with Fluent Forms
 
