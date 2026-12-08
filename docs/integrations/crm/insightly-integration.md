@@ -1,5 +1,5 @@
 ---
-description: "Fluent Forms integrates with Insightly, a CRM that helps you collect customer leads, manage tasks, and automate sales team workflows that helps businesses…"
+description: "Integrate Insightly with Fluent Forms to collect leads and customer details from form submissions and add them to your Insightly account automatically."
 ---
 
 # Insightly Integration
@@ -65,7 +65,7 @@ On the form's **Configuration** page, go to **Integrations & Add-ons** → **Int
 
 ![Add Integration Feed Insightly Integration](/images/integrations/crm/insightly-integration/Add-New-Integration-Feed-09-scaled.webp)
 
-Link your **Insightly Fields** with the **Form Fields**. Use the **Shortcode Arrow** to select the **value** for each field.
+Link your **Insightly Fields** with the **Form Fields**. The fields change with the service you pick. For example, **Project** shows **Project Name**, **Project Details**, **Project Status**, **Pipeline**, and **Responsible User**. Use the **Shortcode** icon to select the **value** for each field.
 
 - **Conditional Logic:** Turn on **Enable Conditional Logic** to run the integration only when your submission values match the conditions you set. See [Set up Forms with Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic).
 - **Status:** Enable this option to activate the feed.
@@ -74,7 +74,7 @@ Click **Save** to save the integration feed.
 
 ![Add Insightly Integration Feed](/images/integrations/crm/insightly-integration/Add-New-Insightly-Integration-Feed-10-scaled.webp)
 
-The feed now appears in the list. Click the **Settings Icon** to modify it or the **Trash Icon** to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
+The feed now appears in the list. Click the **Edit** icon to modify it, the **Duplicate** icon to copy it, or the **Trash** icon to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
 
 ![All Integration](/images/integrations/crm/insightly-integration/All-Form-Integration-11-scaled.webp)
 
