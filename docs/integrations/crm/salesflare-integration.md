@@ -1,5 +1,5 @@
 ---
-description: "Fluent Forms integrates with Salesflare, an email marketing automation tool that helps you collect leads or B2B leads, grow your small business, and…"
+description: "Integrate Salesflare with Fluent Forms to collect leads and B2B contacts from form submissions and add them to your Salesflare account automatically."
 ---
 
 # Salesflare Integration
@@ -13,7 +13,7 @@ Salesflare is a CRM for small B2B teams. With the Salesflare integration, Fluent
 
 Go to **Integrations** in the Fluent Forms Navbar, search for **Salesflare**, and find the **Salesflare integration module**.
 
-Turn on the **Toggle** to enable the **Salesflare** module, then click **Manage** on the right side.
+Turn on the **Toggle** to enable the **Salesflare** module, then click **Connect** on the right side.
 
 ![Enable Salesflare Integration](/images/integrations/crm/salesflare-integration/enable-salesflare-integration-01-scaled.webp)
 
