@@ -1,5 +1,5 @@
 ---
-description: "Fluent Forms integrates with Zapier, a user-friendly, cloud-based platform that blends the simplicity of spreadsheets with the functionality of a database…"
+description: "Integrate Zapier with Fluent Forms to send form submissions to thousands of apps through a Zapier webhook and automate your workflows."
 ---
 
 # Integrate Zapier
@@ -72,6 +72,10 @@ Click **Save** when the setup is done. Zapier is now connected to this form.
 8. Click **Save** to activate the **Zapier Integration**. You can also click **Send Data Sample** to test it.
 
 ![Paste Webhook URL](/images/integrations/automation/integrate-zapier/11.-Paste-Webhook-URL-scaled.webp)
+
+The feed now appears in the list. Click the **Edit** icon to modify it, the **Duplicate** icon to copy it, or the **Trash** icon to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
+
+![Zapier Feed List](/images/integrations/automation/integrate-zapier/zapier-feed-list.webp)
 
 #### Add an Action
 
