@@ -24,40 +24,40 @@ On the **Google Maps Integration Settings** page, Fluent Forms asks for the **Go
 
 ![My Project Fluent Forms](/images/integrations/other-apps/integrate-google-maps/2.-My-Project-scaled.webp)
 
-You can also click **NEW PROJECT** in the top right corner to create a new project. This example uses an existing project called Google Map Integration.
-
-![Project Fluent Forms](/images/integrations/other-apps/integrate-google-maps/3.-New-Project-scaled.webp)
+You can also click **New project** in the top right corner of the popup to create a new project. This example uses an existing project called Google Map Integration.
 
 3. After you select the project, click the **APIs & Services** tab.
 
 ![Apis Services Fluent Forms](/images/integrations/other-apps/integrate-google-maps/4.-APIs-Services-scaled.webp)
 
-4. Click **+ ENABLE APIS AND SERVICES** at the top.
+4. Click **Enable APIs and services** at the top.
 
 ![Enable Apis And Services Integrate Google Maps](/images/integrations/other-apps/integrate-google-maps/5.-Enable-APIs-and-Services--scaled.webp)
 
-5. Select **Maps JavaScript API** and **Places API** and enable them. If you plan to use **Use Google Places API (New)**, enable **Places API (New)** instead of **Places API**.
+5. Select **Maps JavaScript API** and **Places API (New)** and enable them. Search for **places api** to find **Places API (New)**.
 
 ![Maps Javascript Place API](/images/integrations/other-apps/integrate-google-maps/6.-Maps-Javascript-Place-API-scaled.webp)
 
-6. Click **ENABLE** for the Maps JavaScript API.
+![Search Places API New](/images/integrations/other-apps/integrate-google-maps/search-places-api-new.webp)
+
+6. Click **Enable** for the Maps JavaScript API.
 
 ![Enable Maps Javascript API Integrate Google Maps](/images/integrations/other-apps/integrate-google-maps/7.-Enable-Maps-Javascript-API--scaled.webp)
 
-7. Click **ENABLE** for Places API.
+7. Click **Enable** for Places API (New).
 
 ![Enable Places API Integrate Google Maps](/images/integrations/other-apps/integrate-google-maps/8.-Enable-Places-APi-scaled.webp)
 
 8. Return to the **APIs & Services** tab and go to **Credentials** in the left menu.
-9. Click **+ CREATE CREDENTIALS** at the top and click **API key**.
+9. Click **Create credentials** at the top and click **API key**.
 
 ![Credentials API Key](/images/integrations/other-apps/integrate-google-maps/9.-Credentials-API-Key-scaled.webp)
 
-10. In the **Create API key** popup, enter a name for the key. Under **API restrictions**, select **Maps JavaScript API** and **Places API**. Click **Create**.
+10. In the **Create API key** popup, enter a name for the key. Under **Select API restrictions**, select **Maps JavaScript API** and **Places API (New)**. Click **Create**.
 
 ![Create API Key](/images/integrations/other-apps/integrate-google-maps/Create-API-key-10.webp)
 
-11. Click **Copy** to copy the key.
+11. Click the **Copy** icon to copy the key.
 
 ![Copy Goggle Map API Key](/images/integrations/other-apps/integrate-google-maps/10.-copy-Goggle-map-API-key.webp)
 
@@ -77,9 +77,7 @@ Click **Save** to enable the **Google Map Integration** module.
 
 ![Paste API Key](/images/integrations/other-apps/integrate-google-maps/11.-Paste-API-Key-scaled.webp)
 
-Fluent Forms now shows that Google Map is connected. Click **Disconnect Google Map API** to disconnect it.
 
-![Disconnect Google Map API](/images/integrations/other-apps/integrate-google-maps/12.-Disconnect-Google-Map-API-scaled.webp)
 
 ## Integrate Google Maps with the Address Field
 
@@ -95,14 +93,13 @@ Go to **Forms** in the **Fluent Forms Navbar**, select a **Form** that has an **
 > [!Tip]
 > For the **Address** field, see [Address Input Field in Fluent Forms](/address-input-field).
 
-![Open Editor Integrate Google Maps](/images/integrations/other-apps/integrate-google-maps/13.-Open-desired-form-Editor-scaled.webp)
 
-In the form **Editor**, hover over the **Address** field and click the **Pencil Icon**. The **Input Customization** tab opens on the right side with the **Autocomplete Feature** options for Google Maps.
+In the form **Editor**, hover over the **Address** field and click the **Pencil Icon**. The **Input Customization** tab opens on the right side with the autocomplete options for Google Maps.
 
-Check **Enable Autocomplete(Google Map)** to turn it on. Three more options appear:
+Set **Autocomplete Provider** to **Google Maps**. These options appear:
 
-- **Show Map:** Check **Enable Map (Google Map)** to show the Google Map on your form.
-- **Save Coordinates:** Enable **See User Location on Map (Latitude & Longitude)** to save your users’ location coordinates. You can view these coordinates later in the form entries.
+- **Show Map:** Check **Enable Map(Google Map)** to show the Google Map on your form.
+- **Save Coordinates:** Check **Save User Location (Latitude & Longitude)** to save your users’ location coordinates. You can view these coordinates later in the form entries.
 - **Auto locate:** Choose how the form detects the user’s location: Page Load, On Click, or Disable.
   - **Page Load:** Fluent Forms detects the user’s location as soon as the page loads.
   - **On Click:** A Click Icon appears next to the Address box. Fluent Forms detects the user’s location when the user clicks that icon.
@@ -114,9 +111,13 @@ Check **Enable Autocomplete(Google Map)** to turn it on. Three more options appe
 
 Click **Save** **Form** to save all your changes.
 
-To display the form on the front end, **copy** the **Shortcode** from the top right side and **paste** it into your Page or Post. To preview the form, click **Preview & Design** in the middle.
+To display the form on the front end, click the **Embed** (</>) icon in the top bar. To preview the form, click the **Preview** (eye) icon next to it.
 
 ![Save Integrate Google Maps](/images/integrations/other-apps/integrate-google-maps/15.-Save-Form-scaled.webp)
+
+In the **Embed in a Page** popup, select an existing page, create a new page, or click **Copy** to copy the **Shortcode** and paste it into your page or post.
+
+![Embed In A Page](/images/integrations/other-apps/integrate-google-maps/embed-in-a-page.webp)
 
 ### Preview of Integrated Google Maps
 
