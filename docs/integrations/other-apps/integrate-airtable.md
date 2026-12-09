@@ -16,7 +16,7 @@ description: "Fluent Forms integrates with Airtable, a cloud-based platform for 
 
 Go to **Integrations** in the **Fluent Forms Navbar**, search for **Airtable**, and find the **Airtable** integration module.
 
-Turn on the **Toggle** to enable the **Airtable** module, then click **Manage** on the right side.
+Turn on the **Toggle** to enable the **Airtable** module, then click **Connect** on the right side.
 
 ![Enabled Airtable Module](/images/integrations/other-apps/integrate-airtable/1.-Enabled-Airtable-module-scaled.webp)
 
@@ -34,21 +34,21 @@ Once you enable Airtable, Fluent Forms asks for the **Airtable Access Token** of
 
 ![Profile Builder Hub Option](/images/integrations/other-apps/integrate-airtable/3.-Profile-Builder-Hub-option-scaled.webp)
 
-3. Open **Personal Access tokens** under the **Developers** tab and click **+Create new token**.
+3. Open **Personal Access tokens** under the **Developers** tab and click **Create token**.
 
 ![Create Token](/images/integrations/other-apps/integrate-airtable/4.-Create-New-Token-scaled-2.webp)
 
 4. Enter a **Name** for your token.
-5. Click **+ Add a scope** and add these **Scopes**:
+5. Click **Add a scope** and add these **Scopes**:
    - **Data.records:read**
    - **Data.records:write**
    - **schema.bases:read**
-6. Under **Access**, click **+ Add a base** and select the workspace you want to add.
+6. Under **Access**, click **Add a base** and select the workspace you want to add.
 7. Click **Create token**.
 
 ![Name Scope Base Create Token Button](/images/integrations/other-apps/integrate-airtable/5.-Name-scope-base-Create-Token-button.webp)
 
-8. Copy the access token from the pop-up.
+8. Copy the access token from the pop-up, then click **Done**. Airtable shows the token only once.
 
 ![Copy Token Fluent Forms](/images/integrations/other-apps/integrate-airtable/6.-Copy-Token.webp)
 
@@ -60,7 +60,7 @@ Once you enable Airtable, Fluent Forms asks for the **Airtable Access Token** of
 
 ![Paste Access Token](/images/integrations/other-apps/integrate-airtable/7.-Paste-Access-Token-scaled.webp)
 
-Fluent Forms now shows that your Airtable is connected. Click **Verify Connection Again** to verify the connection, or **Disconnect Airtable** to disconnect it.
+Fluent Forms now shows that your Airtable is connected. Click **Verify connection again** to verify the connection, or **Disconnect Airtable** to disconnect it.
 
 ![Verify Or Disconnect Button](/images/integrations/other-apps/integrate-airtable/8.-Verify-or-Disconnect-button-scaled-3.webp)
 
@@ -76,6 +76,8 @@ Go to **Forms** in the **Fluent Forms Navbar**, select the form you want to conn
 On the form's **Configuration** page, go to **Integrations & Add-ons** → **Integrations**, click **Add New Integration**, and select the **Airtable Integration** feed from the drawer.
 
 ![Add Integration Button Integrate Airtable](/images/integrations/other-apps/integrate-airtable/10.-Add-New-Integration-button-scaled-2.webp)
+
+![Select Airtable Integration](/images/integrations/other-apps/integrate-airtable/add-airtable-integration-drawer.webp)
 
 Enter a **Feed** **Name** for your integration feed. This field is required. Then select the **Base** and **Table** under **Airtable Configuration** that receive the submitted form data.
 
