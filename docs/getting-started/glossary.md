@@ -48,7 +48,7 @@ This A–Z reference explains the terms, features, and concepts used across the 
 
 ## D
 
-* **Dashboard:** The main Fluent Forms screen in WordPress. It lists all your forms and links to Entries, Payments, Global Settings, Tools, and Integrations. See [Fluent Forms User Interface](/user-interface).
+* **Dashboard:** The main Fluent Forms screen in WordPress. It lists all your forms, and its top bar links to Entries, Reports, Payments, Integrations, Tools, Support, and Global Settings. See [Fluent Forms User Interface](/user-interface).
 
 * **Dedicated Landing Page:** A standalone, shareable URL for a single form without embedding it in a post or page. See [Dedicated Landing Page in Fluent Forms](/dedicated-landing-page).
 
@@ -70,7 +70,7 @@ This A–Z reference explains the terms, features, and concepts used across the 
 
 ## F
 
-* **Feed (Integration Feed):** A configured connection inside a form’s **Settings & Integrations** that sends submission data to a specific service (for example, Mailchimp, Slack, or a webhook). Each feed has its own name, field mapping, and enable/disable toggle.
+* **Feed (Integration Feed):** A configured connection inside a form’s **Configuration** that sends submission data to a specific service (for example, Mailchimp, Slack, or a webhook). Each feed has its own name, field mapping, and enable/disable toggle.
 
 * **Feed (Post Feed):** A Post Form configuration that maps submitted fields to WordPress post properties (title, content, categories, custom meta, and more). See [How to Create a Post Form with Fluent Forms](/create-a-post-form).
 
@@ -178,7 +178,7 @@ This A–Z reference explains the terms, features, and concepts used across the 
 
 * **Quick Forms (Pre-built Templates):** Ready-made form templates you import and customize in the Form Builder. See [Using and Customizing Pre-built Quick Forms in Fluent Forms](/using-and-customizing-pre-built-quick-forms).
 
-* **Quiz Module:** Builds scored quizzes, personality quizzes, and assessments with dedicated fields and confirmation logic. See [Fluent Forms Quiz Module](/quiz-module) and Creating a Personality Quiz Form in Fluent Forms.
+* **Quiz Module:** Builds scored quizzes, personality quizzes, and assessments with dedicated fields and confirmation logic. See [Fluent Forms Quiz Module](/quiz-module) and [Creating a Personality Quiz Form in Fluent Forms](/creating-a-personality-quiz-form).
 
 ## R
 
@@ -198,11 +198,11 @@ This A–Z reference explains the terms, features, and concepts used across the 
 
 * **Section Break:** A visual divider with optional title and description between groups of fields. See [Section Break in Fluent Forms](/section-break).
 
-* **Settings & Integrations:** Per-form configuration area for confirmations, emails, restrictions, schedules, payment options, post feeds, and integration feeds.
+* **Settings & Integrations:** The former name of a form’s **Configuration** tab. It is the per-form configuration area for confirmations, emails, restrictions, schedules, payment options, post feeds, and integration feeds.
 
 * **Shortcode:** A WordPress shortcode (for example, `[fluentform id="1"]`) you place in posts, pages, or widgets to render a form. See [Fluent Forms Shortcodes Overview](/shortcodes-overview).
 
-* **Smart Codes (SmartCodes):** Placeholder tags that insert dynamic values, such as submitted data, user info, post details, payment info, or FluentCRM data, into emails, confirmations, PDFs, and HTML fields. See [Shortcodes in Confirmation Settings](/shortcodes-in-confirmation-settings) and Form Editor Smart Codes.
+* **Smart Codes (SmartCodes):** Placeholder tags that insert dynamic values, such as submitted data, user info, post details, payment info, or FluentCRM data, into emails, confirmations, PDFs, and HTML fields. See [Shortcodes in Confirmation Settings](/shortcodes-in-confirmation-settings) and [Form Editor Smart Codes](/form-editor-smart-codes).
 
 * **Spam Protection:** Combined techniques including honeypot, reCAPTCHA, hCaptcha, Cloudflare Turnstile, and Akismet. See the **Security & Anti-Spam** section in the documentation sidebar.
 

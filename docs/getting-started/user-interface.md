@@ -23,15 +23,15 @@ A top bar runs across every Fluent Forms screen. It links to all major sections:
 
 The right side of the top bar has three more controls:
 
-* **Search:** Search your forms, entries, and settings from anywhere. Press the **/** key to open it quickly.
-* **Theme:** Switch between the system, light, and dark appearance.
+* **Search:** Jump to any form, form screen, Fluent Forms page, or setting from anywhere. Press the **/** key to open it quickly.
+* **Theme:** Switch between the **Light**, **Dark**, and **System** appearance.
 * **Global Settings:** The gear icon opens your site-wide settings.
 
 The **Forms** screen also has these controls:
 
 * **Add Form:** Click this button to build a new form.
 * **Search:** Use the search icon above the list to find a form.
-* **Filter:** Use the filter icon to narrow the list of forms.
+* **Filter:** Use the filter icon to show only the forms created in a date range.
 * **Columns:** Use the columns icon to show or hide columns in the list.
 
 ![Dashboard](/images/getting-started/user-interface/filter-form-01-scaled.webp)
@@ -82,14 +82,16 @@ Use the tabs above the list to filter your forms by type:
 
 The **Form Builder** lets you create and customize forms with drag and drop.
 
-* **Top Bar:** Switch between **Editor**, **Appearance**, **Configuration**, and **Entries** for the current form. The **More** menu holds additional screens.
+* **Top Bar:** Switch between **Editor**, **Appearance**, **Configuration**, and **Entries** for the current form. The **More** menu is a **Go to** menu that jumps to **Forms**, **All Entries**, **Reports**, **Payments**, **Integrations**, **Tools**, **Support**, and **Global Settings**.
+* **Form Name:** Click the arrow next to the form name to switch to another form, or click the pencil icon to rename the form.
 * **Field Panel:** The sidebar on the right that shows [all available form fields](/form-fields-overview), including general and advanced types like text input, checkboxes, and dropdowns. Drag any field into your form, or use the search box to find a field.
 * **Customize:** Open the **Customize** tab on the right to change a field style after you add it to the form.
 * **Form Canvas:** The main workspace where you design and arrange your form.
 * **Field Settings:** Click a field to edit its label, placeholder, validation rules, and other options.
 * **Container:** Use containers to create multi-column layouts. You can resize them.
-* **Shortcode, Preview, and Full Screen:** Use the icons at the top right to copy the form shortcode, preview the form on the front end, or work in full screen.
+* **Shortcode, Embed, Preview, and Full Screen:** Use the icons at the top right to copy the form shortcode, embed the form in a page, preview the form on the front end, or work in full screen.
 * **Save:** Click **Save** (or press **Cmd/Ctrl + S**) to save your changes.
+* **Form Actions:** The three-dot menu at the far right lets you **Duplicate**, **Export form**, **Find usage**, **Convert to conversational form**, or **Delete** the form.
 
 > [!Note]
 > If you have no forms yet, read [How to Create a Form with Fluent Forms](/create-a-form). You can also start from a [pre-built quick form](/using-and-customizing-pre-built-quick-forms).

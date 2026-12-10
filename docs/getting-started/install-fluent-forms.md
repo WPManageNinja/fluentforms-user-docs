@@ -40,7 +40,7 @@ You can also download Fluent Forms from the WordPress plugin repository and uplo
 
 ![Installing Fluent Forms from the WordPress Repository](/images/getting-started/install-fluent-forms/02-2-scaled.webp)
 
-Next, open the **Plugins** menu in your WordPress dashboard. Click **Add New**, then click **Upload Plugin**.
+Next, open the **Plugins** menu in your WordPress dashboard. Click **Add New Plugin**, then click **Upload Plugin**.
 
 ![Add New](/images/getting-started/install-fluent-forms/03-3-scaled.webp)
 
