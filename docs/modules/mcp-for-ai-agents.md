@@ -29,11 +29,14 @@ To pause access for every connected AI client at once, switch this toggle off. T
 
 ## Step 2: Install FluentHub
 
-Fluent Forms exposes its MCP tools through a small companion plugin called **FluentHub**. Until it is installed and active, the page shows a notice under the tools list with an **Install FluentHub** button.
+Fluent Forms exposes its MCP tools through a small companion plugin called **FluentHub**. Until it is installed and active, the page shows a **FluentHub adapter not installed.** notice with an **Install** button.
 
 ![MCP settings page showing the available tools grid and an arrow pointing at the Install FluentHub button](/images/modules/mcp-for-ai-agents/available-tools-install-fluenthub.png)
 
-Click **Install FluentHub**. WordPress installs and activates the plugin in the background. The page then refreshes into the connected state and the endpoint fields appear.
+Click **Install**. WordPress installs and activates the plugin in the background. The page then refreshes into the connected state and the endpoint fields appear.
+
+- If FluentHub is installed but not active, the notice shows an **Open Plugins page** button instead. Activate **FluentHub** there and reload the page.
+- If your user cannot install plugins, the notice shows a **Get FluentHub** link to download it.
 
 > [!Note]
 > To install it yourself, download FluentHub from [https://static.wpmanageninja.com/fluent-toolkit.zip](https://static.wpmanageninja.com/fluent-toolkit.zip). Upload the ZIP via **Plugins → Add New → Upload Plugin** and activate it. Then return to this page to see the endpoint fields.
@@ -44,8 +47,7 @@ When the toggle is on, the page shows these details:
 
 | Field | What it shows |
 | --- | --- |
-| **Tools available** | The number of MCP tools exposed, shown next to the toggle (for example, `20 tools available`). |
-| **Available tools** | The full grid of tool names, each tagged **Read** or **Write** so you can see what an agent can change. Use the **Search tools** box to filter the list. |
+| **Available Tools** | The full list of tool names with the number of tools in brackets, for example **Available Tools (20)**. Each tool is tagged **Read** or **Write** so you can see what an agent can change. Tools that need Fluent Forms Pro carry a **Pro** tag. Use the **Search tools** box to filter the list. |
 | **Endpoint URL** | The address your AI client connects to, usually `https://your-site.com/wp-json/fluentform/mcp`. Click **Copy** to grab it in one click. |
 
 If the tool count shows `0`, the toggle in Step 1 is probably off, or FluentHub is not active.
@@ -257,8 +259,8 @@ Application passwords are scoped to a single connection, so revoking one only di
 
 ## Troubleshooting
 
-- **Tools available shows 0.** Make sure the **Enable MCP Server** toggle is on and FluentHub is active. The count refreshes when the adapter reconnects.
-- **The Install FluentHub notice is still showing after installing.** Hard-refresh the settings page. If it persists, go to **Plugins** and confirm **FluentHub** is both installed and **Active**.
+- **Available Tools shows 0.** Make sure the **Enable MCP Server** toggle is on and FluentHub is active. The count refreshes when the adapter reconnects.
+- **The FluentHub notice is still showing after installing.** Hard-refresh the settings page. If it persists, go to **Plugins** and confirm **FluentHub** is both installed and **Active**.
 - **"Unauthorized" error in the AI client.** The username or application password is wrong. Generate a new password, copy it immediately, and paste it into the settings page. Then re-copy the snippet into your client.
 - **Fluent Forms tools not appearing in the AI client.** Restart the client fully after you run the connect command or save the config file. Closing the window is usually not enough. Quit Claude Desktop from the menu bar or system tray and reopen it.
 - **Claude Desktop or Codex shows a "server failed to start" error.** Node.js is probably missing. Run `node -v` in your terminal. If you get "command not found", install the LTS release from [nodejs.org](https://nodejs.org) and restart the client.

@@ -54,7 +54,7 @@ Click the field, then open the **Customize** tab. The panel has two parts.
 
 ### Advanced Options
 
-Open **Advanced Options** to set the **Name Attribute**, **Dynamic Default Value**, **Help Message**, **Container Class**, and **Conditional Logic**. Turn on **Enable Select2** to make the dropdown searchable.
+Open **Advanced Options** to set the **Name Attribute**, **Dynamic Default Value**, **Help Message**, **Container Class**, **Element Class**, and **Conditional Logic**. Check **Enable Searchable Smart Options** to make the dropdown searchable.
 
 ## Selecting a Post Type
 

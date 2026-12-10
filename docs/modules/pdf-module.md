@@ -27,7 +27,7 @@ If you see **Install** instead, click it to install the add-on from here.
 Wait for any font installation to finish before you leave the page.
 
 > [!Note]
-> If the page shows an **Install Missing Fonts** button, click it to download the fonts the PDF needs. Do not close the window until the installation finishes.
+> If the page shows an **Install Missing Fonts** button (the label includes the number of missing fonts, for example **Install 3 Missing Fonts**), click it to download the fonts the PDF needs. Do not close the window until the installation finishes.
 
 ## Configure Global PDF Settings
 
