@@ -79,15 +79,15 @@ Fluent Forms opens the **Constant Contact V3 API Settings** page. It asks for yo
 
 1. Return to the **Constant Contact V3 API Settings** page. To open it, go to **Integrations** in the top bar and click **Manage** next to the module.
 2. Paste the **Client ID** and **Client Secret** you copied from **Constant Contact** into the **Constant Contact** **Client ID** and **Constant Contact Client Secret** fields.
-3. Click **Verify Constant Contact** to save all your changes.
+3. Click **Save** in the top right corner to save your changes.
 
 ![Paste Client ID And Client Secret](/images/integrations/email-marketing/integrate-constant-contact/12.-Paste-Client-ID-and-Client-Secret-scaled.webp)
 
-After you click **Verify Constant Contact**, Fluent Forms redirects you to **Constant Contact**, which asks for **permission** to connect with **Fluent Forms**. Click **Allow Access** to activate the integration.
+After you click **Save**, Fluent Forms redirects you to **Constant Contact**, which asks for **permission** to connect with **Fluent Forms**. Click **Allow Access** to activate the integration.
 
 ![Allow Access Fluent Forms](/images/integrations/email-marketing/integrate-constant-contact/13.-Allow-access.webp)
 
-Fluent Forms now shows that your **Constant Contact** is connected. Click **Verify Connection Again** to verify the connection, or **Disconnect Constant Contact** to disconnect it.
+Fluent Forms now shows that your **Constant Contact** is connected. Click **Verify connection again** to verify the connection, or **Disconnect Constant Contact** to disconnect it.
 
 ![Verfy Or Disconnect Button](/images/integrations/email-marketing/integrate-constant-contact/14.-Verfy-or-Disconnect-button-scaled.webp)
 
@@ -100,7 +100,7 @@ Go to **Forms** in the **Fluent Forms Navbar**, select the form you want to conn
 
 ![Open Settings Integrate Constant Contact](/images/integrations/email-marketing/integrate-constant-contact/15.-Open-Desired-Form-Settings-scaled.webp)
 
-On the form's **Configuration** page, go to **Integrations & Add-ons** → **Integrations**, click **Add New Integration**, and select the **Constant Contact V3 Integration** feed from the drawer.
+On the form's **Configuration** page, go to **Integrations & Add-ons** → **Integrations**, click **Add New Integration**, and select **Constant Contact V3 Integration** from the **Add an integration** drawer.
 
 ![Add Integration Feed Dropdown Integrate Constant Contact](/images/integrations/email-marketing/integrate-constant-contact/16.-Add-new-integration-feed-dropdown-scaled.webp)
 
@@ -108,7 +108,7 @@ The feed settings open with these options:
 
 1. **Name:** Change the feed name at any time.
 2. **Constant Contact List:** Select the Constant Contact contact list that receives the form submission data from Fluent Forms. The Map Fields option appears after you select the list. You can change the list at any time.
-3. **Constant Contact Tag:** Select one or more Constant Contact tags that receive the form submission data from Fluent Forms. You can change the tags at any time.
+3. **Constant Contact Tags:** Select one or more Constant Contact tags that receive the form submission data from Fluent Forms. You can change the tags at any time.
 4. **Map Fields:** Link your Constant Contact fields with the form fields. Besides **Email Address**, you can map **Type of Permission**, **First Name**, **Last Name**, **Job Title**, **Company Name**, **Birthday Month**, **Birth Day**, **Anniversary**, phone numbers, and the Home, Work, and Other address fields. Use the Shortcode button to select the value for each field.
 5. **Custom Fields:** Link Fluent Forms fields with their Constant Contact custom fields. Click the **Plus/Minus** icon in the right corner to add or delete custom fields.
 
@@ -116,14 +116,14 @@ The feed settings open with these options:
 > **Custom date fields** accept only the **MM/DD/YYYY** format.
 
 6. **Conditional Logics:** Run the Constant Contact integration only when your submission values match the conditions you set. See the [Conditional Logic guide](/set-up-forms-with-conditional-logic).
-7. **Update Contact:** Enable this option to update an existing contact's information if the submitted email address already exists in your Constant Contact list, instead of creating a duplicate contact.
-8. **Enable This Feed:** Check this option to keep the feed enabled so all its actions run.
+7. **Update Contact:** Check **Update the contact if exists** to update an existing contact's information if the submitted email address already exists in your Constant Contact list, instead of creating a duplicate contact.
+8. **Enable This feed:** Keep this toggle on at the top of the feed so all its actions run.
 
-Click **Save** when the setup is done. Constant Contact is now connected to this form.
+Click **Save** in the top right corner when the setup is done. Constant Contact is now connected to this form.
 
 ![Save Feed Button Integrate Constant Contact](/images/integrations/email-marketing/integrate-constant-contact/17.-Save-Feed-button-scaled.webp)
 
-The **Constant Contact V3 Integration Feed** now appears in the list. Click the **Settings Icon** to modify it or the **Trash Icon** to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
+The **Constant Contact V3 Integration Feed** now appears in the list. Click the **Edit** icon to modify it, the **Copy** icon to duplicate it, or the **Trash** icon to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
 
 ![Added Constant Contact V3 Integration Feed](/images/integrations/email-marketing/integrate-constant-contact/18.-Added-Constant-Contact-V3-Integration-Feed-scaled.webp)
 

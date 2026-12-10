@@ -13,7 +13,7 @@ The OnePageCRM integration sends your form submissions to OnePageCRM so you can 
 
 Go to **Integrations** in the Fluent Forms Navbar, search for **OnePageCRM**, and find the **OnePageCRM integration module**.
 
-Turn on the **Toggle** to enable the **OnePageCRM** module, then click **Connect** on the right side.
+Turn on the **Toggle** to enable the **OnePageCRM** module, then click **Manage** on the right side.
 
 ![Enable OnePageCRM](/images/integrations/crm/onepagecrm-integration/enable-onepagecrm-01-scaled.webp)
 
@@ -41,7 +41,7 @@ Once you enable OnePageCRM, Fluent Forms asks for the **OnePageCrm User ID** and
 
 ## Connect OnePageCRM with Fluent Forms
 
-1. Return to the **OnePageCRM Settings** page. To open it, go to **Integrations** in the top bar and click **Manage** next to the module.
+1. Return to the **OnePageCrm Settings** page. To open it, go to **Integrations** in the top bar and click **Manage** next to the module.
 2. Paste the **User ID** and **API Key** you copied.
 3. Click **Save** to activate the **OnePageCRM Integration** module.
 
@@ -72,8 +72,8 @@ Set up the feed with these options. Pick the service from the **OnePageCRM Servi
 
 - **Feed Name:** Enter a name for your OnePageCRM integration feed.
 - **OnePageCRM Services:** Select the service you want to map to: **Contact**, **Deal**, **Predefined Item**, **Note**, or **Action**. For example, select **Contact**, then map the fields with OnePageCRM. Click the **Dropdown Arrow** to add mapping values.
-- **Conditional Logic:** Turn on **Enable Conditional Logic** to run the integration only when your submission values match the conditions you set. See [Set up Forms with Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic).
-- **Status:** Enable this option to activate the feed.
+- **Conditional Logics:** Tick **Enable conditional logic** to run the integration only when your submission values match the conditions you set. See [Set up Forms with Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic).
+- **Enable this feed:** This toggle sits at the top of the feed editor. Keep it on to activate the feed.
 
 Click **Save** to save the integration feed.
 

@@ -67,7 +67,7 @@ After you select the list, the feed settings open with these options:
 
 1. **Name:** Fluent Forms gives the integration a default name. Change it at any time.
 2. **ActiveCampaign List:** Use the Arrow Icon to select the ActiveCampaign mailing list that receives your contacts. You can change it at any time.
-3. **Map Fields:** Link your ActiveCampaign fields with the form fields. Use the Shortcode Arrow to select the value for each field.
+3. **Map Fields:** Link your ActiveCampaign fields with the form fields. Select a form field from the dropdown, or click the **{ }** icon to insert a SmartCode.
 4. **Tags:** Add tags to your ActiveCampaign contacts with a comma-separated list (e.g. new lead, crucial users, web source). Commas within a merge tag value create a single tag. You can also use shortcodes as the tag.
 
    * **Enable Dynamic Tag Input:** Lets you add customized tags for specific ActiveCampaign contacts based on your submission values and the conditions you set.
@@ -77,7 +77,7 @@ After you select the list, the feed settings open with these options:
 7. **Enable Instant Responder:** Check this option, and ActiveCampaign sends any instant responders you set up when the contact is added to the list. This option is not available on a free trial.
 8. **Enable Send the last broadcast campaign:** Check this option, and ActiveCampaign sends the last campaign to the list or adds the contact. This option is also not available on a free trial.
 9. **Conditional Logics:** Run the ActiveCampaign integration only when your submission values match the conditions you set. See the [Conditional Logic guide](/set-up-forms-with-conditional-logic).
-10. **Enable This Feed:** Keep this toggle on at the top of the feed so all its actions run.
+10. **Enable This feed:** Keep this toggle on at the top of the feed so all its actions run.
 
 ![ActiveCampaign Feed Settings](/images/integrations/email-marketing/integrate-activecampaign/8.-ActiveCampaign-Feed-Settings.webp)
 

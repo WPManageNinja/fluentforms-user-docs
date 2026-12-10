@@ -11,7 +11,7 @@ Insightly is a CRM that helps you collect customer leads, manage tasks, and auto
 
 ## Enable the Insightly Integration
 
-Go to **Integrations** in the Fluent Forms Navbar, search for **Insightly**, and install the **Insightly integration module**.
+Go to **Integrations** in the Fluent Forms Navbar, search for **Insightly**, and find the **Insightly integration module**.
 
 Turn on the **Toggle** to enable the **Insightly** module, then click **Manage** on the right.
 
@@ -67,8 +67,8 @@ On the form's **Configuration** page, go to **Integrations & Add-ons** → **Int
 
 Link your **Insightly Fields** with the **Form Fields**. The fields change with the service you pick. For example, **Project** shows **Project Name**, **Project Details**, **Project Status**, **Pipeline**, and **Responsible User**. Use the **Shortcode** icon to select the **value** for each field.
 
-- **Conditional Logic:** Turn on **Enable Conditional Logic** to run the integration only when your submission values match the conditions you set. See [Set up Forms with Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic).
-- **Status:** Enable this option to activate the feed.
+- **Conditional Logics:** Tick **Enable conditional logic** to run the integration only when your submission values match the conditions you set. See [Set up Forms with Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic).
+- **Enable this feed:** This toggle sits at the top of the feed editor. Keep it on to activate the feed.
 
 Click **Save** to save the integration feed.
 

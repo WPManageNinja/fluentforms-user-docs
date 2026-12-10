@@ -92,7 +92,7 @@ Once you select the list, the feed settings open with these options:
 2. **iContact List:** From here, you can change the iContact list anytime if needed.
 3. **Map Fields:** Use the fields under this option to properly link your iContact fields with the form fields. You can easily select the value for the form fields based on the iContact fields using the **Shortcode Icon**.
 4. **Conditional Logics:** This option allows the iContact integration to function conditionally based on your submission values and the conditional logic you set. To learn more, read the [Conditional Logic guide](/set-up-forms-with-conditional-logic).
-5. **Enable This Feed:** Check this option to keep this integration feed enabled, so all the actions of this feed work properly.
+5. **Enable This feed:** Keep this toggle on at the top of the feed, so all the actions of this feed work properly.
 
 Once the setup is done, finally, click the **Save** button. Your iContact is now integrated into this specific form!
 

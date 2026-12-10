@@ -8,11 +8,11 @@ description: "Send SMS in real-time when a form is submitted with ClickSend. Int
 
 ## Enable ClickSend Integration
 
-In the WordPress left sidebar, go to **Fluent Forms** → **Integrations** and turn on the **ClickSend** module.
+Go to **Integrations** in the **Fluent Forms Navbar**, search for **ClickSend**, and turn on the **ClickSend** toggle. Then click **Manage** next to it.
 
 ![Integrations E2 B9 Test E2 Wordpress](/images/integrations/email-marketing/clicksend-sms-integration/Integrations-_E2_80_B9-Fluent-Forms-Test-_E2_80_94-WordPress-6.png)
 
-Once you enable **ClickSend**, Fluent Forms asks for the **Sender Number, Username, and API Key.**
+Once you enable **ClickSend**, Fluent Forms opens the **SMS Provider Settings (ClickSend)** page. It asks for the **Sender Number**, **Username**, and **API Key**.
 
 ![Global Settings E2 B9 Test E2 Wordpress](/images/integrations/email-marketing/clicksend-sms-integration/Global-Settings-_E2_80_B9-Fluent-Forms-Test-_E2_80_94-WordPress-1-5.png)
 
@@ -28,15 +28,15 @@ If you don’t have a ClickSend SMS account, you can sign up [**here**](https://
 
 You need a **ClickSend number** to send SMS notifications, so [**purchase a number**](https://dashboard.clicksend.com/#/numbers/sms) from ClickSend.
 
-Copy the **Sender** **Number**, **Username**, **and API Key**.
+Copy the **Sender Number**, **Username**, and **API Key**.
 
 ![Clicksend SMS Fluent Forms](/images/integrations/email-marketing/clicksend-sms-integration/4-ClickSend-SMS.png)
 
 ## Connect ClickSend with Fluent Forms
 
-1. Return to the **ClickSend Settings** page. To open it, go to **Integrations** in the top bar and click **Manage** next to the module.
-2. Paste the **Sender** **Number**, **Username**, **and API Key** you copied from ClickSend into the matching fields.
-3. Click **Save**.
+1. Return to the **SMS Provider Settings (ClickSend)** page. To open it, go to **Integrations** in the top bar and click **Manage** next to the module.
+2. Paste the **Sender Number**, **Username**, and **API Key** you copied from ClickSend into the matching fields.
+3. Click **Save** in the top right corner.
 
 ![Global Settings E2 B9 Test E2 Wordpress](/images/integrations/email-marketing/clicksend-sms-integration/Global-Settings-_E2_80_B9-Fluent-Forms-Test-_E2_80_94-WordPress-1-1-3.png)
 
@@ -45,16 +45,16 @@ Copy the **Sender** **Number**, **Username**, **and API Key**.
 1. Go to **Forms** in the **Fluent Forms Navbar**.
 2. Select the form you want to connect to **ClickSend** and open the **Configuration** tab.
 3. Go to **Configuration** → **Integrations & Add-ons** → **Integrations**.
-4. Click **Add New Integration** and select the **ClickSend** SMS Notification feed from the drawer.
+4. Click **Add New Integration** and select **ClickSend SMS Notification** from the **Add an integration** drawer.
 
 ![Integrations Fluent Forms](/images/integrations/email-marketing/clicksend-sms-integration/Form-Integrations-Fluent-Forms-2.png)
 
-Name the feed and select a service from the **Services** dropdown: **Single SMS**, **SMS Campaign**, **Create Subscriber Contact**, **Add Contact List**, or **Add Email Campaign**. The steps below use **Single SMS**.
+Enter a **Name** for the feed and select a service from the **Services** dropdown: **Single SMS**, **SMS Campaign**, **Create Subscriber Contact**, **Add Contact List**, or **Add Email Campaign**. The steps below use **Single SMS**.
 
 ![Clicksend SMS Fluent Forms](/images/integrations/email-marketing/clicksend-sms-integration/6-ClickSend-SMS.png)
 
-Select a **Message Body** and **To** (the number that receives the SMS). You can also fill in optional fields such as Message, SMS Template, and SMS Schedule.
+Select a **Message Body** (**Input Message** or **Template Message**) and enter **To**, the number that receives the SMS. You can type a number or select a form field shortcode. Then fill in the **Message**, or pick an **SMS Template**, and set an optional **SMS Schedule**.
 
-Turn on **Conditional Logic** if you need it. See [Fluent Forms Conditional Logic](/set-up-forms-with-conditional-logic). Click **Save** when the configuration is done.
+Turn on **Conditional Logics** if you need it. See [Fluent Forms Conditional Logic](/set-up-forms-with-conditional-logic). Keep the **Enable This feed** toggle at the top of the feed on, then click **Save** in the top right corner.
 
 ![Clicksend SMS Fluent Forms](/images/integrations/email-marketing/clicksend-sms-integration/7-ClickSend-SMS.png)

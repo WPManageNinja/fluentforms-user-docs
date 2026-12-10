@@ -13,7 +13,7 @@ Salesflare is a CRM for small B2B teams. With the Salesflare integration, Fluent
 
 Go to **Integrations** in the Fluent Forms Navbar, search for **Salesflare**, and find the **Salesflare integration module**.
 
-Turn on the **Toggle** to enable the **Salesflare** module, then click **Connect** on the right side.
+Turn on the **Toggle** to enable the **Salesflare** module, then click **Manage** on the right side.
 
 ![Enable Salesflare Integration](/images/integrations/crm/salesflare-integration/enable-salesflare-integration-01-scaled.webp)
 
@@ -39,7 +39,7 @@ Once you enable Salesflare, Fluent Forms asks for the **Salesflare API Key** of 
 
 ### Connect Salesflare with Fluent Forms
 
-1. Return to the **Salesflare Settings** page. To open it, go to **Integrations** in the top bar and click **Manage** next to the module.
+1. Return to the **Salesflare Integration Settings** page. To open it, go to **Integrations** in the top bar and click **Manage** next to the module.
 2. Paste the **Salesflare API Key** you copied.
 3. Click **Save** to activate the **Salesflare Integration** module.
 
@@ -64,18 +64,18 @@ On the form's **Configuration** page, go to **Integrations & Add-ons** → **Int
 
 ## Configure Salesflare Integration Feed
 
-- **Feed Name:** Enter a name for your Salesflare integration feed.
+- **Name:** Enter a name for your Salesflare integration feed.
 - **Map Fields:** Link your **Salesflare fields** with the **Form Fields**. Use the **Shortcode Arrow** to select the **value** for each field.
 - **Custom Fields:** Add custom **Salesflare fields** and link them to **Form Fields** with the **Shortcode Arrow**. Click the **Plus Icon** to add more fields.
-- **Tag:** Add tags to your **Salesflare** contacts with a comma-separated list (e.g. new lead, crucial users, web source). Commas within a merge tag value create a single tag. You can also use **shortcodes** as the tag.
-- **Conditional Logic:** Turn on **Enable Conditional Logic** to run the integration only when your submission values match the conditions you set. See [Set up Forms with Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic).
-- **Status:** Enable this option to activate the feed.
+- **Tags:** Add tags to your **Salesflare** contacts with a comma-separated list (e.g. new lead, crucial users, web source). Commas within a merge tag value create a single tag. You can also use **shortcodes** as the tag.
+- **Conditional Logics:** Tick **Enable conditional logic** to run the integration only when your submission values match the conditions you set. See [Set up Forms with Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic).
+- **Enable This feed:** This toggle sits at the top of the feed editor. Keep it on to activate the feed.
 
 Click **Save** when the setup is done. Salesflare is now connected to this form.
 
 ![Add Salesflare Integration Feed](/images/integrations/crm/salesflare-integration/Add-New-Salesflare-Integration-Feed-08-scaled.webp)
 
-The feed now appears in the list. Click the **Settings Icon** to modify it or the **Trash Icon** to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
+The feed now appears in the list. Click the **Edit** icon to modify it, the **Duplicate** icon to copy it, or the **Trash** icon to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
 
 ![Disable Or Enable Salesflare Integration](/images/integrations/crm/salesflare-integration/Disable-or-enable-salesflare-integration-09-scaled.webp)
 

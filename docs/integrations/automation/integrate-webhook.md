@@ -34,8 +34,8 @@ The feed settings open with these options:
 2. **Request URL:** Enter the URL that receives the Fluent Forms submission data. Use the URL that the Webhook recipient provides. This field is required.
 3. **Request Method:** Select the HTTP method for the request: GET, POST, PUT, PATCH, or DELETE.
 4. **Request Format:** Select the data format for the request: JSON or FORM.
-5. **Request Header:** Select a header name from the dropdown and enter its value. Add more rows if you need more headers.
-6. **Request Body:** Choose whether to send all form fields or only the fields you select.
+5. **Request Header:** Choose **No Headers** or **With Headers**. With **With Headers**, pick a **Header Name** and enter its **Header Value**. Add more rows if you need more headers.
+6. **Request Body:** Choose **All Fields** to send every form field, or **Selected Fields** to send only the fields you map by **Field Name** and **Field Value**.
 7. **Conditional Logics:** Run the Webhook only when your submission values match the conditions you set. See the [Conditional Logic guide](/set-up-forms-with-conditional-logic).
 
 Click **Save** when the setup is done. The Webhook is now connected to this form.

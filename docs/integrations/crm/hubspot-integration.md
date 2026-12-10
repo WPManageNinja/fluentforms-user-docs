@@ -120,7 +120,7 @@ In the form's **Configuration** page, go to **Integrations & Add-ons** → **Int
 - **Other Fields:** Click the **Plus** icon to map any other HubSpot contact property.
 - **Conditional Logics:** Send data to HubSpot only when your conditions match. See [Set up Forms with Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic).
 - **Update:** Tick **Enable Contact Update** so a returning email updates the existing contact instead of failing.
-- **Status:** Keep **Enable This feed** ticked to activate the integration.
+- **Enable This feed:** Keep this toggle at the top of the feed editor turned on to activate the integration.
 
 Click **Save**.
 
@@ -128,7 +128,7 @@ Click **Save**.
 
 ![HubSpot integration feed, other fields, conditional logic, and update options](/images/integrations/crm/hubspot-integration/hubspot-feed-02.webp)
 
-After saving, your HubSpot feed appears in the integrations list. Edit it with the **Settings** icon, delete it with the **Trash** icon, or toggle it on or off as needed.
+After saving, your HubSpot feed appears in the integrations list. Edit it with the **Edit** icon, copy it with the **Duplicate** icon, delete it with the **Trash** icon, or toggle it on or off as needed.
 
 ![Saved HubSpot integration feed](/images/integrations/crm/hubspot-integration/14-1-scaled.webp)
 

@@ -76,17 +76,17 @@ On the form's **Configuration** page, go to **Integrations & Add-ons** → **Int
 
 ### Configure Zoho CRM Integration Feed
 
-- **Feed Name:** Enter a name for your Zoho CRM integration feed.
+- **Name:** Enter a name for your Zoho CRM integration feed.
 - **Services:** Select the **Zoho CRM Service** from the dropdown: **Leads**, **Contacts**, **Accounts**, **Deals**, **Tasks**, **Cases**, **Vendors**, **Solutions**, or **Campaigns**. Then **configure the fields** and **map** them to your needs.
 - **Other Fields:** Link your **Zoho CRM Fields** with the **Form Fields**. Use the **Shortcode Arrow** to select the **value** for each field.
-- **Conditional Logic:** Turn on **Enable Conditional Logic** to run the integration only when your submission values match the conditions you set. See [Set up Forms with Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic).
-- **Status:** Enable this option to activate the feed.
+- **Conditional Logics:** Tick **Enable conditional logic** to run the integration only when your submission values match the conditions you set. See [Set up Forms with Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic).
+- **Enable This feed:** This toggle sits at the top of the feed editor. Keep it on to activate the feed.
 
 Click **Save** when the setup is complete. Zoho CRM is now connected to this form.
 
 ![Add Zoho](/images/integrations/crm/zoho-crm-integration/add-new-zoho-13-scaled.webp)
 
-The feed now appears in the list. Click the **Settings Icon** to modify it or the **Trash Icon** to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
+The feed now appears in the list. Click the **Edit** icon to modify it, the **Duplicate** icon to copy it, or the **Trash** icon to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
 
 ![Zoho CRM Integration step](/images/integrations/crm/zoho-crm-integration/14-scaled.webp)
 

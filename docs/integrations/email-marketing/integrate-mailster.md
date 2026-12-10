@@ -32,26 +32,26 @@ After you enable the Mailster module, you can connect it to any form. Go to **Fo
 
 ![Open Settings Integrate Mailster](/images/integrations/email-marketing/integrate-mailster/3.-Open-desired-form-Settings-scaled.webp)
 
-On the form's **Configuration** page, go to **Integrations & Add-ons** → **Integrations**, click **Add New Integration**, and select the **Mailster Integration** feed from the drawer.
+On the form's **Configuration** page, go to **Integrations & Add-ons** → **Integrations**, click **Add New Integration**, and select **Mailster Integration** from the **Add an integration** drawer.
 
 ![Add Integration Dropdown Integrate Mailster](/images/integrations/email-marketing/integrate-mailster/4.-Add-new-integration-dropdown-scaled.webp)
 
 The feed settings open with these options:
 
-1. **Name:** Change the feed name at any time.
+1. **Feed Name:** Change the feed name at any time.
 2. **Mailster Lists:** Use the Arrow Icon to select the Mailster subscriber list that receives your contacts from Fluent Forms submissions. You can change it at any time.
-3. **First Name, Last Name, and Email:** Link your Mailster contact fields with the form's fields. Use the Shortcode Arrow to select the value for each field.
-4. **Select Status:** Select the status for your Mailster contacts. You can also use shortcodes as the status.
+3. **Enter First Name**, **Enter Last Name**, and **Enter Email:** Link your Mailster contact fields with the form's fields. Select a form field from the dropdown, or click the **{ }** icon to insert a SmartCode.
+4. **Select Status:** Select the status for your Mailster contacts: **Pending**, **Subscribed**, **Unsubscribed**, or **Hardbounced**.
 5. **Enter Referer Name:** Enter the referrer name for the contacts. You can also use shortcodes to send dynamic data to Mailster.
 6. **Custom Fields:** Link Fluent Forms fields with their Mailster custom fields. Click the Plus/Minus Icon in the right corner to add or delete custom fields.
 7. **Conditional Logics:** Run the Mailster integration only when your submission values match the conditions you set. See the [Conditional Logic guide](/set-up-forms-with-conditional-logic).
-8. **Enable This Feed:** Check this option to keep the feed enabled so all its actions run.
+8. **Enable this feed:** Keep this toggle on at the top of the feed so all its actions run.
 
-Click **Save** when the setup is done. Mailster is now connected to this form.
+Click **Save** in the top right corner when the setup is done. Mailster is now connected to this form.
 
 ![Save Feed Integrate Mailster](/images/integrations/email-marketing/integrate-mailster/5.-Save-Feed-scaled.webp)
 
-The **Mailster Integration Feed** now appears in the list. Click the **Settings Icon** to modify it or the **Trash Icon** to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
+The **Mailster Integration Feed** now appears in the list. Click the **Edit** icon to modify it, the **Copy** icon to duplicate it, or the **Trash** icon to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
 
 ![Added Mailster Integration Feed](/images/integrations/email-marketing/integrate-mailster/6.-Added-Mailster-Integration-Feed-scaled.webp)
 

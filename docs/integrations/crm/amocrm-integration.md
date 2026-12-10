@@ -81,14 +81,14 @@ On the form's **Configuration** page, go to **Integrations & Add-ons** → **Int
 
 - **Feed Name:** Enter a name for your amoCRM integration feed.
 - **Amocrm Services:** Select the service you want to map: **Lead**, **Company**, **List**, **Task**, **Products**, and more. For example, select **Contact**, then map the fields with amoCRM. Click the **Dropdown Arrow** to add mapping values.
-- **Conditional Logic:** Turn on **Enable Conditional Logic** to run the integration only when your submission values match the conditions you set. See [Set up Forms with Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic).
-- **Status:** Enable this option to activate the feed.
+- **Conditional Logics:** Tick **Enable conditional logic** to run the integration only when your submission values match the conditions you set. See [Set up Forms with Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic).
+- **Enable this feed:** This toggle sits at the top of the feed editor. Keep it on to activate the feed.
 
 Click **Save** to save the integration feed.
 
 ![Add amoCRM Integration Feed](/images/integrations/crm/amocrm-integration/Add-New-Amocrm-Integration-Feed-09-scaled.webp)
 
-The feed now appears in the list. Click the **Settings Icon** to modify it or the Trash Icon to delete it. Turn the Toggle off to disable the feed, and on to enable it again.
+The feed now appears in the list. Click the **Edit** icon to modify it, the **Duplicate** icon to copy it, or the **Trash** icon to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
 
 ### Preview of Integrated amoCRM
 

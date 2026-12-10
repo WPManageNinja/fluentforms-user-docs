@@ -37,22 +37,24 @@ After you select the FluentCRM integration, configure these options:
 - **Feed Name:** Enter a name for your FluentCRM integration feed.
 - **FluentCRM List:** Select the FluentCRM contact list you want to connect. You can change it at any time.
 - **Primary Fields:** Link your **FluentCRM Fields** with the **Form Fields**. Use the **Shortcode Arrow** to select the value for each field.
-- **Other fields:** Map additional Fluent Forms fields to FluentCRM fields. Click the **Plus (+) Icon** to add more fields.
-- **Contact Tag:** Select one or more tags for the contact from your FluentCRM contact tags.
+- **Company Fields (Optional):** Appears when FluentCRM companies are enabled. Map **Company Name** and other company fields to create or attach a company when a new contact is created.
+- **Other Fields:** Map additional Fluent Forms fields to FluentCRM fields. Click the **Plus (+) Icon** to add more fields.
+- **Contact Tags:** Select one or more tags for the contact from your FluentCRM contact tags.
   - **Enable Dynamic Tag Selection:** Check this option to add dynamic tags based on conditions, then apply conditions from the dropdown list.
-  - **Skip contact already exists in FluentCRM:** Check this option to prevent duplicate contacts in FluentCRM.
-  - **Skip name update if existing contact has old data:** Check this option (per primary) to keep existing contact names even when new data is submitted.
-  - **Enable Double Opt-In for a new Contact:** Enable this option to send a [double opt-in email](/set-up-double-opt-in-emails) to new contacts.
-  - **Enable Force subscribe if contact is not in subscribed status:** Check this option to subscribe existing contacts that are not already subscribed.
-- **Conditional logic:** Turn on **Enable Conditional Logic** to run the integration only when your submission values match the conditions you set. See [Set up Forms with Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic).
+  - **Skip if contact already exists in FluentCRM:** Check this option to skip the feed when the contact already exists in FluentCRM.
+  - **Keep existing first and last names:** Check this option to keep an existing contact's first and last name. If the contact already has a first name, the form does not update the first or last name.
+  - **Enable double opt-in for new contacts:** Enable this option to send a [double opt-in email](/set-up-double-opt-in-emails) to new contacts.
+  - **Enable force subscribe if the contact is not subscribed (existing contacts only):** Check this option to subscribe existing contacts regardless of their current status.
+- **Conditional Logic:** Tick **Enable conditional logic** to run the integration only when your submission values match the conditions you set. See [Set up Forms with Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic).
+- **Run only on events:** Appears when the form has payment fields. Check **On Payment Refund** (and, for subscription forms, **On Subscription Active** or **On Subscription Cancel**) to run the feed only for those events.
 - **Remove Contact Tags:** Select the tags to remove from a contact in FluentCRM.
-- **Status:** Enable this option to activate the feed.
+- **Enable this feed:** This toggle sits at the top of the feed editor. Keep it on to activate the feed.
 
 Click **Save** to finish your FluentCRM integration.
 
 ![FluentCRM integration step](/images/integrations/crm/fluentcrm-integration/5-2.webp)
 
-The **FluentCRM** **Integration** **Feed** now appears in the list. Click the **Settings Icon** to modify it or the **Trash Icon** to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
+The **FluentCRM** **Integration** **Feed** now appears in the list. Click the **Edit** icon to modify it, the **Duplicate** icon to copy it, or the **Trash** icon to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
 
 ![Enable FluentCRM integration](/images/integrations/crm/fluentcrm-integration/enable-06-scaled.webp)
 

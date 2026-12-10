@@ -35,7 +35,7 @@ Once you enable Pipedrive, Fluent Forms asks for the **Pipedrive API Token** of 
 
 ### Connect Pipedrive with Fluent Forms
 
-1. Return to the **Pipedrive Settings** page. To open it, go to **Integrations** in the top bar and click **Manage** next to the module.
+1. Return to the **Pipedrive API Settings** page. To open it, go to **Integrations** in the top bar and click **Manage** next to the module.
 2. Paste the **API Token** you copied.
 3. Click **Save** to activate the **Pipedrive Integration** module.
 
@@ -60,7 +60,7 @@ On the form's **Configuration** page, go to **Integrations & Add-ons** → **Int
 
 ## Configure Pipedrive Integration Feed
 
-- **Feed Name:** Enter a name for your Pipedrive integration feed.
+- **Name:** Enter a name for your Pipedrive integration feed.
 - **Services:** Select the **Pipedrive** service you want to map to: **Person**, **Leads**, **Organization**, **Deal**, **Activity**, etc. Click the **Dropdown Arrow** to add mapping values.
 
 ![Add Integration Feed Pipedrive Integration](/images/integrations/crm/pipedrive-integration/add-new-integration-feed-08-scaled.webp)
@@ -72,14 +72,14 @@ Link your **Pipedrive Fields** with the **Form Fields**. Use the **Shortcode Arr
 
 ![Pipedrive Leads service fields](/images/integrations/crm/pipedrive-integration/add-new-integration-feed-08b-scaled.webp)
 
-- **Conditional Logic:** Turn on **Enable Conditional Logic** to run the integration only when your submission values match the conditions you set. See [Set up Forms with Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic).
-- **Status:** Enable this option to activate the feed.
+- **Conditional Logics:** Tick **Enable conditional logic** to run the integration only when your submission values match the conditions you set. See [Set up Forms with Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic).
+- **Enable This feed:** This toggle sits at the top of the feed editor. Keep it on to activate the feed.
 
 Click **Save** to save the integration feed.
 
 ![Add Integration Feed Pipedrive Integration](/images/integrations/crm/pipedrive-integration/add-new-integration-feed-09-scaled.webp)
 
-The feed now appears in the list. Click the **Settings Icon** to modify it or the **Trash Icon** to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
+The feed now appears in the list. Click the **Edit** icon to modify it, the **Duplicate** icon to copy it, or the **Trash** icon to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
 
 ![Enable Or Disable Integration Pipedrive Integration](/images/integrations/crm/pipedrive-integration/Enable-or-disable-integration-10-scaled.webp)
 

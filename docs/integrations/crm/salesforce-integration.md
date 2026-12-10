@@ -52,7 +52,7 @@ The steps below show how to get the Domain URL, Consumer Key, and Consumer Secre
 ![Create Connect App](/images/integrations/crm/salesforce-integration/Create-a-connect-app-05-scaled.webp)
 
 6. In the new window, enter the **Connected App Name**, **API Name**, and **Contact Email**.
-7. Check **Enable OAuth Settings** and **paste** the **Callback URL** from the **Global Setting** of the Fluent Forms Salesforce integration settings.
+7. Check **Enable OAuth Settings** and **paste** the **Callback URL** from the Fluent Forms **Salesforce Settings** page.
 
 ![Connected API](/images/integrations/crm/salesforce-integration/new-connected-api-06-scaled.webp)
 
@@ -76,7 +76,7 @@ The steps below show how to get the Domain URL, Consumer Key, and Consumer Secre
 ## Connect Salesforce with Fluent Forms
 
 1. Return to the **Salesforce Settings** page. To open it, go to **Integrations** in the top bar and click **Manage** next to the module.
-2. Paste your Salesforce **Domain URL**, **Consumer Key**, and **Consumer Secret** in the **Global settings** tab of **Salesforce**.
+2. Paste your **Salesforce Domain URL**, **Salesforce Consumer Key**, and **Salesforce Consumer Secret**.
 3. Click **Save** to activate the **Salesforce Integration** module.
 
 ![Paste Consumer](/images/integrations/crm/salesforce-integration/paste-consumer-10-scaled.webp)
@@ -106,14 +106,14 @@ After you select the Salesforce service, the settings for configuring Salesforce
 
 - **Feed Name:** Enter a name for your Salesforce integration feed.
 - **Salesforce Services:** Use the **Arrow Icon** to select the Salesforce service that receives your contacts. You can change it at any time. For example, select **Contact**, then map the fields with Salesforce.
-- **Conditional Logic:** Turn on **Enable Conditional Logic** to run the integration only when your submission values match the conditions you set. See [Set up Forms with Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic).
-- **Status:** Enable this option to activate the feed.
+- **Conditional Logics:** Tick **Enable conditional logic** to run the integration only when your submission values match the conditions you set. See [Set up Forms with Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic).
+- **Enable this feed:** This toggle sits at the top of the feed editor. Keep it on to activate the feed.
 
 Click **Save** to save the integration feed.
 
 ![Unnamed](/images/integrations/crm/salesforce-integration/unnamed-2-1.webp)
 
-The feed now appears in the list. Click the **Settings Icon** to modify it or the **Trash Icon** to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
+The feed now appears in the list. Click the **Edit** icon to modify it, the **Duplicate** icon to copy it, or the **Trash** icon to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
 
 ![Add Integration Salesforce Integration](/images/integrations/crm/salesforce-integration/add-new-integration-15-scaled.webp)
 

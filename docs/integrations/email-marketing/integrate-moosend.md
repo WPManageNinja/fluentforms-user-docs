@@ -70,7 +70,7 @@ Once you are on the **Configuration** page, go to **Integrations & Add-ons** →
 
 Here, you find a required field to set a **Name** for your integration feed according to your preference.
 
-Also, you must select the **MooSend Mailing List** from the dropdown where you want to send the submitted form data.
+Also, you must select a list from the **MooSend Mailing Lists** dropdown where you want to send the submitted form data.
 
 ![Moosend Mailing List](/images/integrations/email-marketing/integrate-moosend/8.-MooSend-Mailing-List-scaled.webp)
 

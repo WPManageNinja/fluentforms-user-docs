@@ -31,7 +31,7 @@ On the form's **Configuration** page, go to **Integrations & Add-ons** → **Int
 The feed settings open with these options:
 
 - **Name:** Enter a name for your feed. This field is required.
-- **Webhook URL:** Enter the Zapier Webhook URL that receives the Fluent Forms submission data. To get it, follow the steps in [Getting the Webhook URL from Zapier](#getting-the-webhook-url-from-zapier). To send data to a custom endpoint instead, see [How to Integrate Webhook with Fluent Forms](/integrate-webhook).
+- **Webhook Url:** Enter the Zapier Webhook URL that receives the Fluent Forms submission data. To get it, follow the steps in [Getting the Webhook URL from Zapier](#getting-the-webhook-url-from-zapier). To send data to a custom endpoint instead, see [How to Integrate Webhook with Fluent Forms](/integrate-webhook).
 - **Conditional Logics:** Run the integration only when your submission values match the conditions you set. See the [Conditional Logic guide](/set-up-forms-with-conditional-logic).
 
 Click **Save** when the setup is done. Zapier is now connected to this form.
@@ -68,7 +68,7 @@ Click **Save** when the setup is done. Zapier is now connected to this form.
 ![Copy Webhook URL](/images/integrations/automation/integrate-zapier/10.-copy-Webhook-URL.webp)
 
 6. Return to the **Zapier** feed in the form's **Configuration** → **Integrations & Add-ons** → **Integrations** page.
-7. Paste the **Webhook URL** you copied from **Zapier** into the **Webhook URL** field.
+7. Paste the **Webhook URL** you copied from **Zapier** into the **Webhook Url** field.
 8. Click **Save** to activate the **Zapier Integration**. You can also click **Send Data Sample** to test it.
 
 ![Paste Webhook URL](/images/integrations/automation/integrate-zapier/11.-Paste-Webhook-URL-scaled.webp)

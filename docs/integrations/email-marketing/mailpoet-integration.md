@@ -24,13 +24,13 @@ description: "MailPoet is an email plugin for WordPress Sites to design better e
 
 ### Enable MailPoet Integration
 
-In your **Fluent Forms Dashboard**, go to **Integrations**, search for **MailPoet**, and click the **Toggle** button to enable the **MailPoet** module.
+Go to **Integrations** in the **Fluent Forms Navbar**, search for **MailPoet**, and click the **Toggle** button to enable the **MailPoet** module.
 
 ![Enable MailPoet Fluent Forms](/images/integrations/email-marketing/mailpoet-integration/3.-Enable-MailPoet-scaled.webp)
 
 ### Integrate MailPoet in Fluent Forms
 
-Go to **Forms** in the **Fluent Forms Dashboard** and open the **Configuration** tab of the form where you want to add the feed.
+Go to **Forms** in the **Fluent Forms Navbar** and open the **Configuration** tab of the form where you want to add the feed.
 
 > [!Note]
 > If you do not have a form yet, see [Create a Form from Scratch](/create-a-form) or [Create a Form using Templates](/using-and-customizing-pre-built-quick-forms).
@@ -55,12 +55,12 @@ Go to **Integrations & Add-ons** → **Integrations**, click **Add New Integrati
 > **Send Confirmation Email** requires **MailPoet Pro** and a verified MailPoet account.
 
 - **Conditional Logic:** Run the MailPoet feed only when your form submission values match the conditions you set. Enable this option if you need it. See the [Fluent Forms Conditional Logic guide](/set-up-forms-with-conditional-logic).
-- **Status:** Uncheck **Enable This Feed** to save the feed as a draft. Keep it checked to make the feed active.
+- **Enable This feed:** Use the toggle at the top of the feed. Turn it off to save the feed as a draft. Keep it on to make the feed active.
 
-Click **Save** when the configuration is done.
+Click **Save** in the top right corner when the configuration is done.
 
 ![MailPoet Integration Feed](/images/integrations/email-marketing/mailpoet-integration/6.-MailPoet-Integration-Feed-Fluent-Forms.webp)
 
-The MailPoet feed now appears in the list. Click the **Toggle** button to disable the feed at any time. Click the **Settings** icon to edit it, or the **Trash** icon to delete it.
+The MailPoet feed now appears in the list. Click the **Toggle** button to disable the feed at any time. Click the **Edit** icon to change it, the **Copy** icon to duplicate it, or the **Trash** icon to delete it.
 
 ![Added MailPoet Integration Feed](/images/integrations/email-marketing/mailpoet-integration/7.-Added-MailPoet-integration-feed-scaled.webp)

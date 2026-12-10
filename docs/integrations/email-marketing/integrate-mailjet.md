@@ -89,7 +89,7 @@ Here, you find a required field to set a **Feed Name** for your integration feed
 
 Once you select the service, the feed settings open with these options:
 
-1. **Enable This feed:** Keep this toggle on to ensure this integration feed remains enabled, so all the actions of this feed work properly.
+1. **Enable this feed:** Keep this toggle on to ensure this integration feed remains enabled, so all the actions of this feed work properly.
 2. **Feed Name:** From here, you can change the name anytime if needed.
 3. **Mailjet Services:** From here, you can change the Mailjet service anytime if needed. Mailjet offers three services: **Contact**, **Template**, and **Send Email**. The steps here cover **Contact**.
 4. **Exclude the contact:** Select **Yes** or **No** to choose whether the contact is added to the exclusion list or not.

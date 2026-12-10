@@ -22,7 +22,7 @@ Integrating **Mautic** with **Fluent Forms** lets you send form submissions stra
 
 ## Enable Mautic Integration
 
-In your **Fluent Forms Dashboard**, go to **Integrations**, search for **Mautic**, and turn on the **Toggle** to enable the **Mautic** integration module. Then click the **Manage** button to open the settings.
+Go to **Integrations** in the **Fluent Forms Navbar**, search for **Mautic**, and turn on the **Toggle** to enable the **Mautic** integration module. Then click the **Manage** button to open the settings.
 
 ![Enabled Mautic Integrationmodule](/images/integrations/email-marketing/mautic-integration/3.-Enabled-Mautic-IntegrationModule-scaled.webp)
 
@@ -103,12 +103,12 @@ Set up your Mautic Integration Feed with these options:
 - **Last Active:** When enabled, Fluent Forms passes the lead creation time to the Mautic lead.
 - **Push IP Address:** When enabled, Fluent Forms passes the ipAddress to Mautic.
 - **Conditional Logics:** Run the Mautic integration only when your form submission values match the conditions you set. See the [Fluent Forms Conditional Logic guide](/set-up-forms-with-conditional-logic).
-- **Status:** Uncheck **Enable This Feed** to save the **Mautic Feed** as a draft. Keep it checked to make the feed active.
+- **Enable This feed:** Use the toggle at the top of the feed. Turn it off to save the **Mautic Feed** as a draft. Keep it on to make the feed active.
 
-Click **Save** to save your setup.
+Click **Save** in the top right corner to save your setup.
 
 ![Add Mautic Integration Feed Page](/images/integrations/email-marketing/mautic-integration/16.-Add-new-Mautic-Integration-Feed-page.webp)
 
-The Mautic Integration Feed now appears in the list. Click the **Toggle** button to disable the feed at any time. Click the **Settings** icon to edit it, or the **Trash** icon to delete it.
+The Mautic Integration Feed now appears in the list. Click the **Toggle** button to disable the feed at any time. Click the **Edit** icon to change it, the **Copy** icon to duplicate it, or the **Trash** icon to delete it.
 
 ![Enabled Mautic Integration Feed](/images/integrations/email-marketing/mautic-integration/17.-Enabled-Mautic-Integration-Feed-scaled.webp)

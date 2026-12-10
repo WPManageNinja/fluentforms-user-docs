@@ -79,7 +79,7 @@ Enter a **Name** for your integration feed. This field is required. Then select 
 After you select the list, the feed settings open with these options:
 
 1. **Name:** Change the feed name at any time.
-2. **List:** Change the Mailchimp list at any time.
+2. **Mailchimp List:** Change the Mailchimp list at any time.
 3. **Map Fields:** Link your Mailchimp fields with your form fields. Use the shortcode arrow to select the form field value for each Mailchimp field.
 4. **Interest Group:** Map your Mailchimp interest group here.
 5. **Tags:** Add tags to Mailchimp contacts with a comma-separated list (e.g. new lead, crucial users, web source). Commas within a merge tag value create a single tag. You can also use shortcodes as tags. **Enable Dynamic Tag Input** lets Mailchimp add customized tags based on submission values and your conditions.
@@ -88,7 +88,7 @@ After you select the list, the feed settings open with these options:
 8. **Enable ReSubscription:** Re-add subscribers who are inactive or were previously unsubscribed to the active list.
 9. **Mark as VIP Contact:** Mark contacts as VIP when this option is enabled.
 10. **Conditional Logics:** Run this Mailchimp integration based on submission values and your conditional logic. See the [Conditional Logic guide](/set-up-forms-with-conditional-logic).
-11. **Enable This Feed:** Keep this toggle on at the top of the feed so all actions run.
+11. **Enable This feed:** Keep this toggle on at the top of the feed so all actions run.
 
 ![Enable This Feed](/images/integrations/email-marketing/integrate-mailchimp/12.-Enable-This-Feed.webp)
 

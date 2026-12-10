@@ -75,15 +75,15 @@ On the form's **Configuration** page, go to **Integrations & Add-ons** → **Int
 - **Custom Fields:** Enter your own Drip custom field label and select the form field that supplies its value.
 - **Contact Tags:** Enter the custom tags for the Drip contact list (e.g., new lead, FluentForms, web source). Commas within a merge tag value create a single tag. You can add tags manually or dynamically with form field values.
 - **Remove Tags:** Choose the tags to remove from contacts during the sync.
-- **Conditional Logic:** Turn on **Enable Conditional Logic** to run the integration only when your submission values match the conditions you set. See [Set up Forms with Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic).
+- **Conditional Logics:** Tick **Enable conditional logic** to run the integration only when your submission values match the conditions you set. See [Set up Forms with Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic).
 - **EU Consent:** The Default option does not grant GDPR consent. The Granted option grants GDPR consent. To collect consent directly on the form, add a [GDPR agreement field](/gdpr-agreement-field).
-- **Status:** Enable this option to activate the feed.
+- **Enable This feed:** This toggle sits at the top of the feed editor. Keep it on to activate the feed.
 
 Click **Save** when the setup is done. Drip is now connected to this form.
 
 ![Add Configuration Drip Integration](/images/integrations/crm/drip-integration/add-new-configuration-08-2.webp)
 
-The feed now appears in the list. Click the **Settings Icon** to modify it or the **Trash Icon** to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
+The feed now appears in the list. Click the **Edit** icon to modify it, the **Duplicate** icon to copy it, or the **Trash** icon to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
 
 ![Done Integration Fields](/images/integrations/crm/drip-integration/Done-integration-fields-09-scaled.webp)
 

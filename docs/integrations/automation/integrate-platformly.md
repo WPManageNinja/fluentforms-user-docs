@@ -63,7 +63,7 @@ To create a new project, click the **Plus Icon** in the top right corner. To edi
 
 ![Paste API Key And Project ID](/images/integrations/automation/integrate-platformly/9.-Paste-the-API-Key-and-Project-ID-scaled.webp)
 
-Fluent Forms now shows that your Platformly is connected. Click **Verify Connection Again** to verify the connection, or **Disconnect Platformly** to disconnect it.
+Fluent Forms now shows that your Platformly is connected. Click **Verify connection again** to verify the connection, or **Disconnect Platformly** to disconnect it.
 
 ![Verify Or Disconnect Platformly](/images/integrations/automation/integrate-platformly/10.-Verify-or-Disconnect-Platformly-scaled.webp)
 
@@ -96,13 +96,13 @@ After you select the segment, the feed settings open with these options:
 
 6. **Note:** Write a note for the contacts. You can also use shortcodes to send dynamic data to Platformly.
 7. **Conditional Logics:** Run the Platformly integration only when your submission values match the conditions you set. See the [Conditional Logic guide](/set-up-forms-with-conditional-logic).
-8. **Enable This Feed:** Check this option to keep the feed enabled so all its actions run.
+8. **Enable This feed:** Turn on this toggle at the top of the feed editor to keep the feed enabled so all its actions run.
 
 Click **Save** when the setup is done. Platformly is now connected to this form.
 
 ![Save Feed Button Integrate Platformly](/images/integrations/automation/integrate-platformly/14.-Save-Feed-button-scaled.webp)
 
-The **Platformly Integration Feed** now appears in the list. Click the **Settings Icon** to modify it or the **Trash Icon** to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
+The **Platformly Integration Feed** now appears in the list. Click the **Edit** icon to modify it, the **Duplicate** icon to copy it, or the **Trash** icon to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
 
 ![Added Platformly Integration Feed](/images/integrations/automation/integrate-platformly/15.-Added-Platformly-Integration-Feed-scaled.webp)
 
