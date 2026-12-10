@@ -25,13 +25,13 @@ This section has these options:
  * **Suggestions:** Pick a ready-made prompt, such as **Newsletter Signup**, **Book Appointment**, **Customer Feedback**, **Event Signup**, **Membership Join**, **Product Review**, **Job Application**, **Donation Support**, or **Onboarding Checklist**. Fluent Forms adds the prompt to the box.
  * **Add specific questions:** Click this to add detail about the information you want in your form.
 
-For example, to collect reviews for your products, choose the **Product Review** suggestion. You can also add your own instructions.
+For example, to collect reviews for your products, choose the **Product Review** suggestion or describe the form in your own words. You can also add your own instructions.
 
 Click **Generate the Form**.
 
 ![Fluent Forms AI create](/images/creating-forms/form-builder-basics/create-a-form-with-ai/3.-Create-button.webp)
 
-Fluent Forms AI generates the **Product Review Form**.
+Fluent Forms AI generates the form and opens it in the **Editor**.
 
 To rename the form, click the **Pencil Icon** next to the form name at the top left.
 

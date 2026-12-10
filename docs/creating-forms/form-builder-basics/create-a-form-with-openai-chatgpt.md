@@ -17,7 +17,7 @@ Enable the **OpenAI ChatGPT** module before you create a form with it. For the f
 2. Search for **OpenAI ChatGPT** in the **Search** box.
 3. Turn on the **Toggle** to enable the module.
 
-You also need to add your OpenAI API key before you can generate forms.
+You also need to add your OpenAI API key before you can generate forms. Click **Manage** next to the toggle to open the **OpenAI ChatGPT** settings and add your key.
 
 ![Enable ChatGPT module](/images/creating-forms/form-builder-basics/create-a-form-with-openai-chatgpt/1.-Enable-OpenAI-ChatGPT--scaled.webp)
 
@@ -31,8 +31,9 @@ The **Create A New Form** window opens. Use the **Create a Form Using AI** secti
 
 ![ChatGPT AI tab](/images/creating-forms/form-builder-basics/create-a-form-with-openai-chatgpt/3.-Create-Using-ChatGPT-tab-1.webp)
 
-With the **OpenAI ChatGPT** module enabled, the AI prompt generates your form with ChatGPT. The section has these options:
+With the **OpenAI ChatGPT** module enabled and your API key saved, the section has these options:
 
+ * **Choose a model:** Select **OpenAI ChatGPT** to generate the form with ChatGPT. **OpenAI ChatGPT** is selected by default. Select **Fluent Forms AI-Assisted** to use the built-in Fluent Forms AI instead.
  * **Prompt box:** Enter the title or purpose of the form you want, such as a survey, payment, or registration form.
  * **Suggestions:** Pick a pre-built prompt. Fluent Forms adds it to the box.
  * **Add specific questions:** Add detailed instructions about the information you want in your form.

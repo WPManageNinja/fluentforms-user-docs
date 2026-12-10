@@ -14,7 +14,7 @@ This guide shows you how to enable and customize the login requirement in Fluent
 
 ## Select your form
 
-Open **Forms** from the Fluent Forms navbar and choose the form you want to protect.
+Go to **Forms** in the top navbar and click the title of the form you want to protect.
 
 ![Select form](/images/configuring-forms/form-settings/user-login-requirement/user-login-form-01-scaled.webp)
 
@@ -26,7 +26,7 @@ Open the **Configuration** tab and go to **Scheduling & Restrictions**. Turn on 
 
 ## Customize logged-out message
 
-Enter the message in **Require Login Message**. Visitors who are not logged in see this message instead of the form. The field supports shortcodes and HTML, so you can add a login link. The default is "You must be logged in to submit the form."
+Enter the message in **Require Login Message**. Visitors who are not logged in see this message instead of the form. The message is plain text. Fluent Forms removes any HTML tags when you save, so you cannot add a clickable login link here. The default is "You must be logged in to submit the form."
 
 **For example:** "You must be logged in to submit this form. Please log in or register to continue."
 

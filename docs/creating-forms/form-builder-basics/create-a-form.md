@@ -75,7 +75,15 @@ Then click the copy icon next to the form shortcode in the top bar to copy it.
 
 ![Save and shortcode](/images/creating-forms/form-builder-basics/create-a-form/8.-Save-form-copy-shortcode-and-Preview-scaled.webp)
 
-Paste the shortcode into the **Page** or **Post** where you want the form to appear.
+You can also click the **Embed in a page** (`</>`) icon in the top bar. The **Embed in a Page** window opens with these options:
+
+* **Select Existing Page:** Add the form to a page you already have.
+* **Create New Page:** Create a new page with the form on it.
+* **Use a Shortcode:** Click **Copy** to copy the shortcode and paste it into any page, post, or widget area.
+
+![Embed in a Page window](/images/creating-forms/form-builder-basics/create-a-form/embed-in-a-page.webp)
+
+To add the shortcode yourself, paste it into the **Page** or **Post** where you want the form to appear.
 
 ![Paste form shortcode](/images/creating-forms/form-builder-basics/create-a-form/shortcode-paste.webp)
 

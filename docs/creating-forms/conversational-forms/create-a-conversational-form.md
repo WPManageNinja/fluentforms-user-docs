@@ -25,11 +25,12 @@ A dialog opens with several options. Click **Conversational Form**.
 The **Editor** page of your new conversational form opens. Add fields from the **Input Fields** tab on the right and customize them.
 
 > [!Note]
-> Conversational forms do not support every field. Container fields, Repeater, Form Step, Accordion, Chained Select, Shortcode, Action Hook, Color Picker, and Post and Taxonomy fields are not available. If you convert an existing form, unsupported fields are not carried over.
+> Conversational forms do not support every field. Shortcode, Action Hook, Form Step, Custom Submit Button, Net Promoter Score, Chained Select Field, Color Picker Field, Repeat Field, POST/CPT Selection, Containers, and Repeater Containers are not available. If you convert an existing form, you may lose the data of these fields.
 
 Hover over a field to see these options:
 
 * **Drag & Drop:** Move the field up or down.
+* **Arrows:** Move the field one step up or down.
 * **Edit:** Click the **Pencil Icon** to open the **Customize** tab on the right.
 * **Duplicate:** Click this button to duplicate the field.
 * **Delete:** Click the **Trash Icon** to delete the field.

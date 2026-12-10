@@ -48,10 +48,10 @@ The **Form Messages** tab sets the text your visitors see while they fill out th
  * **Skip Button Text:** Set the text of the Skip button.
  * **Keyboard instruction to go to the next question:** Add an instruction that tells users how to move to the next question.
  * **Hint for making a line break in Textarea:** Add a hint that tells users how to make a line break in a Textarea.
- * **Hint for multiple selections:** Add a hint that tells users they can select multiple options.
+ * **Hint for multiple selection:** Add a hint that tells users they can select multiple options.
  * **Key Hint Label:** Add a key hint label.
  * **Confirm Button Text:** Set the text of the Confirm button. The default is "OK".
- * **Hint for Single Selection:** Add a hint that tells users they can select one option.
+ * **Hint for single selection:** Add a hint that tells users they can select one option.
  * **Progress Text:** Set the progress text. The available variables are {percent}, {step}, and {total}.
  * **Invalid Input Message:** Set the message users see when they fill a field incorrectly.
  * **Default Placeholder:** Set the default placeholder text for fields.
@@ -76,12 +76,17 @@ The **Behavior** tab controls how the conversational form works. Turn each optio
 
 ### Share the Form
 
-To share your form, go to **Configuration** in the top bar and open **Share & Embed** under **Sharing & Meta**. You can share the form by a unique URL (Pro), or embed it with a shortcode in a page or post. The options are:
+To share your form, go to **Configuration** in the top bar and open **Share & Embed** under **Sharing & Meta** in the left menu. You can share the form by its direct URL, or embed it with a shortcode in a page or post. The options are:
 
- * **Share Via Direct URL (Pro):** Get the link or share it on social sites.
+ * **Pretty URL (Pro):** Turn this on and enter a **URL Slug** to give the form a clean, memorable link. Click **Save** to keep the slug.
+ * **Share Via Direct URL:** Copy the direct link to the form, or share it on Facebook, X, LinkedIn, or by email with the **Share to** icons.
+ * **Email Share:** Copy a ready-made message with the form link. Click **Copy Email Text**.
+ * **QR Code (Pro):** Share the form in print or in person. Click **Download SVG** or **Copy SVG**.
  * **Shortcode for Conversational Form:** Paste the shortcode into a Page or Post.
  * **Shortcode for Classic Form:** Use this shortcode to show the classic version of the form.
- * **Embed via HTML Code:** Use this code to show the form on another domain, another site, or outside WordPress. You can customize the height property.
+ * **Embed via HTML Code:** Use this code to show the form on another domain, another site, or outside WordPress. Click **Copy Embed Code**. You can customize the height property.
+
+The **Sharing & Meta** menu also has **Meta & Messages** and **Per Step Save**.
 
 ![Share conversational form](/images/creating-forms/conversational-forms/design-a-conversational-form/4.-Share-tab-scaled.webp)
 

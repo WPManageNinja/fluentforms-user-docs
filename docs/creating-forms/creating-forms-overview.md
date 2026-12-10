@@ -13,7 +13,7 @@ Start here to learn the core building blocks. The drag-and-drop editor lets you 
 - [Create a Form](/create-a-form) — build and publish your first form with the drag-and-drop editor.
 - [Pre-built Quick Forms](/using-and-customizing-pre-built-quick-forms) — launch faster with ready-made templates you can customize.
 - [Create with Fluent Forms AI](/create-a-form-with-ai) — describe what you need and let AI generate the form for you.
-- [Create with OpenAI ChatGPT](/create-a-form-with-openai-chatgpt) — connect your own OpenAI key to draft forms from a prompt.
+- [Create with OpenAI ChatGPT](/create-a-form-with-openai-chatgpt) (Pro) — connect your own OpenAI key to draft forms from a prompt.
 
 ## Conversational Forms
 

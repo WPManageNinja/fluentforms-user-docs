@@ -14,7 +14,7 @@ This guide shows you how to block blank form submissions.
 
 ## Access Form Settings
 
-Go to **Forms** in the Fluent Forms Navbar and select the form you want to protect from blank submissions.
+Go to **Forms** in the top navbar and click the title of the form you want to protect from blank submissions.
 
 ![Select form](/images/configuring-forms/form-settings/restrict-blank-form-submission/form-settings-blank-form-01-scaled.webp)
 
