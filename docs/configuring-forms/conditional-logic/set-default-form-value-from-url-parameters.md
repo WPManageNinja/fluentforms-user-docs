@@ -10,7 +10,7 @@ This guide shows you how to set default form values from URL parameters.
 
 ## Add or select the Field
 
-Go to **Forms** in the top navbar and click **Edit** on the form you want to pre-fill. This opens the **Editor**.
+Go to **Forms** in the top navbar and click the title of the form you want to pre-fill. This opens the **Editor**.
 
 > [!Note]
 > If you do not have any existing forms, read [Create a Form from Scratch](/create-a-form) or [Create a Form using Templates](/using-and-customizing-pre-built-quick-forms) to create a new one.

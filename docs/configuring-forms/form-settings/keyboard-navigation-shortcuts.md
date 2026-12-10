@@ -29,7 +29,6 @@ These shortcuts work in the form editor for admins who build forms. They do not 
 - **Ctrl + Z:** Undo your last change in the editor.
 - **Ctrl + Shift + Z:** Redo the change you just undid.
 - **Delete or Backspace:** Remove the selected field. This works when your cursor is not inside a text box.
-- **Ctrl + K:** Open the global search.
 
 You can also use your browser's standard **Tab** and **Shift + Tab** keys to move forward and backward between fields, options, and buttons in the editor.
 

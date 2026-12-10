@@ -10,7 +10,7 @@ This guide shows you how to set unique field validation.
 
 ## Access Validate as Unique
 
-Go to **Forms** in the top navbar and click **Edit** to open the **Editor** of your form. 
+Go to **Forms** in the top navbar and click the title of your form to open its **Editor**.
 
 >[!Note]
 >If you do not have any existing forms, read [Create a Form from Scratch](/create-a-form) or [Create a Form using Templates](/using-and-customizing-pre-built-quick-forms) documentation to create a new one.

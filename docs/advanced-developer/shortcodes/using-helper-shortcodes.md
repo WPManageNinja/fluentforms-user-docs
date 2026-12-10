@@ -109,7 +109,7 @@ While slots remain, it shows the number. When all 20 slots are filled, it shows 
 
 ### Show Total Entries Based on Payment Status
 
-For payment forms, you can filter the entries shown based on their payment status. The available statuses are paid, pending, failed, refunded, partially-refunded, and processed.
+For payment forms, you can filter the entries shown based on their payment status. The available statuses are paid, processing, pending, failed, refunded, partially-refunded, and cancelled.
 
 - **Show All (Default):** `[fluentform_info id="9" payment_status="all"]`
 
@@ -139,7 +139,7 @@ To show a specific value from a single form submission, use the **[ff_entry]** s
 - **form_id:** The form ID.
 - **serial_number:** The serial number of the entry. It is the entry number you see in the **Entries** list.
 - **field:** The name attribute of the field you want to show, such as `email`.
-- **is_html:** Show the value as HTML. The default is `true`.
+- **is_html:** Add `is_html="true"` to show the formatted (HTML) value of the field. If you leave it out, the shortcode shows the raw value.
 
 ```
 [ff_entry form_id="9" serial_number="1" field="email"]
@@ -152,7 +152,7 @@ To show the entry a user just submitted, for example on a confirmation message, 
 ```
 
 > [!Note]
-> The **[ff_entry]** shortcode only shows entry data to users who can view entries and to the person who submitted that entry. Other visitors see nothing.
+> The **[ff_entry]** shortcode only shows entry data to users who can view entries and to the logged-in user who submitted that entry. Other visitors see the message "No entry found." If the form does not exist, it shows "Form not found."
 
 ### Display GET Parameter Value
 

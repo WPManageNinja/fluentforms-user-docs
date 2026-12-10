@@ -14,7 +14,7 @@ This guide shows you how to customize error messages.
 
 ## Configure error messages for a field
 
-Go to **Forms** in the Fluent Forms navbar and select the form you want to configure.
+Go to **Forms** in the top navbar and click the title of the form you want to configure. The form **Editor** opens.
 
 ![Fluent Forms form list](/images/configuring-forms/form-settings/error-message-customization/edit-form-01-6-scaled.webp)
 

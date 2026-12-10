@@ -10,7 +10,7 @@ This guide shows you how to schedule your form.
 
 ## Access the Form settings
 
-Go to **Forms** in the top navbar. Click **Edit** on the form you want to schedule to open its **Editor**.
+Go to **Forms** in the top navbar. Click the title of the form you want to schedule to open its **Editor**.
 
 Click the **Configuration** tab in the top bar and select **Scheduling & Restrictions** in the left rail. This panel also holds the [form restrictions](/form-restrictions-feature) options.
 

@@ -13,7 +13,7 @@ This guide shows you how to add calc values to the repeat field and calculate a 
 
 ## Add Calculations in Repeat Fields
 
-Go to **Forms** in the **Fluent Forms Navbar**. Create a new form or open an existing one.
+Go to **Forms** in the top navbar. Create a new form, or click the title of an existing one to open its **Editor**.
 
 > [!Note]
 > If you do not have any existing forms, read [Create a Form from Scratch](/create-a-form) or [Create a Form using Templates](/using-and-customizing-pre-built-quick-forms) to create a new one.

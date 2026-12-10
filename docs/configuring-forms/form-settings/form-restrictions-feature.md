@@ -10,7 +10,7 @@ This guide shows you how to limit entries in Fluent Forms.
 
 ## Access the Form Settings
 
-Go to **Forms** in the top navbar. Click **Edit** on the form you want to restrict to open its **Editor**.
+Go to **Forms** in the top navbar. Click the title of the form you want to restrict to open its **Editor**.
 
 > [!Note]
 > If you do not have any existing forms, read [Create a Form from Scratch](/create-a-form) or [Create a Form using Templates](/using-and-customizing-pre-built-quick-forms) to create a new one.

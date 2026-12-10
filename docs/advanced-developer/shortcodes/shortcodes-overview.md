@@ -13,8 +13,8 @@ Use these shortcodes in pages, posts, and widgets.
 - `[fluentform id="1"]` displays a form. You can also set `title`, `css_classes`, `permission`, `permission_message`, `type` (`classic` or `conversational`), and `theme`.
 - `[fluentform_modal]` (Pro) shows a form in a popup. See [Modal Popup (Lightbox)](/modalpopuplightbox).
 - `[fluentform_survey]` (Pro) shows survey and poll results. See [Surveys and Polls](/surveys-and-polls).
-- `[fluentform_payments]` (Pro) lists the payments and subscriptions of the logged-in user. Use `type`, `payment_statuses`, and `subscription_statuses` to filter the list. See [Configure Payment Settings](/configure-payment-settings).
-- `[fluentform_payment_view]` (Pro) shows the payment receipt on the page you select in the payment settings. See [Configure Payment Settings](/configure-payment-settings).
+- `[fluentform_payments]` lists the payments and subscriptions of the logged-in user. Use `type`, `payment_statuses`, and `subscription_statuses` to filter the list. See [Configure Payment Settings](/configure-payment-settings).
+- `[fluentform_payment_view]` shows the payment receipt on the page you select in the payment settings. See [Configure Payment Settings](/configure-payment-settings).
 
 ## Helper Shortcodes
 

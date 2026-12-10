@@ -10,7 +10,7 @@ Conditional logic is also available for email notifications and confirmations (P
 
 ## Enabling Conditional Logic in a Field
 
-Go to **Forms** in the **Fluent Forms Navbar** or the **WordPress Left Sidebar**. Click **Edit** on the form where you want to use **Conditional Logic** to open its **Editor**.
+Go to **Forms** in the top navbar. Click the title of the form where you want to use **Conditional Logic** to open its **Editor**.
 
 > [!Note]
 > If you do not have any existing forms, read [Create a Form from Scratch](/create-a-form) or [Create a Form using Templates](/using-and-customizing-pre-built-quick-forms) to create a new one.
@@ -108,4 +108,4 @@ This is a **preview** of a form where the user met **All Conditions** under **Gr
 
 ![Preview Group Two Conditionals Set up Forms with](/images/configuring-forms/conditional-logic/set-up-forms-with-conditional-logic/10.-Preview-of-Group-two-Conditionals.webp)
 
-The condition operators for text fields are: equal, not equal, greater than, less than, greater than or equal, less than or equal, includes, not includes, starts with, ends with, and Regex match. A **Checkbox** parameter offers only equal and not equal.
+The condition operators for text and number fields are: equal, not equal, greater than, less than, greater than or equal, less than or equal, includes, not includes, starts with, ends with, and Regex match. Fields with preset options, such as **Dropdown**, **Radio Field**, **Checkbox**, and **Payment Item**, offer only equal and not equal. A **Ranking** field offers list match and list not match.

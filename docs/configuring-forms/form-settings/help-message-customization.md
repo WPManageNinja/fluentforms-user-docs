@@ -16,7 +16,7 @@ This guide shows you how to add a help message to a field and choose where it ap
 
 You can set the default placement of help messages across your site.
 
-Click the **Global Settings** gear icon in the top Fluent Forms navbar. In the left sidebar, open **General** and click **Layout**.
+Click the **Global Settings** gear icon at the top right of the Fluent Forms navbar. In the left sidebar, open **General** and click **Layout**.
 
 Find **Help Message Placement** and choose where the help message appears:
 
@@ -31,7 +31,7 @@ Click **Save** in the top right corner to apply the layout to all forms.
 
 ## Add Help Message to a Form Field
 
-Go to **Forms** in the Fluent Forms Navbar and select the form you want to customize.
+Go to **Forms** in the top navbar and click the title of the form you want to customize. The form **Editor** opens.
 
 ![Select form](/images/configuring-forms/form-settings/help-message-customization/edit-form-01-5-scaled.webp)
 
