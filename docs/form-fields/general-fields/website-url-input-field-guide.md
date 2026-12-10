@@ -46,9 +46,9 @@ These options in the **Customize** tab configure the **Website URL** field.
 
 **D. Placeholder:** Set the text shown while the field is empty, so users know what to enter. This is the HTML input placeholder attribute.
 
-**E. Required:** Choose whether users can submit the form with this field empty.
+**E. Required:** Turn this on so users cannot submit the form with this field empty. When it is on, a **Global Error Message** toggle appears. Leave it on to show the site-wide message (**This field is required** by default), or turn it off and enter a **Custom Error Message** for this field only. Learn more in [Error Message Customization](/error-message-customization).
 
-**F. Validate URL:** Select **Yes** to show an **Error** message when a user enters an invalid URL. Select **No** to skip this check.
+**F. Validate URL:** This toggle is on by default, so Fluent Forms shows an error when a user enters an invalid URL. The default message is **This field must contain a valid url**. Turn off **Global Error Message** under it to write your own message, or turn off **Validate URL** to skip this check.
 
 ![Basic Options Fluent Forms](/images/form-fields/general-fields/website-url-input-field-guide/Basic-options-04-12-scaled.webp)
 

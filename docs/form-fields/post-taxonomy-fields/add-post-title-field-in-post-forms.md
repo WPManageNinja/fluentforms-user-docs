@@ -43,7 +43,7 @@ Configure **Post Title** labels and field behavior:
 
 **E. Label Placement:** Set where the label appears. The options are **Top**, **Right**, **Bottom**, **Left**, **Hide Label**, and **Default**. **Default** uses your global label placement settings.
 
-**F. Required:** Select the **Yes** radio button to make this field mandatory for a successful submission. Select **No** to make it optional.
+**F. Required:** Turn on the **Required** toggle to make this field mandatory for a successful submission. Leave it off to make it optional.
 
 ![Post Tilte Option](/images/form-fields/post-taxonomy-fields/add-post-title-field-in-post-forms/4.-Post-Tilte-option-scaled.webp)
 

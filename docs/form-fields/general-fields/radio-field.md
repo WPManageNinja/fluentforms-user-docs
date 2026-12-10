@@ -46,29 +46,23 @@ These options in the **Customize** tab configure the **Radio Field.**
 
 **D. Options:** Define the radio options:
 
-- **Create Options:** Add the items for users to choose from.
+- **Create Options:** Type each option's label in its row. Click **Add Option** to add a row, and click the trash icon to remove one.
 
-- **Set Default Options:** Checkmark an option to set it as the default selection.
+- **Set Default Option:** Click the circle in a row to make that option the default selection. Click **Clear Selection** to remove the default.
 
-- **Show Values:** Display values for admin ease during submissions.
+- **Rearrange Options:** Drag the handle on the left of a row to reorder the options.
 
-- **Rearrange Options:** Drag and drop options to reorder them.
+**E. Show Values, Calc Values & Photo:** Check **Show Values** to give each option a separate value. The value is what Fluent Forms saves, while users see the label. Check **Calc Values** to give each option a number to use in [numeric calculations](/numeric-calculation). Check **Photo** (Pro) to add an image to each option. See [Image Button Layout](#image-button-layout) below.
 
-- **Add/Delete Options:** Use the **Plus Icon** to add new options or insert options between existing ones.
+**F. Bulk Edit / Predefined Data Sets:** Edit all options at once as text, or choose a predefined data set (for example, countries or states) instead of adding each option manually. This button is hidden while **Calc Values** or **Photo** is checked.
 
-**E. Show & Calc Value:** Use **Show Values** to display your data and **Calc Values** to perform [numeric calculations](/numeric-calculation).
+**G. Layout:** Choose a layout for the options. Available layouts are **Default**, **Inline Layout**, **Button Type Styles**, **2-Column Layout**, **3-Column Layout**, **4-Column Layout**, and **5-Column Layout**.
 
-Click the **Photo** option to add photos to the field.
+**H. Shuffle the available options:** Check this to show the radio options in a random order to each user.
 
-**F. Bulk Edit/Predefined Data Sets:** Choose a predefined data set for the radio options, or import one, instead of adding each option manually. This suits lists like countries or states.
+**I. Required:** Turn on **Required** to make users select an option before they submit. When it is on, a **Global Error Message** toggle appears. Leave it on to show the site-wide message (**This field is required** by default), or turn it off and enter a **Custom Error Message** for this field only. Learn more in [Error Message Customization](/error-message-customization).
 
-**G. Shuffle the available options:** Turn this on to show the radio options in a random order to each user.
-
-**H. Layout:** Choose a layout for the options. Available layouts are **Default**, **Inline Layout**, **Button Type Styles**, **2-Column Layout**, **3-Column Layout**, **4-Column Layout**, and **5-Column Layout**.
-
-**I. Enable "Other" Option:** Turn this on to let users pick **Other** and type their own answer. You can then set an **Other Option Label**, an **Other Option Placeholder**, and an **Other Option Required Message**. The message shows when a user selects **Other** and leaves the text box empty.
-
-**J. Required:** Turn on **Required** to make users select an option before they submit.
+**J. Enable "Other" Option (Pro):** Check this to add an **Other** choice where users type their own answer. You can then set the **Other Option Label** (default **Other**), the **Other Option Placeholder** (default **Please specify...**), and the **Other Option Required Message**. The message shows when a user selects **Other** and leaves the text box empty.
 
 ![Basic Options](/images/form-fields/general-fields/radio-field/Basic-options-04-8-scaled.webp)
 
@@ -86,7 +80,7 @@ Advanced settings let you adapt the field to specific use cases.
 
 **E. Conditional Logic:** Create rules that show or hide the field based on submission values. To learn more, read [Set up Forms with Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic). 
 
-![Advanced Option X439](/images/form-fields/general-fields/radio-field/Advanced-option-05-1-1024x439.webp)
+![Advanced Options](/images/form-fields/general-fields/radio-field/Advanced-option-05-1-1024x439.webp)
 
 ## Embedding the Form on Your Website
 
@@ -104,15 +98,15 @@ Here is the form with the **Radio** field added.
 
 ### Image Button Layout
 
-1. Enable the **Photo** option in the radio field’s options.
-2. Upload an image for each option in the **Photo** setting.
+1. Check **Photo** (Pro) above the radio field’s options.
+2. Add an image to each option with the image box that appears in each option row.
 
 ![Photo](/images/form-fields/general-fields/radio-field/Photo-08-1-scaled.webp)
 
-3. In the field options, select **Button Type Styles** from the **Layout** dropdown.
+3. Select **Button Type Styles** from the **Layout** dropdown.
 
 ![Button Layout Radio Field](/images/form-fields/general-fields/radio-field/button-layout-09-scaled.webp)
 
-The radio field now shows clickable image options.
+The radio field now shows clickable image options. The selected option is highlighted.
 
 ![Button Style Preview Radio Field](/images/form-fields/general-fields/radio-field/button-style-preview-10.webp)

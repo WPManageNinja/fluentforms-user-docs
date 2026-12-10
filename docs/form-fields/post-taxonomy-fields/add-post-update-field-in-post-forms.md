@@ -41,7 +41,7 @@ Configure **Post Update** labels and post selection options:
 
 **D. Label Placement:** Set where the label appears. The options are **Top**, **Right**, **Bottom**, **Left**, **Hide Label**, and **Default**. **Default** uses your global label placement settings.
 
-**E. Filter Posts:** Select which posts to show in your form.
+**E. Filter Posts:** Select which posts to show in your form: **All Post** or **Current User Post**. **Current User Post** lists only posts written by the logged-in user, and the field is hidden from logged-out visitors.
 
 **F. Extra Query Parameter:** Provide the **Post Query Parameter** for further filtering. To learn more about the Extra Query Parameter, see the [Post Selection Module in Fluent Forms](/post-selection-module).
 
@@ -73,21 +73,21 @@ Configure the **Post Feed**. This step is **mandatory** to make your **Post Form
 
 The **Post Update** field works only when the post feed’s **Submission Type** is set to **Update Post**. To set it:
 
-1. On the **Editor** page, go to **Configuration**. Open the **Post Feeds** tab in the left sidebar and click the **Settings Icon** to open the existing feed.
+1. In the form's top bar, click **Configuration**. In the left sidebar, open **Integrations & Add-ons** and click **Post Feeds**. Click the **Edit** (pencil) icon on the feed row to open the existing feed.
 
 > [!Note]
-> If you do not have a **Post Feed** yet, click **+ Add Post Feed** under **Configuration → Post Feeds**. See [How to Create a Post Form with Fluent Forms](/create-a-post-form) for the full feed setup process.
+> If you do not have a **Post Feed** yet, click **Add Post Feed** at the top right of the **Post Feeds** page. See [How to Create a Post Form with Fluent Forms](/create-a-post-form) for the full feed setup process.
 
 ![Add Post Feed](/images/form-fields/post-taxonomy-fields/add-post-update-field-in-post-forms/6.-Add-Post-Feed-scaled.webp)
 
-2. A pop-up page opens with the Post Feed settings.
+2. The feed settings page opens.
 
 3. Select **"Update Post"** as the **Submission Type**. This gives the form access to all existing posts from your WordPress site. Without it, the **Post Update** field does not appear in your **Post Form**.
 
 > [!Note]
 > Use the **Post Feed** settings to map your post fields, then save the feed. For the full workflow, see [How to Create a Post Form with Fluent Forms](/create-a-post-form).
 
-4. Click **Save Feed**. Your **Post Feed** is configured and the **Post Update** field works.
+4. Click **Save** at the top right. Your **Post Feed** is configured and the **Post Update** field works.
 
 ![Update Post Option](/images/form-fields/post-taxonomy-fields/add-post-update-field-in-post-forms/7.-Update-Post-option-scaled.webp)
 

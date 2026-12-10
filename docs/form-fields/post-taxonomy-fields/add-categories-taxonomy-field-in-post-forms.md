@@ -46,7 +46,7 @@ Configure **Categories** labels, taxonomy display type, and validation:
 
 **D. Placeholder:** Set the text shown while the field is empty, so users know what to enter. This is the HTML input placeholder attribute.
 
-**E. Required:** Select the **Yes** radio button to make this field mandatory for a successful submission. Select **No** to make it optional.
+**E. Required:** Turn on the **Required** toggle to make this field mandatory for a successful submission. Leave it off to make it optional.
 
 **F. Taxonomy Field Type:** Choose one of **four options** to display the Categories Taxonomy field:
 

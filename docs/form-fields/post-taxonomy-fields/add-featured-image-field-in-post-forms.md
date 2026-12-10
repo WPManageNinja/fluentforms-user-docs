@@ -45,13 +45,15 @@ Configure **Featured Image** labels and upload options:
 
 **F. Label Placement:** Set where the label appears. The options are **Top**, **Right**, **Bottom**, **Left**, **Hide Label**, and **Default**. **Default** uses your global label placement settings.
 
-**G. Required:** Select the **Yes** radio button to make this field mandatory for a successful submission. Select **No** to make it optional.
+**G. Required:** Turn on the **Required** toggle to make this field mandatory for a successful submission. Leave it off to make it optional.
 
 **H. Max File Size:** Set the maximum file size a user can upload. You can also enable the **Global Error Message** option and enter a message that shows to users when an error occurs.
 
 **I. Max Files Count:** Set the maximum number of files a user can upload. You can also enable the **Global Error Message** option and enter a message that shows to users when an error occurs.
 
 **J. Allowed Images:** Select the formats users can upload.
+
+**K. Enable crop:** Turn this on to make users crop the image before it uploads. Then choose a **Crop Type**: **Crop Ratio** (Free, 1:1, 4:3, 16:9, or 3:4) or **Width and Height** in pixels.
 
 ![Featured Option Fluent Forms](/images/form-fields/post-taxonomy-fields/add-featured-image-field-in-post-forms/4.-Featured-Image-option.webp)
 

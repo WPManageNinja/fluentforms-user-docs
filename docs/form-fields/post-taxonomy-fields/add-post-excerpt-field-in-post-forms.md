@@ -45,7 +45,7 @@ Configure **Post Excerpt** labels and field behavior:
 
 **F. Columns:** Set the **number of columns** the **Textarea** field occupies in the form. This is an HTML attribute used for browser support.
 
-**G. Required:** Select the **Yes** radio button to make this field mandatory for a successful submission. Select **No** to make it optional.
+**G. Required:** Turn on the **Required** toggle to make this field mandatory for a successful submission. Leave it off to make it optional.
 
 ![Post Excerpt Option](/images/form-fields/post-taxonomy-fields/add-post-excerpt-field-in-post-forms/4.-Post-Excerpt-option-scaled.webp)
 

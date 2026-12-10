@@ -46,9 +46,9 @@ These options in the **Customize** tab configure the **Time & Date** input field
 
 **D. Placeholder:** Set the text shown while the field is empty, so users know what to enter. This is the HTML input placeholder attribute.
 
-**E. Date Format:** Select a date format from the drop-down menu.
+**E. Date Format:** Select how the date or time appears. The default is **d/m/Y** (for example, 28/04/2018). The list includes date-only formats (such as **m/d/Y** and **Y-m-d**), date and time formats (such as **m/d/Y h:i K**), and two time-only formats: **h:i K** (08:55 PM) and **H:i** (20:55). Pick a time-only format to turn the field into a time picker.
 
-**F. Required:** Choose whether users can submit the form with this field empty.
+**F. Required:** Turn this on so users cannot submit the form with this field empty. When it is on, a **Global Error Message** toggle appears. Leave it on to show the site-wide message (**This field is required** by default), or turn it off and enter a **Custom Error Message** for this field only. Learn more in [Error Message Customization](/error-message-customization).
 
 ![Time Date Options](/images/form-fields/general-fields/time-date-input-field/Time-Date-options-04-scaled.webp)
 
@@ -71,7 +71,7 @@ Advanced settings let you adapt the field to specific use cases.
 **G. Advanced Date Configuration:** Fluent Forms uses the [**Flatpickr**](https://flatpickr.js.org/) **JavaScript library** for the **Date & Time Picker**. Advanced users can change field settings with a custom configuration object.
 
 > [!Note]
-> **Advanced Date Configuration** is a Pro feature. Only administrators can edit it. Enter a plain JSON object only. Functions and comments are not supported, and Fluent Forms removes any configuration that is not valid JSON when you save.
+> **Advanced Date Configuration** is a Pro feature. Only users who can post unfiltered HTML (administrators on a standard site) can edit it. Enter a plain JSON object only. Functions and comments are not supported, and Fluent Forms removes any configuration that is not valid JSON when you save.
 
 For example, you can set the first day of the week. By default, the week starts on **Sunday**. To start on **Monday**, use this custom code:
 
