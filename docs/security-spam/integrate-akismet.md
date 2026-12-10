@@ -9,7 +9,7 @@ Fluent Forms integrates with **Akismet** to protect your form entries from spamb
 ## Installing & Activating Akismet
 
 > [!Note]
-> Before you start, install and activate the **Akismet** plugin on your WordPress site. Otherwise, the Akismet integration option does not appear in Fluent Forms.
+> Before you start, install and activate the **Akismet** plugin on your WordPress site and connect it with your Akismet API key. The **Enable Akismet Integration** toggle shows even without the plugin, but Fluent Forms only checks submissions when Akismet is active and has an API key.
 
 In the **WordPress Admin Panel**, go to **Plugins** in the left menu and click **Add New Plugin**. Search for **Akismet** with the **Search Plugins** box on the right.
 
@@ -23,7 +23,7 @@ Click **Activate** to activate the plugin.
 
 ## Integrating Akismet with Fluent Forms
 
-Go to **Global Settings** in the Fluent Forms navbar, expand **Security** in the left menu, and click **Built-in protections**.
+Click the **Global Settings** (gear) icon at the top right, expand **Security** in the left menu, and click **Built-in protections**.
 
 - **Enable Akismet Integration:** Turn on the **Enable Akismet Integration** toggle to verify your form submissions with Akismet.
 

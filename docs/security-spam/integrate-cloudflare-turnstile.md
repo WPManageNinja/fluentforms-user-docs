@@ -10,7 +10,7 @@ This guide shows you how to configure Cloudflare Turnstile in Fluent Forms. Flue
 
 ## Configuring CloudFlare Turnstile
 
-Go to **Global Settings** in the **FluentForms Navbar**, expand **Security** in the left sidebar, click **CAPTCHA services**, and open the **Turnstile** tab.
+Click the **Global Settings** (gear) icon at the top right, expand **Security** in the left sidebar, click **CAPTCHA services**, and open the **Turnstile** tab.
 
 The page asks for the **Site Key** and **Secret Key** of your **Turnstile Account**.
 
@@ -47,15 +47,17 @@ Copy the keys by clicking the **Site Key** and **Secret Key** buttons.
 
 ## Connecting Turnstile with Fluent Forms
 
-Return to **Global Settings** in the **FluentForms Navbar**, expand **Security** in the left sidebar, click **CAPTCHA services**, and open the **Turnstile** tab.
+Go back and click the **Global Settings** (gear) icon at the top right, expand **Security** in the left sidebar, click **CAPTCHA services**, and open the **Turnstile** tab.
 
 Paste the keys you copied from **Turnstile** into the **Site Key** and **Secret Key** fields.
 
-Select the **Theme** (Auto, Light, or Dark) and the **Appearance Mode** (Managed, Non-interactive, or Invisible). After you enter the keys, a popup asks you to **Verify** their validity.
+Select the **Theme** (Auto, Light, or Dark) and the **Appearance Mode** (Managed, Non-interactive, or Invisible). After you enter the keys, a Turnstile challenge appears below them. Solve it to verify the keys. Fluent Forms stores the keys only after the check succeeds.
 
 ![Paste Keys And Validate Turnstile](/images/security-spam/integrate-cloudflare-turnstile/7.-Paste-keys-and-validate-turnstile-scaled.webp)
 
-After you verify the keys, click **Save** to activate your **Turnstile Integration**.
+After you verify the keys, click **Save** to activate your **Turnstile Integration**. To remove saved keys later, click **Clear settings**.
+
+To load Turnstile on every form automatically, turn on **Auto Load Captcha** at the top of the page and choose **Turnstile** as the **Captcha Type**.
 
 ![Save Settings Button Integrate Cloudflare Turnstile](/images/security-spam/integrate-cloudflare-turnstile/8.-Save-Settings-button-scaled.webp)
 

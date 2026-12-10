@@ -10,7 +10,7 @@ This guide shows you how to configure hCaptcha in Fluent Forms.
 
 ## Configuring hCaptcha Integration
 
-Go to **Global Settings** in the Fluent Forms navbar, expand **Security** in the left sidebar, click **CAPTCHA services**, and open the **hCaptcha** tab.
+Click the **Global Settings** (gear) icon at the top right, expand **Security** in the left sidebar, click **CAPTCHA services**, and open the **hCaptcha** tab.
 
 Fluent Forms asks for the **Site Key** and **Secret Key** of your **hCaptcha Account**. You can also use **Clear settings** to remove saved keys.
 
@@ -48,13 +48,13 @@ Your new site appears in the **Sites** list. Copy its **Site Key** from there.
 
 ## Connecting hCaptcha with Fluent Forms
 
-Return to **Global Settings** in the **FluentForms Navbar**, expand **Security** in the left sidebar, click **CAPTCHA services**, and open the **hCaptcha** tab.
+Go back and click the **Global Settings** (gear) icon at the top right, expand **Security** in the left sidebar, click **CAPTCHA services**, and open the **hCaptcha** tab.
 
 Paste the keys you copied from **hCaptcha** into the **Site Key** and **Secret Key** fields.
 
 ![Paste Site Key And Secret Key](/images/security-spam/integrate-hcaptcha/9.-Paste-site-key-and-secret-key-scaled.webp)
 
-After you provide the keys, a pop-up asks you to solve the hCaptcha challenge to **Verify** the keys. Fluent Forms stores the keys only after you solve it.
+After you provide the keys, an hCaptcha checkbox appears below them. Solve the challenge to verify the keys. Fluent Forms stores the keys only after the check succeeds.
 
 ![Verify Button Fluent Forms](/images/security-spam/integrate-hcaptcha/10.-Verify-button.webp)
 

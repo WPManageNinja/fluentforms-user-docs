@@ -16,7 +16,7 @@ A honeypot is a decoy that traps bots. Enable this setting to apply honeypot sec
 
 A honeypot adds a hidden field to your form. Genuine users cannot see this field, but simple bots fill it out. The honeypot then identifies these bots and blocks their submissions.
 
-Click the **Settings** (gear) icon in the Fluent Forms navbar to open **Global Settings**, expand **Security** in the left sidebar, and click **Built-in protections**.
+Click the **Global Settings** (gear) icon at the top right, expand **Security** in the left sidebar, and click **Built-in protections**.
 
 Turn on the **Honeypot Security** toggle to protect your forms from spambots.
 
@@ -31,9 +31,9 @@ Click **Save**.
 
 **reCAPTCHA** is Google's **CAPTCHA** system. It uses machine learning to distinguish humans from bots and helps block spam submissions on your forms.
 
-Go to **Global Settings** in the **Fluent Forms Navbar**, expand **Security**, and select **CAPTCHA services**.
+Click the **Global Settings** (gear) icon at the top right, expand **Security**, and select **CAPTCHA services**.
 
-Turn on the **Auto Load Captcha** toggle. Then select **Google reCAPTCHA** in the **Captcha Type** dropdown. The toggle stays off until you save valid CAPTCHA keys. Fluent Forms then loads the selected captcha on all forms automatically. You can choose Google reCAPTCHA, hCaptcha, or Cloudflare Turnstile.
+Turn on the **Auto Load Captcha** toggle. Then select **Google reCAPTCHA** under **Captcha Type**. The toggle stays disabled until you save keys for at least one CAPTCHA service. Fluent Forms then loads the selected captcha on all forms automatically. You can choose Google reCAPTCHA, hCaptcha, or Cloudflare Turnstile.
 
 Click **Save**.
 
@@ -45,7 +45,7 @@ Click **Save**.
 > [!Tip]
 > If **Auto Load CAPTCHA** is on but the selected captcha type has no valid keys saved, Fluent Forms shows an admin notice with a direct link to add the missing keys.
 
-To integrate it, go to **Global Settings** in the **FluentForms Navbar**, expand **Security** in the left sidebar, click **CAPTCHA services**, and open the **reCAPTCHA** tab.
+To integrate it, click the **Global Settings** (gear) icon at the top right, expand **Security** in the left sidebar, click **CAPTCHA services**, and open the **reCAPTCHA** tab.
 
 Select the **Version** of reCAPTCHA, enter the **Site & Secret Keys**, and click **Save**.
 
@@ -61,7 +61,7 @@ The **Built-in protections** page has more toggles:
 - **Token Based Spam Protection:** Adds a token check to form submissions.
 - **No-Conflict Mode:** Prevents conflicts caused by scripts from other plugins.
 - **Akismet:** See [Integrate Akismet](/integrate-akismet).
-- **CleanTalk:** Requires the Anti-Spam by CleanTalk plugin.
+- **CleanTalk:** **Enable CleanTalk Integration** requires the Anti-Spam by CleanTalk plugin. You can also connect CleanTalk without the plugin. Go to **Security** > **CAPTCHA services**, open the **CleanTalk** tab, and enter your **Access Key**.
 
 ## Spam protection in a specific Form
 
@@ -75,7 +75,9 @@ Click **Configuration** in the form's top bar, open **Scheduling & Restrictions*
 
 - **Require user to be logged in:** Stops users who are not logged in from submitting the form.
 
-- **Deny empty submission:** Stops the form from accepting empty submissions.
+- **Deny empty submission:** Stops the form from accepting empty submissions. Set the message users see in **Message Shown Against on Empty Submission**.
+
+The same page also has **Restrict Form Submission**. Use it to block submissions by IP address, country, or keywords.
 
 Click **Save**.
 

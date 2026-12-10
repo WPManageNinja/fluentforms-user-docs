@@ -10,7 +10,7 @@ This guide shows you how to configure reCAPTCHA in Fluent Forms.
 
 ## Configuring reCAPTCHA Integration
 
-Go to **Global Settings** in the Fluent Forms navbar, expand **Security** in the left sidebar, click **CAPTCHA services**, and open the **reCAPTCHA** tab. Two options appear:
+Click the **Global Settings** (gear) icon at the top right, expand **Security** in the left sidebar, click **CAPTCHA services**, and open the **reCAPTCHA** tab. Two options appear:
 
 - **Version 2 (Visible reCAPTCHA):** Users check a box to show they are not a robot. It verifies the request with a challenge.
 
@@ -42,7 +42,7 @@ For additional settings, click **Go To Settings**.
 
 ## Connecting reCAPTCHA with Fluent Forms
 
-Return to **Global Settings** in the **FluentForms Navbar**, expand **Security** in the left sidebar, click **CAPTCHA services**, and open the **reCAPTCHA** tab.
+Go back and click the **Global Settings** (gear) icon at the top right, expand **Security** in the left sidebar, click **CAPTCHA services**, and open the **reCAPTCHA** tab.
 
 Paste the keys you copied from the **Google reCAPTCHA Site** into the **Site Key** and **Secret Key** fields.
 
