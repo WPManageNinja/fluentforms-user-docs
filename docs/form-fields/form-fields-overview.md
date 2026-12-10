@@ -19,10 +19,10 @@ The everyday essentials. These cover the most common inputs for contact forms, s
 - [Address](/address-input-field) — full address with street, city, and country.
 - [Website URL](/website-url-input-field-guide) — validated web addresses.
 - [Mask Input](/adding-a-mask-input-field-guide) — enforce a custom input pattern.
-- [Dropdown](/dropdown-field) — single choice from a list.
+- [Dropdown](/dropdown-field) — single choice from a list, with optional option groups.
 - [Radio](/radio-field) — pick one visible option.
 - [Checkbox](/checkbox-field) — select one or more options.
-- [Multiple Choice](/multiple-choice-field) — styled single or multi-select choices.
+- [Multiple Choice](/multiple-choice-field) — a dropdown where users pick several options.
 - [Country List](/country-list-field) — ready-made country selector.
 - [Time & Date](/time-date-input-field) — date and time picker.
 - [File Upload](/file-upload-input-field) (Pro) — let users attach files.
@@ -64,7 +64,7 @@ Inputs for richer forms: quizzes, bookings, agreements, dynamic data, and more. 
 Control your layout. Containers let you group fields side by side and build clean, organized forms.
 
 - [Container](/add-container-fields) — place fields in multi-column rows.
-- [Accordion Container](/add-accordion-container-fields) (Pro) — collapsible sections to save space.
+- [Accordion Container](/add-accordion-container-fields) (Pro) — the **Accordion/Tab** element: collapsible sections or tabs to save space.
 - [Repeat Container](/add-repeat-container-field) (Pro) — repeat a whole group of fields.
 - [Resizeable Container](/resizeable-container) — adjust column widths freely.
 

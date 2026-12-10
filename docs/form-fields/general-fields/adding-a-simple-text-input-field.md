@@ -44,7 +44,7 @@ These options in the **Customize** tab configure the **Simple Text** field.
 
 **D. Placeholder:** Set the text shown while the field is empty, so users know what to enter. This is the HTML input placeholder attribute.
 
-**E. Required:** Turn on **Required** to stop users from submitting the form with this field empty.
+**E. Required:** Turn on **Required** to stop users from submitting the form with this field empty. When it is on, a **Global Error Message** toggle appears. Leave it on to show the site-wide message (**This field is required** by default), or turn it off and enter a **Custom Error Message** for this field only. Learn more in [Error Message Customization](/error-message-customization).
 
 ![Basic Options Fluent Forms](/images/form-fields/general-fields/adding-a-simple-text-input-field/Basic-Options-04-10-scaled.webp)
 
@@ -70,7 +70,7 @@ Advanced settings let you adapt the field to specific use cases.
 
 **I. Max text length:** Set the maximum number of characters the field accepts. Use it to limit responses like postal codes or short codes.
 
-**J. Validate as Unique:** Require the input value to be unique among all submissions. If it is not unique, users see an error message. Learn more in [Unique Field Validation](/unique-field-validation).
+**J. Validate as Unique:** Require the input value to be unique among all submissions of this form. When you check it, a **Validation Message for Duplicate** box appears (default: **This value need to be unique.**). Users see this message if they enter a value that was already submitted. Learn more in [Unique Field Validation](/unique-field-validation).
 
 **K. Conditional Logic:** Create rules that show or hide the field based on submission values. To learn more, read [Set up Forms with Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic).
 

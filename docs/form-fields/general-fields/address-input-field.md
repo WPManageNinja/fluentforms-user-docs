@@ -23,13 +23,13 @@ Go to **Forms** in the Fluent Forms navbar. Click the title of the form you want
 
 In the editor, click the **Plus Icon** and open the **General Fields** module. You can also find **General Fields** in the right sidebar under the **Input Fields** tab.
 
-Click the **Address Input** field, or drag and drop it into your editor.
+Click the **Address Fields** field, or drag and drop it into your editor.
 
 ![Address Input Field step](/images/form-fields/general-fields/address-input-field/new-13-scaled.webp)
 
 ## Customizing the Address Input Field
 
-Hover over the field and click the **Edit** icon to customize the **Address** field. Or select the field and click the **Customize** tab in the right corner.
+Hover over the field and click the **Pencil Icon** to customize the **Address** field. Or select the field and click the **Customize** tab in the right corner.
 
 The **Customize** area has these options:
 
@@ -47,19 +47,19 @@ These options in the **Customize** tab configure the **Address Input** field.
 
 **B. Admin Field Label:** The admin field label is a title shown only to admins. Use it to show a different label when admins view form submissions.
 
-**C. Address Field:** Each part of the address appears here. There are **six** parts. Click the drop-down button beside a part to set its **Input Field Label**, **Default**, **Placeholder**, **Help Message**, and **Required** choices. If you do not want a part, uncheck its checkbox.
+**C. Address Fields:** Each part of the address appears here. There are **six** parts: **Address Line 1**, **Address Line 2**, **City**, **State**, **Zip Code**, and **Country**. Click the arrow on the right of a part to set its **Label**, **Label Placement**, **Default**, **Placeholder**, **Help Message**, and **Required** choices. If you do not want a part, uncheck its checkbox. Drag a part by the handle on its left to change the order of the parts on the form. The list scrolls, so scroll inside it to reach **Country**.
 
-![Adress Line](/images/form-fields/general-fields/address-input-field/Adress-line-05-scaled.webp)
+![Address Fields list](/images/form-fields/general-fields/address-input-field/Adress-line-05-scaled.webp)
 
 - **Label:** Change the field label.
 
-- **Label Placement:** Set where the label appears. The options are Top, Left, Right, and Default. **Default** uses your global label placement settings.
+- **Label Placement:** Set where the label of this part appears. The options are **Default**, **Top**, **Right**, **Bottom**, **Left**, and **Hidden** (named **Hide Label** on some parts). **Default** uses your global label placement settings.
 
 - **Default:** Set a default value that pre-populates the field when the form loads.
 
 Click the **Three Vertical Dots** menu on the right side to clear the field, use a [dynamic value](/dynamic-default-value), or select another advanced setting.
 
-![Adrees Line1](/images/form-fields/general-fields/address-input-field/adrees-line1-06-scaled.webp)
+![Address Line 1 settings](/images/form-fields/general-fields/address-input-field/adrees-line1-06-scaled.webp)
 
 - **Placeholder:** Add placeholder text, like “Enter your street address,” to guide users on what to enter.
 
@@ -67,7 +67,9 @@ Click the **Three Vertical Dots** menu on the right side to clear the field, use
 
 - **Required:** Turn on **Required** to make users fill in this line before they submit. It is off by default.
 
-![Address Line1](/images/form-fields/general-fields/address-input-field/address-line1-07-scaled.webp)
+The **Country** part has its own settings: **Label**, **Label Placement**, **Placeholder**, **Default Country**, **Country List** (**Show All**, **Hide these**, **Only show these**, or **Priority Based**), and **Required**. These work like the [Country List field](/country-list-field).
+
+![Address Line 1 placeholder, help message and required](/images/form-fields/general-fields/address-input-field/address-line1-07-scaled.webp)
 
 ### Autocomplete Provider (Pro)
 
@@ -102,9 +104,9 @@ Advanced settings let you adapt the field to specific use cases.
 
 **B. Name Attribute:** The input field’s name attribute is the HTML equivalent of the same name. You do not need to change it.
 
-**C. Autocomplete:** Choose how browsers autofill the whole Address field. The options are **Automatic**, **On (autofill this address)**, **off**, and **None**. Address autofill stays off until you choose **On (autofill this address)**. The field then gives each input, such as street, city, and zip code, its matching value. To learn more, read [Autocomplete for Form Fields](/autocomplete-for-form-fields).
+**C. Conditional Logic:** Create rules that show or hide the field based on submission values. To learn more, read [Set up Forms with Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic).
 
-**D. Conditional Logic:** Create rules that show or hide the field based on submission values. To learn more, read [Set up Forms with Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic).
+**D. Autocomplete:** Choose how browsers autofill the whole Address field. The options are **Automatic**, **On (autofill this address)**, **off**, and **None**. Address autofill stays off until you choose **On (autofill this address)**. The field then gives each input, such as street, city, and zip code, its matching value. To learn more, read [Autocomplete for Form Fields](/autocomplete-for-form-fields).
 
 ![Advanced Options](/images/form-fields/general-fields/address-input-field/Advanced-options-08-1-scaled.webp)
 

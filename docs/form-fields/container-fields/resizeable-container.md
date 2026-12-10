@@ -11,12 +11,12 @@ This article shows you how to add and resize containers in your form.
 ## Add a Container Field
 
 1. Open your form in the editor.
-2. Drag and drop a container field into the form, or click the **Plus Icon** to add the [Container](/add-container-fields) field.
+2. Drag and drop a container field into the form, or click the **Plus Icon** below a field, open the **Container** tab, and pick a [Container](/add-container-fields) layout.
 3. Add the fields you need inside the container, such as **Name**, **Email**, **Radio Button**, or **Custom Submit Button**.
 
 ![Resizable Container](/images/form-fields/container-fields/resizeable-container/resizable-container-01-scaled.webp)
 
-Drag the column borders left or right to adjust the width. Use the **Undo** option to revert a change.
+Drag the column borders left or right to adjust the width. Use the **Undo** icon at the top of the right sidebar to revert a change.
 
 When the layout looks right, save your settings. The container keeps proper spacing for the column width you select.
 

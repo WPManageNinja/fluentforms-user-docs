@@ -22,7 +22,7 @@ In the editor, click the **Plus Icon** and open the **General Fields** module. Y
 
 Click the **Text Area** field, or drag and drop it into your editor.
 
-![Sjkdgnjids Fluent Forms](/images/form-fields/general-fields/adding-a-text-area-input-field/sjkdgnjids-scaled.webp)
+![Add the Text Area field from General Fields](/images/form-fields/general-fields/adding-a-text-area-input-field/sjkdgnjids-scaled.webp)
 
 ## Customizing the Text Area Field
 
@@ -40,17 +40,17 @@ These options in the **Customize** tab configure the **Text Area** input field.
 
 **A. Element Label:** The field title users see when they fill out the **Text Area** field. Enter text that explains the purpose of the field.
 
-**B. Label Placement:** Set where the label appears. The options are Top, Left, Right, and Default. **Default** uses your global label placement settings.
+**B. Label Placement:** Set where the label appears. The options are **Default**, **Top**, **Right**, **Bottom**, **Left**, and **Hide Label**. **Default** uses your global label placement settings.
 
 **C. Admin Field Label:** The admin field label is a title shown only to admins. Use it to show a different label when admins view form submissions.
 
 **D. Placeholder:** Set the text shown while the field is empty, so users know what to enter. This is the HTML input placeholder attribute.
 
-**E. Rows:** Set the number of rows. For example, set **5 rows** to make the field taller.
+**E. Rows:** Set the number of rows. The default is **3**. For example, set **5 rows** to make the field taller.
 
-**F. Columns:** Set the number of columns. This controls the overall horizontal space of the field.
+**F. Columns:** Set the number of columns (HTML `cols` attribute). The default is **2**.
 
-**G. Required:** Choose whether users can submit the form with this field empty.
+**G. Required:** Turn this on to stop users from submitting the form with this field empty. When it is on, a **Global Error Message** toggle appears. Leave it on to show the site-wide message (**This field is required** by default), or turn it off and enter a **Custom Error Message** for this field only. Learn more in [Error Message Customization](/error-message-customization).
 
 ![Basic Options Fluent Forms](/images/form-fields/general-fields/adding-a-text-area-input-field/Basic-Options-04-11-scaled.webp)
 
@@ -74,7 +74,7 @@ Advanced settings let you adapt the field to specific use cases.
 
 **H. Name Attribute:** The input field’s name attribute is the HTML equivalent of the same name. You do not need to change it.
 
-**I. Max Text Length:** Set the maximum number of characters the field accepts. Use it to limit responses like postal codes or shortcodes.
+**I. Max text length:** Set the maximum number of characters the field accepts.
 
 **J. Conditional Logic:** Create rules that show or hide the field based on submission values. To learn more, read [Set up Forms with Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic). 
 

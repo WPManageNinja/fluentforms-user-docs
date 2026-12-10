@@ -13,8 +13,6 @@ This article shows you how to add the **Repeat Container** field to your form.
 > [!Note]
 > **Repeat Container** requires **Fluent Forms Pro**. See [Upgrade to Fluent Forms Pro Add-on](/upgrade-to-pro-add-on).
 
-> [!Note]
-
 ## Add Repeat Container Field
 
 Go to **Forms** in the Fluent Forms navbar. Click the title of the form you want to edit to open the form editor.
@@ -49,13 +47,13 @@ Configure labels, columns, and width from the **Customize** tab:
 
 **A. Element Label:** The field title users see when they fill out the **Repeat Container** field. Enter text that explains the purpose of the field.
 
-**B. Label Placement:** Set where the label appears. The options are **Top**, **Right**, **Bottom**, **Left**, **Hide Label**, and **Default**. **Default** uses your global label placement settings.
+**B. Label Placement:** Set where the label appears. The options are **Default**, **Top**, **Right**, **Bottom**, **Left**, and **Hide Label**. **Default** uses your global label placement settings.
 
 **C. Admin Field Label:** The admin field label is a title shown only to admins. Use it to show a different label when admins view form submissions.
 
-**D. Container Columns:** Select the number of columns for your Repeat Container field. Each column works the same way. For example, this guide uses 3 columns.
+**D. Container Columns:** Select the number of columns for your Repeat Container field. The default is **2**. Each column works the same way. For example, this guide uses 2 columns.
 
-**E. Column Width %:** Set the width of the columns. The minimum column width is 10%.
+**E. Column Width %:** Set the width of each column. The columns share the width equally by default (**50** each for two columns). The minimum column width is 10%.
 
 **F. Auto Width:** Click **Yes** to calculate column widths automatically. Click **No** to set the widths yourself.
 
@@ -71,11 +69,11 @@ Advanced settings let you adapt the field to specific use cases.
 
 **C. Conditional Logic:** Make the **Repeat Container** field run only when your conditions match. To learn more, see [Set Up Forms With Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic).
 
-**D. Max Repeat inputs:** Set the maximum number of times users can duplicate the fields within the Repeat Container. To total numeric values entered across the repeated rows, see [How to Add Calc Values on the Repeat Field](/add-calc-values-on-the-repeat-field).
+**D. Max Repeat inputs:** Set the maximum number of times users can duplicate the fields within the Repeat Container. Leave it empty for no limit. To total numeric values entered across the repeated rows, see [How to Add Calc Values on the Repeat Field](/add-calc-values-on-the-repeat-field).
 
-![Advanced Fluent Forms](/images/form-fields/container-fields/add-repeat-container-field/advanced-5-scaled.webp)
+![Repeat Container Advanced Options](/images/form-fields/container-fields/add-repeat-container-field/advanced-5-scaled.webp)
 
-Click the **Plus Icon** to add a field in each of the three columns. You can drag fields to adjust their position.
+Click the **Plus Icon** in each column to add a field. You can drag fields to adjust their position.
 
 To customize a field inside a column, hover over it and click the **Pencil Icon**. The **Customize** tab shows the options for that field.
 
@@ -83,7 +81,7 @@ To customize a field inside a column, hover over it and click the **Pencil Icon*
 
 ## Embed the Form into Frontend
 
-Click **Save** to keep your changes. Click the **Preview** button in the middle to see the form preview.
+Click **Save** to keep your changes. Click the **Preview** (eye) icon at the top right to see the form preview.
 
 To show the form on a page or post, copy the **Shortcode** from the top right and paste it into that page or post.
 
@@ -91,6 +89,6 @@ To show the form on a page or post, copy the **Shortcode** from the top right an
 
 ### Preview of Repeat Container field
 
-Here is the form with the **Repeat Container** field added.
+Here is the form with the **Repeat Container** field added. Users click the **+** icon to add another row of fields and the **−** icon to remove a row.
 
 ![Preview Repeat Container Field](/images/form-fields/container-fields/add-repeat-container-field/preview-8.webp)

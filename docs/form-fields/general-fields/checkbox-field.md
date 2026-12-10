@@ -46,45 +46,43 @@ These options in the **Customize** tab configure the **Checkbox** field.
 
 **D. Options:** Define the options users can choose from:
 
-- **Show Values:** Display values for admin ease during submissions.
+- **Show Values:** Give each option a separate value. The value is what Fluent Forms saves, while users see the label.
 
 - **Calc Values:** Assign numeric values to options so you can perform [numeric calculations](/numeric-calculation).
 
-- **Photo:** Use an image for each option instead of plain text.
+- **Photo (Pro):** Use an image for each option. See [Image Button Layout](#image-button-layout) below.
 
-- **Create Options:** Add the items for users to choose from.
+- **Create Options:** Type each option's label in its row. Click **Add Option** to add a row, and click the trash icon to remove one.
 
-- **Set Default Options:** Checkmark an option to set it as the default selection.
+- **Set Default Options:** Tick the box in a row to make that option selected by default. You can pick more than one. Click **Clear Selection** to remove the defaults.
 
-- **Rearrange Options:** Drag and drop options to reorder them.
+- **Rearrange Options:** Drag the handle on the left of a row to reorder the options.
 
-- **Add/Delete Options:** Use the **Plus Icon** to add new options or insert options between existing ones.
-
-- **Bulk Edit/Predefined Data Sets:** Choose a predefined data set, or import one, instead of adding each option manually. This suits lists like countries or states.
+- **Bulk Edit / Predefined Data Sets:** Opens the **Edit your options** window. Type one option per line as **LABEL:VALUE**, or click a predefined data set (for example, **Countries** or **U.S. States**), then click **Yes, Confirm!**. This button is hidden while **Calc Values** or **Photo** is checked.
 
 ![Bulk Fluent Forms](/images/form-fields/general-fields/checkbox-field/bulk-scaled.webp)
 
 **E. Layout:** Choose a layout for the options. Available layouts are **Default**, **Inline Layout**, **Button Type Styles**, **2-Column Layout**, **3-Column Layout**, **4-Column Layout**, and **5-Column Layout**.
 
-**F. Shuffle the available options:** Turn this on to show the checkbox options in a random order to each user.
+**F. Shuffle the available options:** Check this to show the checkbox options in a random order to each user.
 
-**G. Required:** Turn on **Required** to make users select at least one option before they submit.
+**G. Required:** Turn on **Required** to make users select at least one option before they submit. When it is on, a **Global Error Message** toggle appears. Leave it on to show the site-wide message (**This field is required** by default), or turn it off and enter a **Custom Error Message** for this field only. Learn more in [Error Message Customization](/error-message-customization).
 
-**H. Max Selection:** Set the maximum number of options a user can select. Leave it blank for no limit.
+**H. Max Selection:** Set the maximum number of options a user can select. Leave it blank for no limit. When you enter a number, a **Global Error Message** toggle appears for this rule (default **You have selected more options than allowed**).
 
-**I. Min Selection:** Set the minimum number of options a user must select before submitting the form. Leave it blank for no minimum.
+**I. Min Selection:** Set the minimum number of options a user must select before submitting the form. Leave it blank for no minimum. When you enter a number, a **Global Error Message** toggle appears for this rule (default **Please select at least the minimum number of options**).
 
 ![Basic Options](/images/form-fields/general-fields/checkbox-field/Basic-options-04-scaled.webp)
 
-**J. Enable "Other" Option:** Turn this on to add an editable **Other** choice at the end of the list, letting users type in an answer that isn't part of your predefined options.
+**J. Enable "Other" Option (Pro):** Check this to add an editable **Other** choice at the end of the list, letting users type in an answer that isn't part of your predefined options.
 
 - **Other Option Label:** The label shown for the extra choice. Defaults to "Other."
 
-- **Other Option Placeholder:** The placeholder text shown inside the **Other** text input.
+- **Other Option Placeholder:** The placeholder text shown inside the **Other** text input. Defaults to "Please specify...".
 
 - **Other Option Required Message:** The validation message shown if a user selects **Other** but leaves the text input empty.
 
-![Basic Options](/images/form-fields/general-fields/checkbox-field/enable-other-option.webp)
+![Enable Other Option](/images/form-fields/general-fields/checkbox-field/enable-other-option.webp)
 
 ### Advanced Options
 
@@ -120,15 +118,15 @@ To see this form’s data as charts, read [Visual Representation of Form Entries
 
 ### Image Button Layout
 
-1. Enable the **Photo** option in the checkbox field’s options, as shown in the screenshot.
-2. Upload an image for each option in the **Photo** setting.
+1. Check **Photo** (Pro) above the checkbox field’s options.
+2. Add an image to each option with the image box that appears in each option row.
 
 ![Photo Fluent Forms](/images/form-fields/general-fields/checkbox-field/photo-08-scaled.webp)
 
-3. Under **Checkbox Field Options**, select the **Button Layout** you want from the **Layout** dropdown.
+3. Select **Button Type Styles** from the **Layout** dropdown.
 
 ![Button Layout Style CheckBox Field](/images/form-fields/general-fields/checkbox-field/button-layout-style-09-scaled.webp)
 
-The checkbox field now shows clickable image options.
+The checkbox field now shows clickable image options. Users can select more than one, and each selected option is highlighted.
 
-![CheckBox Field step](/images/form-fields/general-fields/checkbox-field/0111.webp)
+![Checkbox Image Button Preview](/images/form-fields/general-fields/checkbox-field/0111.webp)
