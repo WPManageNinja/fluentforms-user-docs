@@ -103,28 +103,28 @@ On the form's **Configuration** page, go to **Integrations & Add-ons** → **Int
 
 The feed settings open with these options:
 
-1. **Name:** Fluent Forms gives the integration a default name. Change it at any time.
+1. **Feed Name:** Fluent Forms gives the integration a default name. Change it at any time.
 2. **Notion Databases:** Use the Arrow Icon to select the Notion database that receives your form submission information. You can change it at any time. A database without a title appears as **(Untitled)** in the list.
 
    After you select the database, all the columns of that Notion database appear as fields (for example, Email, Country, and Name). Link these fields with your form fields. Use the **Shortcode Arrow** to select the value for each field.
 
 3. **Conditional Logics:** Run the Notion integration only when your submission values match the conditions you set. See the [Conditional Logic guide](/set-up-forms-with-conditional-logic).
-4. **Enable This Feed:** Check this option to keep the feed enabled so all its actions run.
+4. **Enable this feed:** Turn on this toggle at the top of the feed editor to keep the feed enabled so all its actions run.
 
 Click **Save** when the setup is done. Notion is now connected to this form.
 
 ![Save Feed Integrate Notion](/images/integrations/other-apps/integrate-notion/11.-Save-Feed-scaled.webp)
 
-The **Notion Integration Feed** now appears in the list. Click the **Settings Icon** to modify it or the **Trash Icon** to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
+The **Notion Integration Feed** now appears in the list. Click the **Edit** icon to modify it, the **Duplicate** icon to copy it, or the **Trash** icon to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
 
 ![Added Notion Integration Feed](/images/integrations/other-apps/integrate-notion/12.-Added-Notion-Integration-Feed-scaled.webp)
 
 ## Embed the Form on the Frontend
 
-1. Open the form’s **Editor** from the top navbar.
-2. **Copy** the **Shortcode** from the top right side and **paste** it into your Page or Post.
-3. Click **Preview & Design** in the middle to preview the form.
-4. Click **Save** **Form** to save all your changes.
+1. Open the form's **Editor** tab from the top bar.
+2. Click the **Copy** icon next to the form shortcode at the top right and **paste** the shortcode into your Page or Post.
+3. Click the **Eye** icon in the top bar to preview the form.
+4. Click **Save** in the top right corner to save all your changes.
 
 ![Save Integrate Notion](/images/integrations/other-apps/integrate-notion/13.-Save-Form-scaled.webp)
 

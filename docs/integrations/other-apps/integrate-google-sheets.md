@@ -129,11 +129,11 @@ Click the **Plus Icon** to add fields, and the **Minus Icon** to delete a field.
 
 Run the Google Sheets integration only when your submission values match the conditions you set. See the [Conditional Logic guide](/set-up-forms-with-conditional-logic).
 
-### E. Enable This Feed
+### E. Enable This feed
 
-Check this option to keep the feed enabled so all its actions run.
+This toggle sits at the top of the feed editor. Keep it on to keep the feed enabled so all its actions run.
 
-After you set up everything and click **Save**, the **Google Sheets Integration Feed** appears in the list. Click the **Settings Icon** to modify it or the **Trash Icon** to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
+After you set up everything and click **Save**, the **Google Sheets Integration Feed** appears in the list. Click the **Edit** icon to modify it, the **Duplicate** icon to copy it, or the **Trash** icon to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
 
 ![Added Google Sheets Integration Feed](/images/integrations/other-apps/integrate-google-sheets/11.-Added-Google-Sheets-Integration-Feed-scaled.webp)
 

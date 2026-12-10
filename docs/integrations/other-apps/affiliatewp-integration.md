@@ -11,7 +11,7 @@ description: "AffiliateWP is a powerful affiliate management plugin for WordPres
 
 ## Enable AffiliateWP Integration
 
-Go to **Integrations** in the **Fluent Forms** Navbar, search for [**AffiliateWP**](https://affiliatewp.com/), and find the **AffiliateWP** module. **Toggle** the module on.
+Go to **Integrations** in the **Fluent Forms** Navbar, search for [**AffiliateWP**](https://affiliatewp.com/), and find the **AffiliateWP** module. **Toggle** the module on. The module appears only when the AffiliateWP plugin is installed and active.
 
 ![Enable AffiliateWP Integration](/images/integrations/other-apps/affiliatewp-integration/enable-affiliatewp-integration-01-scaled.webp)
 
@@ -36,7 +36,7 @@ Go to **Forms** in the Fluent Forms Navbar, select the form you want to connect 
 
 ![Settings AffiliateWP Integration](/images/integrations/other-apps/affiliatewp-integration/Form-Settings-03-scaled.webp)
 
-On the form's **Configuration** page, scroll to the **Affiliate** section at the bottom. This section appears only when AffiliateWP is active. **Enable** **Allow Referrals** and set the referral options from the dropdown as needed. Fluent Forms also rejects the referral when a payment is refunded or a subscription payment is canceled.
+On the form's **Configuration** page, go to **Integrations & Add-ons** → **Affiliate**. This item appears only when the AffiliateWP plugin is active and the **AffiliateWP** module is enabled. Turn on **Allow referrals** (**Enable**), then pick the **Referral Type** that AffiliateWP records, for example **Sale**, **Opt-In**, or **Lead**. The default is **Sale**. Click **Save**. Fluent Forms also rejects the referral when a payment is refunded or a subscription payment is canceled.
 
 ![Allow Referral](/images/integrations/other-apps/affiliatewp-integration/allow-referral-04-scaled.webp)
 

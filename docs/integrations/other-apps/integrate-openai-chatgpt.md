@@ -15,7 +15,7 @@ This guide shows you how to connect [OpenAI ChatGPT](https://openai.com/) with F
 > [!Note]
 > **OpenAI ChatGPT** requires **Fluent Forms Pro**. See [Upgrade to Fluent Forms Pro Add-on](/upgrade-to-pro-add-on).
 
-Click the gear icon in the Fluent Forms top bar to open **Global Settings**, open **Other Settings** in the left menu, and open the **OpenAI ChatGPT** settings.
+Go to **Integrations** in the **Fluent Forms Navbar** and search for **OpenAI ChatGPT**. Turn on the **Toggle** to enable the module, then click **Manage** to open the **OpenAI ChatGPT Integration** settings page.
 
 ![Enable OpenAI ChatGPT Integrate OpenAI ChatGPT](/images/integrations/other-apps/integrate-openai-chatgpt/1.-Enable-OpenAI-ChatGPT-scaled.webp)
 
@@ -48,11 +48,11 @@ Once you enable OpenAI ChatGPT, Fluent Forms asks for the **Access Code** of you
 
 1. Return to the **OpenAI ChatGPT Integration** page. To open it, go to **Integrations** in the top bar and click **Manage** next to the module.
 2. Paste the **API Key** you copied from **OpenAI ChatGPT** into the **Access Code** field.
-3. Click **Verify OpenAI ChatGPT** to activate the **ChatGPT Integration** module.
+3. Click **Save** in the top right corner to verify the key and activate the **OpenAI ChatGPT** module.
 
 ![Paste Access Code](/images/integrations/other-apps/integrate-openai-chatgpt/7.-Paste-access-code-scaled.webp)
 
-Fluent Forms now shows that your **OpenAI ChatGPT** is connected. Click **Verify Connection Again** to verify the connection, or **Disconnect OpenAI ChatGPT** to disconnect it.
+Fluent Forms now shows that your **OpenAI ChatGPT** is connected. Click **Verify connection again** to verify the connection, or **Disconnect OpenAI ChatGPT** to disconnect it.
 
 ![Verify Or Disconnect ChatGPT Connection](/images/integrations/other-apps/integrate-openai-chatgpt/8.-Verify-or-Disconnect-chatgpt-connection-scaled.webp)
 
@@ -71,12 +71,12 @@ On the form's **Configuration** page, go to **Integrations & Add-ons** → **Int
 
 The feed settings open with these options:
 
-1. **Name:** Fluent Forms gives the integration a default name. Change it at any time.
+1. **Feed Name:** Fluent Forms gives the integration a default name. Change it at any time.
 2. **Select Role:** Click the Arrow Icon in the right corner and select a role from the dropdown list. The role sets the writing tone of your AI-generated confirmation texts.
 3. **Write Query:** Enter instructions for how ChatGPT writes the confirmation message to your customers after each form submission. Use the ShortCode button in the right corner to fetch dynamic form data.
 4. **Waiting Message with Loader:** Enter the message that shows with a loader while ChatGPT generates the result. Leave it empty to skip the loader.
 5. **Conditional Logics:** Run the OpenAI ChatGPT integration only when your submission values match the conditions you set. See the [Conditional Logic guide](/set-up-forms-with-conditional-logic).
-6. **Enable This Feed:** Check this option to keep the feed enabled so all its actions run.
+6. **Enable this feed:** Turn on this toggle at the top of the feed editor to keep the feed enabled so all its actions run.
 
 Click **Save** when you are done. OpenAI ChatGPT is now connected to this form.
 
@@ -85,7 +85,7 @@ Click **Save** when you are done. OpenAI ChatGPT is now connected to this form.
 
 ![Save Feed Integrate OpenAI ChatGPT](/images/integrations/other-apps/integrate-openai-chatgpt/11.-Save-Feed-scaled.webp)
 
-The **OpenAI ChatGPT Integration Feed** now appears in the list. Click the **Settings Icon** to modify it or the **Trash Icon** to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
+The **OpenAI ChatGPT Integration Feed** now appears in the list. Click the **Edit** icon to modify it, the **Duplicate** icon to copy it, or the **Trash** icon to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
 
 ![Added OpenAI ChatGPT Integraton Feed](/images/integrations/other-apps/integrate-openai-chatgpt/12.-Added-OpenAI-ChatGPT-Integraton-Feed-scaled.webp)
 
@@ -108,10 +108,10 @@ After you add the OpenAI ChatGPT feed, you get a shortcode. Add it to your confi
 
 ## Embed the Form on the Frontend
 
-1. Open the form’s **Editor** from the top navbar.
-2. **Copy** the **Shortcode** from the top right side and **paste** it into your Page or Post.
-3. Click **Preview & Design** in the middle to preview the form.
-4. Click **Save** **Form** to save all your changes.
+1. Open the form's **Editor** tab from the top bar.
+2. Click the **Copy** icon next to the form shortcode at the top right and **paste** the shortcode into your Page or Post.
+3. Click the **Eye** icon in the top bar to preview the form.
+4. Click **Save** in the top right corner to save all your changes.
 
 ![Save Integrate OpenAI ChatGPT](/images/integrations/other-apps/integrate-openai-chatgpt/15.-Save-Form-1-scaled.webp)
 

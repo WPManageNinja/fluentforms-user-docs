@@ -38,12 +38,12 @@ Once you enable Trello, Fluent Forms asks for the **Trello Access Key** of your 
 ## Connect Trello with Fluent Forms
 
 1. Return to the **Trello API Settings** page. To open it, go to **Integrations** in the top bar and click **Manage** next to the module.
-2. Paste the **Access Key** you copied from **Trello** into the **Trello Access Key** field.
+2. Paste the **Access Key** you copied from **Trello** into the **Trello access Key** field.
 3. Click **Save** to activate the **Trello Integration**.
 
 ![Paste API Key](/images/integrations/other-apps/integrate-trello/5.-Paste-API-Key-scaled.webp)
 
-Fluent Forms now shows that your Trello is connected. Click **Verify Connection Again** to verify the connection, or **Disconnect Trello** to disconnect it.
+Fluent Forms now shows that your Trello is connected. Click **Verify connection again** to verify the connection, or **Disconnect Trello** to disconnect it.
 
 ![Verify Or Disconnect Button](/images/integrations/other-apps/integrate-trello/6.-Verify-or-Disconnect-button-scaled-2.webp)
 
@@ -68,13 +68,13 @@ The feed settings open with these options:
 4. **Card Content:** Enter the content for your cards. You can also use shortcodes here.
 5. **Card Position:** Set the position of your cards.
 6. **Conditional Logics:** Run the Trello integration only when your submission values match the conditions you set. See the [Conditional Logic guide](/set-up-forms-with-conditional-logic).
-7. **Enable This Feed:** Check this option to keep the feed enabled so all its actions run.
+7. **Enable This feed:** Turn on this toggle at the top of the feed editor to keep the feed enabled so all its actions run.
 
 Click **Save** when the setup is done. Trello is now connected to this form.
 
 ![Save Feed Button Integrate Trello](/images/integrations/other-apps/integrate-trello/9.-Save-Feed-button-2-scaled.webp)
 
-The **Trello Integration Feed** now appears in the list. Click the **Settings Icon** to modify it or the **Trash Icon** to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
+The **Trello Integration Feed** now appears in the list. Click the **Edit** icon to modify it, the **Duplicate** icon to copy it, or the **Trash** icon to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
 
 ![Added Trello Integration Feed](/images/integrations/other-apps/integrate-trello/10.-Added-Trello-Integration-Feed-scaled.webp)
 

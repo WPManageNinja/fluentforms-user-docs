@@ -57,15 +57,15 @@ Click **Save** when the configuration is done. BuddyBoss is now connected to thi
 
 ![Save Feed Integrate BuddyBoss](/images/integrations/other-apps/integrate-buddyboss/6.-Save-Feed.webp)
 
-The **User Registration** feed now appears in the list. Click the **Settings Icon** to modify your **BuddyBoss Settings** or the **Trash Icon** to delete the feed. Turn the **Toggle** off to disable the feed, and on to enable it again.
+The **User Registration** feed now appears in the list. Click the **Edit** icon to modify your **BuddyBoss Settings**, the **Duplicate** icon to copy the feed, or the **Trash** icon to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
 
 ![Added User Registration Integration](/images/integrations/other-apps/integrate-buddyboss/7.-Added-User-Registration-Integration-scaled.webp)
 
 ## Embed the Form on the Frontend
 
-1. Go to the **Editor** page from the top navbar.
-2. **Copy** the **Shortcode** from the top right side and **paste** it into your Page or Post.
-3. Click **Preview & Design** in the middle to preview the form.
-4. Click **Save** **Form** to save all your changes.
+1. Open the form's **Editor** tab from the top bar.
+2. Click the **Copy** icon next to the form shortcode at the top right and **paste** the shortcode into your Page or Post.
+3. Click the **Eye** icon in the top bar to preview the form.
+4. Click **Save** in the top right corner to save all your changes.
 
 ![Save Integrate BuddyBoss](/images/integrations/other-apps/integrate-buddyboss/8.-Save-Form-1-scaled.webp)

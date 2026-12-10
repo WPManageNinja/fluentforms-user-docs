@@ -70,7 +70,7 @@ Telegram receives the test message in your group, which confirms the integration
 
 ![Preview Test Message Integrate Telegram](/images/integrations/team-chat/integrate-telegram/9.-Preview-of-Test-Message.webp)
 
-Fluent Forms now shows that your Telegram is connected. Click **Verify Connection Again** to verify the connection, or **Disconnect Telegram** to disconnect it.
+Fluent Forms now shows that your Telegram is connected. Click **Verify connection again** to verify the connection, or **Disconnect Telegram** to disconnect it.
 
 ![Verify Or Disconnect Button](/images/integrations/team-chat/integrate-telegram/10.-Verify-or-Disconnect-button-scaled.webp)
 
@@ -93,13 +93,13 @@ The feed settings open with these options:
 2. **Message to Send:** Enter the text you want to send to the Telegram channel/group as a notification. Use the Shortcode button to add user data from form entries.
 3. **Custom Chat/Channel ID:** Enter a Telegram group/channel ID to send this form's notifications to a form-specific group/channel. Otherwise, leave it empty.
 4. **Conditional Logics:** Run the Telegram integration only when your submission values match the conditions you set. See the [Conditional Logic guide](/set-up-forms-with-conditional-logic).
-5. **Enable This Feed:** Check this option to keep the feed enabled so all its actions run.
+5. **Enable This feed:** Turn on this toggle at the top of the feed editor to keep the feed enabled so all its actions run.
 
 Click **Save** when the setup is done. Telegram is now connected to this form.
 
 ![Save Feed Button Integrate Telegram](/images/integrations/team-chat/integrate-telegram/13.-Save-Feed-button-scaled.webp)
 
-The **Telegram Integration Feed** now appears in the list. Click the **Settings Icon** to modify it or the **Trash Icon** to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
+The **Telegram Integration Feed** now appears in the list. Click the **Edit** icon to modify it, the **Duplicate** icon to copy it, or the **Trash** icon to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
 
 ![Added Telegram Integration Feed](/images/integrations/team-chat/integrate-telegram/14.-Added-Telegram-Integration-Feed-scaled.webp)
 

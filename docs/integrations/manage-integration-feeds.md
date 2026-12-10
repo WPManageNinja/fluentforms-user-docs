@@ -23,10 +23,10 @@ To create a new feed, click **Add New Integration** and select the integration f
 Copy a feed when you need a similar feed for the same form. For example, you can send the same submission to another list or apply different conditional logic.
 
 1. Find the feed you want to copy on the **All Form Integrations** page.
-2. Click the **Copy** icon on the right of the feed row. The tooltip reads **Duplicate integration feed**.
+2. Click the **Copy** icon on the right of the feed row. The tooltip reads **Duplicate** followed by the feed name.
 3. The feed settings open with all the values already filled in.
 4. Change the **Name** and any other setting you need.
-5. Click **Save**.
+5. Click **Save** in the top right corner.
 
 Fluent Forms creates a new feed. The original feed stays the same.
 
@@ -38,8 +38,8 @@ Fluent Forms creates a new feed. The original feed stays the same.
 ## Enable, Edit, or Delete a Feed
 
 - **Enable or disable:** Use the toggle on the right of the feed row to turn a feed on or off without deleting it.
-- **Edit:** Click the **Edit** (pencil) icon on the feed row to change the feed settings, then click **Save**.
-- **Delete:** Click the **Trash** icon on the feed row to remove a feed you no longer need.
+- **Edit:** Click the **Edit** (pencil) icon on the feed row to change the feed settings, then click **Save** in the top right corner.
+- **Delete:** Click the **Trash** icon on the feed row to remove a feed you no longer need. Fluent Forms asks you to confirm with the message **This integration will be deleted. Are you sure?**
 
 ## Next Steps
 

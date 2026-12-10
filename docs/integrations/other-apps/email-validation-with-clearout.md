@@ -22,7 +22,7 @@ ClearOut generates an **API** token when the app is created. Copy this token.
 ## Install the ClearOut Plugin
 
 1. In your WordPress admin, go to **Plugins** and click **Add New**.
-2. Search for **ClearOut Email Validator**, or download it from[ ClearOut's website](https://www.clearout.io).
+2. Search for **ClearOut Email Validator**, or download it from [ClearOut's website](https://www.clearout.io).
 3. **Install** and **activate** the plugin.
 
 ![Email Validation](/images/integrations/other-apps/email-validation-with-clearout/email-validation-03-scaled.webp)

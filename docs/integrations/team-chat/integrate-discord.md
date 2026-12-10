@@ -30,19 +30,19 @@ On the form's **Configuration** page, go to **Integrations & Add-ons** → **Int
 
 The feed settings open with these options:
 
-1. **Name:** Enter a name for your feed. This field is required.
-2. **Webhook URL:** Enter the Webhook URL of the Discord channel that receives the notification. To get it, follow the steps in [Getting Webhook URL from Discord](#getting-webhook-url-from-discord).
+1. **Feed Name:** Enter a name for your feed. This field is required.
+2. **Webhook Url:** Enter the Webhook URL of the Discord channel that receives the notification. To get it, follow the steps in [Getting Webhook URL from Discord](#getting-webhook-url-from-discord).
 3. **Description:** Enter the text you want to send to the Discord channel as a notification. Use the Shortcode button to add user data from form entries.
 4. **Input Fields:** Check the input fields whose information you want to send to the Discord channel.
 5. **Footer:** Enter the text you want to add as the footer of the notification. Use the Shortcode button to add user data from form entries.
 6. **Conditional Logics:** Run the Discord integration only when your submission values match the conditions you set. See the [Conditional Logic guide](/set-up-forms-with-conditional-logic).
-7. **Enable This Feed:** Check this option to keep the feed enabled so all its actions run.
+7. **Enable This feed:** Turn on this toggle at the top of the feed editor to keep the feed enabled so all its actions run.
 
 Click **Save** when the setup is done. Discord is now connected to this form.
 
 ![Save Feed Button Integrate Discord](/images/integrations/team-chat/integrate-discord/4.-Save-Feed-button-scaled.webp)
 
-The **Discord Integration Feed** now appears in the list. Click the **Settings Icon** to modify it or the **Trash Icon** to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
+The **Discord Integration Feed** now appears in the list. Click the **Edit** icon to modify it, the **Duplicate** icon to copy it, or the **Trash** icon to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
 
 ![Added Discord Integration Feed](/images/integrations/team-chat/integrate-discord/5.-Added-Discord-Integration-Feed-scaled.webp)
 

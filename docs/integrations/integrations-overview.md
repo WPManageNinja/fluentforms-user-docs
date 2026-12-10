@@ -9,6 +9,17 @@ Your forms work best when they talk to the rest of your stack. **Fluent Forms** 
 > [!Note]
 > **Mailchimp** and **Slack** work with the free plugin. **FluentCRM** works when you install the FluentCRM plugin. Most other integrations need **Fluent Forms Pro**. See [Upgrade to Fluent Forms Pro Add-on](/upgrade-to-pro-add-on).
 
+## Enable an Integration
+
+Turn on an integration before you add it to a form.
+
+1. Go to **Integrations** in the **Fluent Forms Navbar**.
+2. Find the integration. Use the tabs (**All**, **Fluent Plugins**, **CRM & SaaS**, **WP Core Modules**, **Fluent Forms**), the **Search** box, or the **All statuses** filter (**Active** or **Inactive**).
+3. Turn on the toggle of the integration.
+4. If the integration needs your account details, a **Manage** button appears next to the toggle. Click it, enter the details, and click **Save** in the top right corner.
+
+![Integrations page](/images/integrations/integrations-overview/integrations-page.webp)
+
 ## Manage Your Feeds
 
 Each integration on a form runs through a feed. Learn how to copy, enable, and remove feeds.
@@ -99,7 +110,7 @@ Need a second feed with the same settings? Duplicate it instead of rebuilding it
 
 1. Go to **Forms**, select your form, and click **Configuration** in the top bar.
 2. Open **Integrations & Add-ons** in the left menu and click **Integrations**.
-3. Find the feed in the list and click the **Copy** icon. The tooltip reads **Duplicate integration feed**.
+3. Find the feed in the list and click the **Copy** icon. The tooltip reads **Duplicate** followed by the feed name.
 
 Fluent Forms opens a copy with all values filled in. Rename it and adjust it, for example to send the same submission to a different list or with different conditional logic. See [Manage Integration Feeds](/manage-integration-feeds) for the full steps.
 

@@ -38,10 +38,10 @@ Log in to your **Twilio** account dashboard to find the **Account SID** and **Au
 
 ## Connect Twilio with Fluent Forms
 
-1. Return to the **Twilio Settings** page. To open it, go to **Integrations** in the top bar and click **Manage** next to the module.
+1. Return to the **SMS Provider Settings (Twilio)** page. To open it, go to **Integrations** in the top bar and click **Manage** next to the module.
 2. Enter your Twilio **Number From**.
 3. Paste the **Account SID** and **Auth Token** you copied.
-4. Click **Save**.
+4. Click **Save** in the top right corner.
 
 ![Global Settings](/images/integrations/other-apps/twilio-integration/Globql-settings-04-scaled.webp)
 
@@ -51,7 +51,7 @@ Fluent Forms shows a success notice that your Twilio credentials are verified. C
 
 ## Integrate the Form with Twilio
 
-After you set up the credentials, go to **All Forms** and select the form you want to connect to Twilio, or create a new one.
+After you set up the credentials, go to **Forms** in the **Fluent Forms Navbar** and select the form you want to connect to Twilio, or create a new one.
 
 > [!Note]
 > If you do not have a form yet, see [Create a Form from Scratch](/create-a-form) or [Create a Form using Templates](/using-and-customizing-pre-built-quick-forms).
@@ -67,14 +67,14 @@ Open the form's **Configuration** page, click **Add New Integration**, and selec
 * **Name:** Enter a name for the feed.
 * **To:** Enter the recipient’s phone number. This can be the user who submitted the form or a team member.
 * **SMS Text:** Write the message you want to send. Use dynamic fields to personalize the SMS.
-* **Conditional Logic:** Turn on **Enable Conditional Logic** to run the integration only when your submission values match the conditions you set. See the [Documentation](/set-up-forms-with-conditional-logic).
-* **Status:** Enable this option to activate the feed.
+* **Conditional Logics:** Tick **Enable conditional logic** to run the integration only when your submission values match the conditions you set. See the [Documentation](/set-up-forms-with-conditional-logic).
+* **Enable This feed:** This toggle sits at the top of the feed editor. Keep it on to activate the feed.
 
 Click **Save** when the setup is done. Twilio is now connected to this form.
 
 ![Add Twilio Integration Feed](/images/integrations/other-apps/twilio-integration/Add-New-Twilio-Integration-Feed-08-scaled.webp)
 
-The feed now appears in the list. Click the **Settings Icon** to modify it or the **Trash Icon** to delete it. Turn off **Enable** to disable the feed.
+The feed now appears in the list. Click the **Edit** icon to modify it, the **Duplicate** icon to copy it, or the **Trash** icon to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
 
 ![Success Twilio Integration](/images/integrations/other-apps/twilio-integration/Success-twilio-integration-09-scaled.webp)
 
