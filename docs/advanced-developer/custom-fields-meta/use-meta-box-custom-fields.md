@@ -133,13 +133,13 @@ The mapping section loads the fields of the **Post Type** you choose in the feed
 
 **B. Submission Type:** Select **New Post** to create a new post, or **Update Post** to update an old post.
 
-**C. Allow Logged-out users to create posts:** Check **Allowed** to let non-logged-in users submit posts. Uncheck **Allowed** to limit post submission to logged-in users.
+**C. Allow Logged out user to create posts:** Check **Allowed** to let non-logged-in users submit posts. Uncheck it (the label changes to **Not Allowed**) to limit post submission to logged-in users.
 
 **Post Status:** Sets the status of the saved post. The options are:
 
    - **Draft:** Saves submissions for manual review before publishing.
    - **Publish:** Makes posts live on submission.
-   - **Pending Review:** Requires admin approval before publication.
+   - **Pending:** Saves the post as Pending Review, so an admin approves it before publication.
    - **Private:** Makes the post visible only to site admins and editors.
 
    The default is **Publish**.
@@ -147,7 +147,9 @@ The mapping section loads the fields of the **Post Type** you choose in the feed
 **Comment Status:** Choose an option from the dropdown.
 
    - **Open:** Lets visitors comment on the submitted post.
-   - **Closed:** Disables comments for the post.
+   - **Close:** Disables comments for the post.
+
+**Post Format:** Appears only when your theme supports post formats. Choose the format of the new post, such as **Standard**.
 
 **Default Category:** Choose the category that new posts use, such as **Uncategorized**.
 
@@ -163,7 +165,7 @@ Taxonomies (like tags or categories) and featured images also map automatically 
 
 **E. MetaBox (MB) Plugin Mapping:** Scroll down to the **MetaBox (MB) Plugin Mapping** section. Under **General Fields**, select the custom field from **Meta Box** in the **MetaBox (MB) Field** dropdown. Then enter the matching form field in **Form Field (Value)**, for example `{inputs.event_location}`. Click **Add Another General Field** to map more fields. Use **Advanced Fields** for the other Meta Box field types.
 
-**F. Enable Conditional Logic:** To create the **MetaBox Post** only for certain submission values, turn on **Enable Conditional Logic**. To learn more, read the [Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic) guide.
+**F. Conditional Logics:** To create the **MetaBox Post** only for certain submission values, turn on **Enable conditional logic**. To learn more, read the [Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic) guide.
 
 Click **Save**.
 

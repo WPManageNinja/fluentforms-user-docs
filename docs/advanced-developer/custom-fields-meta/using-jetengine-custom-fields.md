@@ -64,12 +64,12 @@ The **Meta Field** settings section lets you create multiple custom meta fields 
 
 ## Set Up the Meta Mapping
 
-The **Create New Feed** page opens. Here you manage and map your custom meta field feed.
+The feed editor opens, with **Post Feeds** > **Feed** in the breadcrumb at the top. Here you manage and map your custom meta field feed.
 
 1. Enter a **Feed Name**.
 2. In the **Jetengine Meta Mapping** section, select your JetEngine field in the **Jetengine Field** dropdown. Then map it to the matching Fluent Forms field in **Form Field (Value)**. The **{ }** icon inserts [smart codes](/form-editor-smart-codes) for mapping.
 3. To add more fields, click **Add Another General Field**.
-4. Click **Save**.
+4. Click **Save** at the top right.
 5. Submit a test post form.
 
 For example, to fill the ‘**Job Title**’ custom field with data from the ‘**Post Title**’ form field, select the ‘**{inputs.post_title}**’ smart code in **Form Field (Value)**.

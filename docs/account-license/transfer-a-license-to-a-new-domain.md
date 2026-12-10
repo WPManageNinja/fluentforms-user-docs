@@ -11,8 +11,8 @@ You can move your [Fluent Forms Pro](/upgrade-to-pro-add-on) license from one do
 Deactivate the license on your existing domain first. You can do this from your WordPress dashboard.
 
 1. In your WordPress dashboard, go to Fluent Forms and click the **Settings** (gear) icon to open Global Settings.
-2. Select **License** from the left sidebar menu.
-3. Click the link under **Want to deactivate this license?** to remove the license from this domain.
+2. Select **License Management** from the left sidebar menu.
+3. Next to **Want to deactivate this license?**, click **Click here** to remove the license from this domain. A **License deactivated.** message confirms it.
 
 ![Deactivate License Fluent Forms](/images/account-license/transfer-a-license-to-a-new-domain/deactivate-license-scaled.webp)
 
@@ -35,10 +35,10 @@ Once you deactivate the license, you can use it on a new domain.
 1. Copy your license key from your WPManageNinja account dashboard.
 2. On your new website, install and activate both the [free version of Fluent Forms](/install-fluent-forms) and the Pro add-on.
 3. In your WordPress dashboard, go to Fluent Forms and click the **Settings** (gear) icon to open Global Settings.
-4. Select **License** from the sidebar menu.
+4. Select **License Management** from the sidebar menu.
 5. Paste your license key into the **License key** field.
 6. Click **Verify license**.
 
 ![Activate License Fluent Forms](/images/account-license/transfer-a-license-to-a-new-domain/activate-license-scaled.webp)
 
-A success message confirms that your license is active on the new domain. Next, move your forms to the new site with [Import and Export Fluent Forms](/import-and-export-fluent-forms).
+A **License activated.** message confirms that your license is active on the new domain, and the page shows **Congratulations! Your License Key is Valid & Activated**. Next, move your forms to the new site with [Import and Export Fluent Forms](/import-and-export-fluent-forms).

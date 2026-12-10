@@ -35,7 +35,7 @@ A post form can include fields like:
 
 1. In your form, open the **Configuration** tab. Then open **Integrations & Add-ons** and click **Post Feeds**.
 2. Open your post feed, or click **Add Post Feed** to create one.
-3. In the **Meta Fields Mapping** section, click **Add Meta Field** and paste the copied meta key into the field.
+3. In the **Meta Fields Mapping** section, click **Add Meta Field**. Paste the copied meta key into **Meta Key**. In **Meta Value**, enter the form field that holds the value, for example `{inputs.event_venue}`. The **{ }** icon inserts the smart code for you.
 4. Make sure standard post fields, such as **Post Title** and **Post Content**, are mapped in **Post Fields Mapping** before you add custom meta fields.
 5. Click **Save**.
 6. Fill out and submit the form.
@@ -66,7 +66,7 @@ Add the product-specific fields, such as:
 1. Use a plugin like **Advanced Custom Fields (ACF)** to create a field group for your WordPress posts.
 2. Copy the **Field Name** of each field from the **Custom Fields plugin**. This is the meta key.
 3. In the **Configuration** tab of your Fluent Form, open **Integrations & Add-ons** and click **Post Feeds**.
-4. Open your post feed and click **Add Meta Field** in the **Meta Fields Mapping** section. Paste the copied meta key into the field.
+4. Open your post feed and click **Add Meta Field** in the **Meta Fields Mapping** section. Paste the copied meta key into **Meta Key**, then enter the matching form field in **Meta Value**, for example `{inputs.product_price}`.
 5. Make sure default post fields, such as **Post Title** and **Post Content**, are mapped in **Post Fields Mapping** before you add custom meta fields.
 
 ![Add Product Field Mapping Meta Fields with](/images/advanced-developer/custom-fields-meta/mapping-meta-fields-with-meta-keys/add-product-field-05-scaled.webp)
@@ -79,6 +79,6 @@ After you add all the meta keys, click **Save**. Then fill out and submit the fo
 
 ### Verify Submission
 
-Go to **Posts** in the WordPress dashboard. Open the new product and check that the **Product Title**, **Product Price**, and **Product SKU** appear correctly.
+In the WordPress dashboard, open the list of your product post type (for example, **Products**). Open the new product and check that the **Product Title**, **Product Price**, and **Product SKU** appear correctly.
 
 ![Preview Product Meta Key Mapping Meta Fields with](/images/advanced-developer/custom-fields-meta/mapping-meta-fields-with-meta-keys/preview-product-meta-key-07-scaled.webp)

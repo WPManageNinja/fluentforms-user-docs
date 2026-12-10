@@ -44,7 +44,7 @@ The **Add Manager** popup appears. Select the user and set the manager's permiss
 - Manage Forms
 - Manage Entries (lets the manager [edit submitted entries](/edit-user-submitted-entries))
 - Manage Payments (required for [payment](/payments-overview) bulk actions, such as bulk delete or status updates)
-- Full Access to all features
+- Full Access (gives the manager access to every Fluent Forms feature)
 
 Some permissions depend on others. For example, **Manage Entries** requires **View Entries**, and **View Payments** requires **View Forms** and **View Entries**.
 

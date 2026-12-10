@@ -4,7 +4,7 @@ description: "ACF (Advanced Custom Fields) is a WordPress plugin that allows you
 
 # Use ACF to Add a Custom Field in the Post Form
 
-**ACF** (**Advanced Custom Fields**) is a **WordPress** plugin that adds extra custom fields to your pages and posts. The Fluent Forms ACF integration works only with a Post Form created in Fluent Forms. It collects your users’ custom field data and shows it to your site’s visitors. This article shows you how to add **ACF** fields to a **Post Form**.
+**ACF** (**Advanced Custom Fields**) is a **WordPress** plugin that adds extra custom fields to your pages and posts. In Fluent Forms Pro, you map ACF fields in the post feed of a Post Form (a [User Registration form](/create-a-wordpress-user-registration-form) feed also has an **ACF Plugin Mapping** section for user meta). It collects your users’ custom field data and shows it to your site’s visitors. This article shows you how to add **ACF** fields to a **Post Form**.
 
 ## Installing & Activating ACF Plugin
 
