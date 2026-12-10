@@ -42,17 +42,18 @@ Under **Layout**, choose **Boxed** or **Classic** for **Form Width**. **Boxed** 
 - **Media:** Add an image next to your form.
 - **Media Brightness:** Adjust the image brightness with the **+** or **−** controls.
 - **Media Alt Text:** Add descriptive alt text for accessibility.
+- **Media Horizontal Position** and **Media Vertical Position:** Appear for the **Left Aligned Full** and **Right Aligned Full** layouts. Move the focus point of the image from 0 to 100%.
 
 ![Landing page layout type settings](/images/publishing-embedding/dedicated-landing-page/layout-type-04-scaled.webp)
 
 Under **Styling**, set the colors and effects:
 
-- **BG Color:** Background color of the form page.
+- **BG Color:** Background color of the form page, with an **Opacity** percentage.
 - **BG Image:** Background image of the landing page.
 - **Featured Image:** Thumbnail used when the page is shared on social media.
 - **Outer Shadow:** Shadow around the form container.
 - **Inner Shadow:** Inner shadow for depth.
-- **Blur** and **Spread:** Fine-tune the shadow.
+- **Horizontal**, **Vertical**, **Blur**, and **Spread:** Fine-tune each shadow in pixels. Set its **Color** and **Opacity**, and tick **Inset** to draw the shadow inside the container.
 
 ![Landing page shadow and background settings](/images/publishing-embedding/dedicated-landing-page/shadow-05-scaled.webp)
 
@@ -68,7 +69,9 @@ Click **Save** to save your design.
 
 ### Share Your Landing Page
 
-Open the **Share** tab for the sharing options:
+Open the **Share** tab for the sharing options. The options appear after you enable landing page mode and save the form. Conversational forms do not show the **Share** tab.
+
+The share options are:
 
 - **Pretty URL:** Turn on **Pretty URL**, enter a **URL Slug**, and save to use a readable link instead of the form ID.
 - **Private Share Link:** Add an optional token so only people with the link can open the page.

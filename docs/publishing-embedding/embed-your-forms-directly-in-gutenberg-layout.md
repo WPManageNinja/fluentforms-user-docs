@@ -30,13 +30,15 @@ This is the preview of a form embedded with the Gutenberg block.
 
 ## Customize Form Styling
 
-Select the Fluent Forms block. The **Block Settings** sidebar on the right shows three tabs: **General**, **Misc**, and **Advanced** (the standard WordPress panel). These tabs control your form's design.
+Select the Fluent Forms block. The **Block** sidebar on the right shows the **Form Selection** panel and two tabs, **General** and **Misc**. These tabs control your form's design. The standard WordPress **Advanced** panel sits below them.
+
+To edit the form itself, click the pencil icon (**Edit Form**) in the block toolbar.
 
 ### General Tab
 
 This tab styles the individual fields and elements in your form.
 
-**Form Style Template:** Apply a pre-built design by choosing a template: Modern, Classic, Bootstrap style, Inherit style, or Custom (for advanced customization).
+**Form Style Template:** Apply a pre-built design from **Choose a Template**. The free plugin offers **Default (Form Styler)** and **Inherit Theme Style**. With **Fluent Forms Pro** you also get **Modern (Bold)**, **Modern (Light)**, **Classic**, **Bootstrap Style**, and **Custom (Advanced Customization)**.
 
 **Label Styles:** Change the color and typography for your field labels.
 
@@ -65,5 +67,11 @@ This tab styles the individual fields and elements in your form.
 - **Padding & Margin:** Add space inside (padding) or outside (margin) the form container to position it.
 - **Box Shadow:** Add a shadow to the form container so it stands out from the page.
 - **Form Border Settings:** Add and style a border around the entire form.
+
+**Asterisk Styles:** Set the color of the required-field asterisk.
+
+**Inline Error Message Styles:** Style the validation message that shows under a field.
+
+**After Submit Success Message Styles** and **After Submit Error Message Styles:** Style the message that shows after a visitor submits the form.
 
 ![Misc Tab Fluent Forms](/images/publishing-embedding/embed-your-forms-directly-in-gutenberg-layout/Misc-tab-scaled.webp)

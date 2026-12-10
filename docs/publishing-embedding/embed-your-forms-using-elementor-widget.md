@@ -22,6 +22,13 @@ Choose the form you want from the dropdown menu in the widget. Your existing for
 
 ![embed your forms using Elementor Widget step](/images/publishing-embedding/embed-your-forms-using-elementor-widget/02-9.webp)
 
+The **Content** tab of the widget also has these options:
+
+- **Edit Form:** Opens the selected form in the Fluent Forms editor.
+- **Form Style Template:** Applies a pre-built style to the form.
+- **Custom Title & Description:** Shows your own **Title** and **Description** above the form.
+- **Labels**, **Placeholder**, and **Error Messages:** Show or hide these elements.
+
 ## Customizing Form Style
 
 The Fluent Forms widget lets you style your form to fit your site. The **Style** tab has these settings:
@@ -42,7 +49,7 @@ The Fluent Forms widget lets you style your form to fit your site. The **Style**
 
 ![embed your forms using Elementor Widget step](/images/publishing-embedding/embed-your-forms-using-elementor-widget/04-5.webp)
 
-**Input & Textarea:** Style the Input and Textarea fields.
+**Input & Text Area:** Style the Input and Textarea fields.
 
 - **Background Color:** Change the field background.
 - **Text Color:** Pick the text color from the color picker.
@@ -60,5 +67,7 @@ You can also adjust the text indent, field width and height, textarea width and 
 - **Typography:** Set the font style to match your brand.
 
 ![embed your forms using Elementor Widget step](/images/publishing-embedding/embed-your-forms-using-elementor-widget/06.webp)
+
+The **Style** tab also has sections for **Title & Description**, **Labels**, **Placeholder**, **Radio & Checkbox**, **Section Break**, **Checkbox Grid**, **Address Line**, **Image Upload**, **Pagination**, **GDPR , Terms & Condition**, **Success Message**, and **Error Message**.
 
 You can also embed forms in the [Gutenberg block editor](/embed-your-forms-directly-in-gutenberg-layout) or as a sidebar or footer widget.

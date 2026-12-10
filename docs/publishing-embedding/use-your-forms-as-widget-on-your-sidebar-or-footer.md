@@ -26,7 +26,7 @@ First, [create a form](/create-a-form) to use in the widget.
 
 ## Configure the Widget
 
-Add a **Title** for the widget. Choose the **Form** you want to display from the dropdown. Click **Save** or **Update** to apply the changes.
+Add a **Title (optional)** for the widget. Pick the form you want to display from the **Select a form** dropdown. Click **Save** or **Update** to apply the changes.
 
 ![Widgets Adhd Wordpress](/images/publishing-embedding/use-your-forms-as-widget-on-your-sidebar-or-footer/Widgets-_-ADHD-_-WordPress.webp)
 
