@@ -13,13 +13,16 @@ Authorize.net is a global payment gateway that gives you Visa, credit card, and 
 
 Click the **Settings** (gear) icon in the **Fluent Forms Navbar**, open **Payment Settings** from the left sidebar, and select **Payment Methods**.
 
-Turn on the toggle next to **Authorize.Net** to enable it for all forms, then click **Manage** to open its settings.
+Click **Manage** next to **Authorize.Net** to open its settings. Add your API Login ID and Transaction Key as shown below and click **Save**. Then return to **Payment Methods** and turn on the toggle next to **Authorize.Net** to enable it for all forms.
+
+> [!Note]
+> Fluent Forms checks the saved credentials when you turn the toggle on. If they are missing, the toggle stays off and an error appears, such as **Please provide Test API Login ID**.
 
 ![Enable Authorized integrate Authorize.Net](/images/payments/payment-gateways/integrate-authorizenet/enable-authorized-scaled.webp)
 
 ## Configure Authorize.Net
 
-After you enable Authorize.Net, its settings appear.
+The Authorize.Net settings page opens.
 
 Select a **Payment Mode:** **Test** (for test payments) or **Live** (for real payments). Both follow the same process. This guide uses **Test** **Mode**.
 
@@ -98,7 +101,7 @@ Return to the **Authorize.net** page under **Payment Settings → Payment Method
 
 Paste the **API Login ID**, **Transaction key**, and **Webhook Signature key** in the matching fields.
 
-Click **Save**. Fluent Forms now connects to your Authorize.net account.
+Click **Save**. Fluent Forms now connects to your Authorize.net account. Then turn on the toggle next to **Authorize.Net** on the **Payment Methods** page.
 
 ![Save Settings integrate Authorize.Net](/images/payments/payment-gateways/integrate-authorizenet/save-settings-12-scaled.webp)
 
@@ -106,9 +109,13 @@ Click **Save**. Fluent Forms now connects to your Authorize.net account.
 
 You can add Authorize.Net to any existing Payment Form, which is a form with [Payment Item](/add-payment-item-field-in-payment-forms) and [Payment Method](/add-payment-method-field-in-payment-forms) fields.
 
-Note: If you do not have a Payment Form yet, read this [Documentation](/create-a-payment-form) to learn how to create one.
+> [!Note]
+> If you do not have a payment form yet, see [How to Create a Payment Form With Fluent Form](/create-a-payment-form).
 
-Go to the **Editor** page of your form by clicking its **Edit** option.
+> [!Note]
+> Authorize.Net handles one-time payments only. If the form has a [Subscription](/add-subscription-field-in-payment-forms) field, the submission stops with the message **Authorize.Net integration does not support subscriptions. Please use one-time payments only.**
+
+Go to **Forms** in the **Fluent Forms Navbar** and click your form's title to open its **Editor** page.
 
 ![Edit integrate Authorize.Net](/images/payments/payment-gateways/integrate-authorizenet/Edit-form-13-scaled.webp)
 
@@ -122,11 +129,11 @@ To learn more about the Payment Method field, see [Payment Method Field](/add-pa
 
 ![Payment Method Label](/images/payments/payment-gateways/integrate-authorizenet/payment-method-label-14-scaled.webp)
 
-Click **Save Form** to save your changes.
+Click **Save** to save your changes.
 
 To display the form on a **page or post**, **copy the shortcode** from the top-right corner of the screen and **paste it** into the content area of the page or post.
 
-To see how the form looks before you publish, click **Preview** in the middle of the page. You can review and adjust the design before you go live.
+To see how the form looks before you publish, click the **Preview** (eye) icon in the editor's top bar. You can review and adjust the design before you go live.
 
 ![Copy Shortcode](/images/payments/payment-gateways/integrate-authorizenet/Copy-forms-shortcode-15-scaled.webp)
 

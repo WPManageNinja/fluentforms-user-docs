@@ -13,13 +13,16 @@ description: "Mollie is a payment gateway that lets Fluent Forms accept online p
 
 Click the **Settings** (gear) icon in the **Fluent Forms Navbar**, open **Payment Settings** from the left sidebar, and select **Payment Methods**.
 
-Turn on the toggle next to **Mollie** to enable it for all forms, then click **Manage** to open its settings.
+Click **Manage** next to **Mollie** to open its settings. Add your API Key as shown below and click **Save**. Then return to **Payment Methods** and turn on the toggle next to **Mollie** to enable it for all forms.
+
+> [!Note]
+> Fluent Forms checks the saved credentials when you turn the toggle on. If they are missing, the toggle stays off and an error appears, such as **Mollie Test API Key is required**.
 
 ![Enable Mollie Payment Method Integrate Mollie](/images/payments/payment-gateways/integrate-mollie/1.-Enable-Mollie-payment-method-scaled.webp)
 
 ## Configure Mollie with Fluent Forms
 
-After you enable Mollie, its settings appear.
+The Mollie settings page opens.
 
 Select a **Payment Mode**: **Test** (for test payments) or **Live** (for real payments). Both follow the same process. This guide uses **Test** mode.
 
@@ -46,7 +49,7 @@ Return to the **Mollie** page under **Payment Settings → Payment Methods** (cl
 
 Paste the **API Key** you copied from Mollie.
 
-Click **Save**. Fluent Forms now connects to your Mollie account.
+Click **Save**. Fluent Forms now connects to your Mollie account. Then turn on the toggle next to **Mollie** on the **Payment Methods** page.
 
 ![Paste API Key](/images/payments/payment-gateways/integrate-mollie/5.-Paste-API-Key-1-scaled.webp)
 
@@ -54,11 +57,11 @@ Click **Save**. Fluent Forms now connects to your Mollie account.
 
 You can add **Mollie** to any existing **Payment Form**, which is a form with [Payment Item](/add-payment-item-field-in-payment-forms) and [Payment Method](/add-payment-method-field-in-payment-forms) fields.
 
-Go to the **Editor** page of your form by clicking its **Edit** option.
+Go to **Forms** in the **Fluent Forms Navbar** and click your form's title to open its **Editor** page.
 
 ![Open Integrate Mollie](/images/payments/payment-gateways/integrate-mollie/Open-desired-form-4-scaled.webp)
 
-On the **Editor** page, click the **Pencil Icon** on the **Payment Method** field to open the **Input Customization** menu on the right side.
+On the **Editor** page, click the **Pencil Icon** on the **Payment Method** field to open the **Customize** tab on the right side.
 
 Go to **Payment Methods**, check the **Mollie** option, and click the **Dropdown Arrow**. You can change the **Method Label** there.
 
@@ -68,7 +71,7 @@ Click **Save** to save your changes.
 
 To display the form on a **Page/Post**, copy the **Shortcode** from the top right side and paste it into the Page or Post.
 
-To see a preview of the form, click **Preview** in the form editor.
+To see a preview of the form, click the **Preview** (eye) icon in the top bar of the form editor.
 
 ![Save Integrate Mollie](/images/payments/payment-gateways/integrate-mollie/7.-Save-Form-scaled-3.webp)
 

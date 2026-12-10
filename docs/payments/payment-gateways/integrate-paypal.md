@@ -13,15 +13,18 @@ description: "PayPal is a payment processing platform that lets Fluent Forms rec
 
 Click the **Settings** (gear) icon in the **Fluent Forms Navbar**, open **Payment Settings** from the left sidebar, and select **Payment Methods**.
 
-Turn on the toggle next to **PayPal** to enable it for all forms, then click **Manage** to open its settings.
+Click **Manage** next to **PayPal** to open its settings. Add your PayPal email or API credentials as shown below and click **Save**. Then return to **Payment Methods** and turn on the toggle next to **PayPal** to enable it for all forms.
+
+> [!Note]
+> Fluent Forms checks the saved credentials when you turn the toggle on. If they are missing, the toggle stays off and an error appears, such as **PayPal Client ID is required**.
 
 ![Enable Paypal Payment Method Integrate PayPal](/images/payments/payment-gateways/integrate-paypal/1.-Enable-Paypal-Payment-Method-scaled.webp)
 
 ## Configure PayPal with Fluent Forms
 
-After you enable **PayPal**, its settings appear.
+The **PayPal** settings page opens.
 
-Select a **Payment Mode**: **Sandbox** (for test payments) or **Live** (for real payments). Both modes follow the same configuration process.
+Select a **Payment Mode**: **Test Mode** (sandbox, for test payments) or **Live Mode** (for real payments). Both modes follow the same configuration process.
 
 The **Connection Mode** setting offers **Checkout API (Recommended)** and **Standard (Legacy)**.
 
@@ -37,16 +40,16 @@ This legacy method uses your primary PayPal email address and IPN responses to t
 
 Fluent Forms connects to PayPal through PayPal's **Orders API v2** (one-time payments) and **Subscriptions API** (recurring payments). You get webhook-based confirmations, native subscription support, and verified signatures on every event.
 
-- **Payment Mode:** Set **Mode** to **Sandbox Mode** (for test environments) or **Live Mode** (for processing real payments). Fluent Forms routes API calls to the matching developer endpoints for this mode.
+- **Payment Mode:** Set **Payment Mode** to **Test Mode** (PayPal sandbox, for test environments) or **Live Mode** (for processing real payments). Fluent Forms routes API calls to the matching developer endpoints for this mode.
 - **Generate REST API credentials in PayPal:**
   1. Log in to the [PayPal Developer Dashboard](https://developer.paypal.com/dashboard/applications/).
   2. Switch to the **Sandbox** or **Live** tab to match your selected mode.
   3. Click **Create App**, name the app (for example, _Fluent Forms_), and select **Merchant** as the app type.
   4. Copy the generated **Client ID** and **Secret Key**.
-- **Enter keys into Fluent Forms:** Paste the credentials into the matching fields in Fluent Forms (**Test Client ID** / **Test Secret Key** or **Live Client ID** / **Live Secret Key**). You can fill both pairs at once. The **Mode** toggle decides which pair is active.
+- **Enter keys into Fluent Forms:** Paste the credentials into the matching fields in Fluent Forms (**Test Client ID** / **Test Secret Key** or **Live Client ID** / **Live Secret Key**). You can fill both pairs at once. The **Payment Mode** setting decides which pair is active.
 - **Webhook ID:** Enter your verified **Webhook ID**.
 
-**Webhook settings:** To receive real-time payment, refund, and subscription events from PayPal, configure a webhook in the PayPal Developer Dashboard. Add a webhook with the **Webhook URL** shown in the Fluent Forms settings box.
+**Webhook settings:** To receive real-time payment, refund, and subscription events from PayPal, configure a webhook in the PayPal Developer Dashboard. Add a webhook with the **Webhook URL** shown in the **Required PayPal Webhook Setup** box on the PayPal settings page.
 
 Subscribe to at least these events:
 
@@ -74,7 +77,7 @@ After you configure PayPal, set up **IPN** (**Instant Payment Notification**) **
 
 Click the **Settings** (gear) icon in the **Fluent Forms Navbar**, open **Payment Settings** from the left sidebar, and select **Payment Methods**.
 
-Open **PayPal Standard**, scroll to **PayPal IPN Settings (Recommended for Subscription Payment)**, and copy the **IPN URL** for subscription and recurring payment data.
+Click **Manage** next to **PayPal**, make sure **Connection Mode** is set to **Standard (Legacy)**, and copy the **Webhook URL** from the **Required PayPal Webhook Setup** box. You use this URL as the IPN notification URL in PayPal.
 
 > [!Note]
 > If you do not set up **IPN**, single payments still work, but Fluent Forms does not mark recurring PayPal subscription payments as paid.
@@ -116,7 +119,7 @@ You can add **PayPal** to any existing **payment form**, which is a form with [P
 > [!Note]
 > If you do not have a payment form yet, see [How to Create a Payment Form With Fluent Form](/create-a-payment-form).
 
-Go to the **Editor** page of your form by clicking its **Edit** option.
+Go to **Forms** in the **Fluent Forms Navbar** and click your form's title to open its **Editor** page.
 
 ![Open Integrate PayPal](/images/payments/payment-gateways/integrate-paypal/Open-desired-form-1-scaled.webp)
 
@@ -133,7 +136,7 @@ Click **Save** to save your changes.
 
 To display the form on a **page** or **post**, copy the **Shortcode** from the top right and paste it into the page or post.
 
-Click **Preview** in the form editor to preview the form.
+Click the **Preview** (eye) icon in the top bar of the form editor to preview the form.
 
 ![Save Integrate PayPal](/images/payments/payment-gateways/integrate-paypal/10.-Save-Form-scaled-2.webp)
 
@@ -147,13 +150,13 @@ The preview below shows the **Payment Method** you added. When a user clicks **S
 
 You can customize **PayPal Settings** for a specific form.
 
-Go to **Forms** in the Fluent Forms navbar and click **Settings** on the form you want to configure.
+Go to **Forms** in the Fluent Forms navbar and click the **Configuration** (gear) icon of the form you want to configure.
 
 ![Open Settings Integrate PayPal](/images/payments/payment-gateways/integrate-paypal/Open-Form-Settings-1-scaled.webp)
 
-Open **Payment Settings** in the left sidebar and scroll to **PayPal Settings**.
+Open **Payment Settings** in the left sidebar and scroll to the **PayPal** section.
 
-Select which **PayPal Account** (**Global** or **Custom**) this form uses. Choose **Custom PayPal ID** to use a different PayPal account for this form only.
+Select which **PayPal Account** this form uses: **As per global settings** or **Custom PayPal ID**. Choose **Custom PayPal ID** to use a different PayPal account for this form only.
 
 Click **Save** to save your changes.
 

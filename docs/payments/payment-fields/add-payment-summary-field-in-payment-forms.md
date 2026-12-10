@@ -10,7 +10,7 @@ This article shows you how to add the **Payment Summary** field to your form in 
 
 ## Add Payment Summary Field
 
-Go to **Forms** in the Fluent Forms navbar, open your payment form, and click the **Edit** icon to open the form editor.
+Go to **Forms** in the Fluent Forms navbar and click the title of your payment form to open the form editor.
 
 This guide uses an existing form to show the whole process.
 
@@ -19,7 +19,7 @@ This guide uses an existing form to show the whole process.
 On the **Editor** page, go to **Input Fields** in the right sidebar, open the **Payment Fields** module, and add the **Payment Summary** field.
 
 > [!Note]
-> Enable **Payment Fields** on your form first. See [How to Create a Payment Form With Fluent Form](/create-a-payment-form).
+> The **Payment Fields** section appears only when the global **Payment Module** is on. See [How to Create a Payment Form With Fluent Form](/create-a-payment-form).
 
 ![Add Payment Summary Field](/images/payments/payment-fields/add-payment-summary-field-in-payment-forms/2.-Add-Payment-Summary-field-scaled.webp)
 
@@ -35,9 +35,10 @@ The **Customize** tab opens on the right side with these options:
 
 ### 1. Payment Summary
 
-This tab has the following setting:
+This tab has the following settings:
 
-- **Empty Payment Selected Text:** Set the text to show when no payment item is selected yet.
+- **Empty Payment Selected Text:** Set the text to show when no payment item is selected yet. The text editor has an **Add Shortcodes** button to insert dynamic values.
+- **Show close button for closing Payment Summary:** Check this box to add a close button, so users can hide the summary on the form.
 
 ![Payment Summary Customization](/images/payments/payment-fields/add-payment-summary-field-in-payment-forms/4.-Payment-Summary-customization--scaled.webp)
 
@@ -59,7 +60,7 @@ After you customize the field, add the [Payment Method](/add-payment-method-fiel
 
 ## Embed the Form into Frontend
 
-Click **Save Form** to save your changes. To see a preview, click **Preview** in the form editor.
+Click **Save** to save your changes. To see a preview, click the **Preview** (eye) icon in the top bar of the form editor.
 
 To display the form on a Page or Post, copy the **Shortcode** from the top right side and paste it into the Page or Post.
 

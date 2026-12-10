@@ -11,7 +11,7 @@ The **Subscription** field lets you create forms with **Subscription** **Items**
 
 ## Add Subscription Field
 
-Go to **Forms** in the **Fluent Forms Navbar,** choose a **Payment Form,** and click the **Pencil/Edit** icon to open its **Editor** page.
+Go to **Forms** in the **Fluent Forms Navbar** and click the title of a **Payment Form** to open its **Editor** page.
 
 This guide uses an existing form to show the whole process.
 
@@ -20,7 +20,7 @@ This guide uses an existing form to show the whole process.
 On the **Editor** page, go to **Input Fields** in the right sidebar, open the **Payment Fields** module, and add the **Subscription** field.
 
 > [!Note]
-> Enable **Payment Fields** on your form first. See [How to Create a Payment Form With Fluent Form](/create-a-payment-form).
+> The **Payment Fields** section appears only when the global **Payment Module** is on. See [How to Create a Payment Form With Fluent Form](/create-a-payment-form).
 
 ![Add Subcription Field Subscription Field in Payment](/images/payments/payment-fields/add-subscription-field-in-payment-forms/2.-Add-Subcription-field-scaled.webp)
 
@@ -64,12 +64,13 @@ Choose how pricing is presented to users. Fluent Forms offers two subscription t
 Use this option when you offer one recurring plan. Configure these settings:
 
 - **Plan Name:** Enter the name shown to users.
-- **Price Billing:** Set the subscription price.
+- **Price:** Set the subscription price.
 - **Billing Interval:** Choose **Daily**, **Weekly**, **Monthly**, or **Yearly**.
-- **Enable User Input Amount:** Let users enter a custom amount within your minimum and default limits. Add a **Label** for the amount field.
+- **Enable User Input Amount:** Let users enter their own amount. Set a **Minimum Amount** and a **Default Amount**, and add a **User Input Amount label** for the amount field.
 - **Has Signup Fee?:** Charge a one-time signup fee when the user subscribes.
-- **Has Trial Days?:** Offer a free trial before billing starts.
-- **Total Billing Times:** Set how many times to bill the customer. Leave blank or enter **0** for unlimited billing.
+- **Has Trial Days? (in days):** Offer a free trial before billing starts.
+- **Has End Date?:** Turn this on and pick a **Subscription End Date**. Fluent Forms calculates the billing times from that date.
+- **Total Billing times:** Set how many times to bill the customer. Leave blank or enter **0** for unlimited billing.
 
 ![Single Recurring Plan](/images/payments/payment-fields/add-subscription-field-in-payment-forms/5.-Single-recurring-plan.webp)
 
@@ -77,7 +78,7 @@ Use this option when you offer one recurring plan. Configure these settings:
 
 Use this option when you offer more than one plan. Configure these settings:
 
-- **Plan Display Type:** Choose **Radio Button** or **Dropdown** for how users select a plan.
+- **Plan Display Type:** Choose **Radio input field** or **Select input field** for how users select a plan.
 - **Pricing Plans:** Each plan uses the same options as a **Single Recurring Plan**.
 
 Click **Add New Plan** to add a plan, or click the **Trash** icon to remove one. Enable the **Default** toggle on a plan to pre-select it.
@@ -86,7 +87,7 @@ Click **Add New Plan** to add a plan, or click the **Trash** icon to remove one.
 
 #### E. Required
 
-Select **Yes** to make the field mandatory for a successful form submission. Select **No** to keep it optional.
+Turn on the **Required** toggle to make the field mandatory for a successful form submission. Leave it off to keep the field optional.
 
 ### 2. Advanced Options
 
@@ -113,7 +114,7 @@ After you customize the field, add the [Payment Method](/add-payment-method-fiel
 
 ## Embed the Form into Frontend
 
-Click **Save Form** to save your changes. To see a preview, click **Preview** in the form editor.
+Click **Save** to save your changes. To see a preview, click the **Preview** (eye) icon in the top bar of the form editor.
 
 To display the form on a Page or Post, copy the **Shortcode** from the top right side and paste it into the Page or Post.
 

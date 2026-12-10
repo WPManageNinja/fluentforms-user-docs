@@ -18,6 +18,7 @@ Filters at the top of the page refine the data on the entire dashboard.
 
 - **All Forms:** View payment data for all forms, or select a specific one.
 - **Date Range:** Select a time period, such as Last 3 months, or choose a custom date range.
+- **Download report:** Opens a PDF version of the report in a new tab. The button appears only when a PDF download is available.
 
 ### Payments
 
@@ -34,31 +35,31 @@ The summary cards at the top give an at-a-glance overview of your financial acti
 
 The dashboard has several sections that show your payment data in detail.
 
-**Payments Chart:** A bar chart of your payment trends over time. Use it to compare the amounts for **Paid**, **Pending**, **Refunded**, and **Total Revenue** statuses on specific dates.
+**Payments Chart:** A chart of your payment trends over time. Use it to compare the amounts for **Paid**, **Pending**, **Refunded**, and **Total Revenue** statuses on specific dates. Use the icons at the top right of the card to switch between a bar chart and a line chart.
 
 ![Payment Charts](/images/payments/payment-reports/payment-reports/Payment-charts-2-scaled.webp)
 
-**Subscription (Pro):** Tracks recurring subscription data collected through the [Subscription](/add-subscription-field-in-payment-forms) field over time. When no subscription payments exist in the selected period, it shows "No subscription data available".
+**Subscription (Pro):** Tracks recurring subscription data collected through the [Subscription](/add-subscription-field-in-payment-forms) field over time.
 
-**Transaction Summary:** A snapshot of all transactions. Use the **Recurring** and **One-Time** toggles to switch between transaction types. The chart and list show a breakdown by status, including **Paid**, **Pending**, **Refunded**, **Revenue**, **Cancelled**, and **Failed**.
+**Transaction Summary:** A snapshot of all transactions. Use the **Recurring** and **One Time** toggles to switch between transaction types. The chart and list show a breakdown by status, including **Paid**, **Pending**, **Refunded**, **Revenue**, **Cancelled**, and **Failed**.
 
 ![Subscription And Transaction](/images/payments/payment-reports/payment-reports/subscription-and-transaction-03-scaled.webp)
 
-**Net Revenue Analysis (Forms) (Pro):** Breaks down your revenue by form. The columns show the **Paid**, **Pending**, **Refunded**, and **Net Revenue** amounts for each form, so you can identify your most profitable ones.
+**Net Revenue Analysis (Forms):** Breaks down your revenue by form. The columns show the **Paid**, **Pending**, **Refunded**, and **Net Revenue** amounts for each form, so you can identify your most profitable ones.
 
-Use the dropdown in the top-right corner to analyze payments by **Payment Method** and **Payment Type**.
+Use the dropdown in the top-right corner to analyze payments by **Payment Method** or **Payment Type** (both Pro).
 
 ![Payment Analysis By](/images/payments/payment-reports/payment-reports/payment-analysis-by-form-04-scaled.webp)
 
-**Net Revenue Analysis (Payment Method):** Shows which payment gateways your customers use. It breaks down all financial data by **Payment Method**, such as **PayPal** or **Offline/Test**.
+**Net Revenue Analysis (Payment Method) (Pro):** Shows which payment gateways your customers use. It breaks down all financial data by **Payment Method**, such as **PayPal** or **Offline/Test**.
 
-Use it to compare the **Paid**, **Pending**, and **Net Revenue** figures for each payment processor you have enabled. The **Count** column shows the number of transactions each method processed.
+Use it to compare the **Paid**, **Pending**, and **Net Revenue** figures for each payment processor you have enabled. The **Transactions** column shows the number of transactions each method processed.
 
 ![Payment Method](/images/payments/payment-reports/payment-reports/payment-method-05-scaled.webp)
 
-**Net Revenue Analysis (Payment Type):** Groups your transaction data by payment model, such as **One-time Payment**.
+**Net Revenue Analysis (Payment Type) (Pro):** Groups your transaction data by payment model, such as **One-time Payment**.
 
-The columns show the total **Paid**, **Pending**, **Refunded**, and **Net Revenue** amounts, plus a **Count** of total transactions for that type.
+The columns show the total **Paid**, **Pending**, **Refunded**, and **Net Revenue** amounts, plus the number of **Transactions** for that type.
 
 ![Payment Type](/images/payments/payment-reports/payment-reports/payment-type-06.webp)
 

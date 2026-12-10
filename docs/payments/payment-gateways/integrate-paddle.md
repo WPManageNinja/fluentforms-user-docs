@@ -13,13 +13,16 @@ description: "Paddle is a payment processing platform that allows Fluent Forms p
 
 Click the **Settings** (gear) icon in the **Fluent Forms Navbar**, open **Payment Settings** from the left sidebar, and select **Payment Methods**.
 
-Turn on the toggle next to **Paddle** to enable it for all forms, then click **Manage** to open its settings.
+Click **Manage** next to **Paddle** to open its settings. Add your API Key and Client Token as shown below and click **Save**. Then return to **Payment Methods** and turn on the toggle next to **Paddle** to enable it for all forms.
+
+> [!Note]
+> Fluent Forms checks the saved credentials when you turn the toggle on. If they are missing, the toggle stays off and an error appears, such as **Paddle Client Token is required**.
 
 ![Enable Paddle Payment Method Integrate Paddle](/images/payments/payment-gateways/integrate-paddle/1.-Enable-Paddle-Payment-Method-scaled.webp)
 
 ## Configure Paddle with Fluent Forms
 
-After you enable **Paddle**, its settings appear.
+The **Paddle** settings page opens.
 
 Select a **Payment Mode**: **Test** (for test payments) or **Live** (for real payments). Both follow the same process. This guide uses **Test** mode.
 
@@ -77,7 +80,7 @@ Return to the **Paddle** page under **Payment Settings → Payment Methods** (cl
 
 Paste the **Key** and **Token** you copied from **Paddle** into the **API Key** and **Client Token** fields.
 
-Click **Save**. Fluent Forms now connects to your Paddle account.
+Click **Save**. Fluent Forms now connects to your Paddle account. Then turn on the toggle next to **Paddle** on the **Payment Methods** page.
 
 ![Paste API Key And Client Token](/images/payments/payment-gateways/integrate-paddle/10.-Paste-API-key-and-Client-Token-scaled.webp)
 
@@ -85,11 +88,11 @@ Click **Save**. Fluent Forms now connects to your Paddle account.
 
 You can add **Paddle** to any existing **Payment Form**, which is a form with [Payment Item](/add-payment-item-field-in-payment-forms) and [Payment Method](/add-payment-method-field-in-payment-forms) fields.
 
-Go to the **Editor** page of your form by clicking its **Edit** option.
+Go to **Forms** in the **Fluent Forms Navbar** and click your form's title to open its **Editor** page.
 
 ![Open Integrate Paddle](/images/payments/payment-gateways/integrate-paddle/Open-desired-form-2-scaled.webp)
 
-On the **Editor** page, click the **Pencil Icon** on the **Payment Method** field to open the **Input Customization** menu on the right side.
+On the **Editor** page, click the **Pencil Icon** on the **Payment Method** field to open the **Customize** tab on the right side.
 
 Go to **Payment Methods**, check the **Paddle** option, and click the **Dropdown Arrow**. You can change the **Method Label** there.
 
@@ -99,7 +102,7 @@ Click **Save** to save your changes.
 
 To display the form on a **Page/Post**, copy the **Shortcode** from the top right side and paste it into the Page or Post.
 
-To see a preview of the form, click **Preview** in the form editor.
+To see a preview of the form, click the **Preview** (eye) icon in the top bar of the form editor.
 
 ![Save Integrate Paddle](/images/payments/payment-gateways/integrate-paddle/12.-Save-form-scaled.webp)
 
@@ -117,13 +120,13 @@ The next image shows the **Paddle Checkout Modal**.
 
 You can customize the **Paddle Settings** for a specific form.
 
-Click **Forms** in the **Fluent Forms Navbar**, then click the **Settings** (gear) icon of your form.
+Click **Forms** in the **Fluent Forms Navbar**, then click the **Configuration** (gear) icon of your form.
 
 ![Open Settings Integrate Paddle](/images/payments/payment-gateways/integrate-paddle/Open-Form-Settings-2-scaled.webp)
 
-Click **Payment Settings** in the left sidebar and scroll down to **Paddle Settings**.
+Click **Payment Settings** in the left sidebar and scroll down to the **Paddle** section.
 
-Select the type of payment process Paddle handles: **Non-catalog, Catalog Item,** or **Non-catalog prices for an existing product**.
+Select the type of payment process Paddle handles: **Non-catalog**, **Catalog Item**, or **Non-catalog price for an existing product**.
 
 Click **Save** to save your changes.
 

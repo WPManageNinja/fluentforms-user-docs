@@ -15,13 +15,13 @@ This article shows you how to connect **Stripe** to your **WordPress** site with
 
 Click the **Settings** (gear) icon in the **Fluent Forms Navbar**, open **Payment Settings** from the left sidebar, and select **Payment Methods**.
 
-Turn on the toggle next to **Stripe** to enable it for all forms, then click **Manage** to open its settings.
+Click **Manage** next to **Stripe** to open its settings and connect your account (see below). The toggle next to **Stripe** turns on only after your Stripe account is connected or your API keys are saved.
 
 ![Enable Stripe Payment Method Integrate Stripe](/images/payments/payment-gateways/integrate-stripe/1.-Enable-Stripe-Payment-method-scaled.webp)
 
 ## Configuring Stripe with Fluent Forms
 
-After you enable Stripe, its settings appear.
+The Stripe settings page opens. Keep the **Enable Stripe Payment Method** toggle on. Stripe must be enabled for its API keys to be stored, and saving while it is off clears them.
 
 Select a **Payment Mode**: **Test** (for test payments) or **Live** (for real payments). Both follow the same process. This guide uses **Test** mode.
 
@@ -60,7 +60,7 @@ After you configure Stripe, set up **IPN** (**Instant Payment Notification**) **
 
 Click the **Settings** (gear) icon in the **Fluent Forms Navbar**, open **Payment Settings** from the left sidebar, and select **Payment Methods**.
 
-Go to **Stripe** and scroll down to **Stripe Webhook (Recommended for Recurring Payments)**.
+Click **Manage** next to **Stripe** and scroll down to **Stripe Webhook (Recommended for Recurring Payments)**.
 
 Copy the **Webhook URL** and the recommended **Webhook Events** for **Stripe** **Data** related to **Subscription/Recurring** payments.
 
@@ -82,19 +82,21 @@ To find events, enter a **Name** or **Description** in the **Events** field. Che
 
 **The events Fluent Forms recommends:**
 
-- **charge.succeeded:** Triggers when a charge is processed successfully. This event occurs when a payment completes on Stripe.
-
-- **charge.captured:** Triggers when a previously authorized charge is captured successfully. You must use this for Hold payments.
-
-- **invoice.payment_succeeded:** Triggers when a payment for an invoice succeeds. It is often used for Subscription payments.
+- **checkout.session.completed:** Triggers when a checkout session completes. This event confirms that the customer paid for the session.
 
 - **charge.refunded:** Triggers when a charge is refunded. This event helps you track refund activity that happened on Stripe.
+
+- **charge.refund.updated:** Triggers when a refund on a charge is updated.
+
+- **charge.succeeded:** Triggers when a charge is processed successfully. This event occurs when a payment completes on Stripe.
+
+- **invoice.paid:** Triggers when an invoice is paid. It is often used for subscription payments.
+
+- **invoice.payment_failed:** Triggers when a payment for an invoice fails, such as a failed subscription renewal.
 
 - **customer.subscription.deleted:** Triggers when a customer’s subscription is canceled or ends. This can be due to customer action, automatic cancellation, or a failed payment after retries.
 
 - **customer.subscription.updated:** Triggers when a customer’s subscription changes.
-
-- **checkout.session.completed:** Triggers when a checkout session completes. This event confirms that the customer paid for the session.
 
 After you select all the suggested **Webhook Events**, click **Continue**.
 
@@ -114,11 +116,11 @@ Stripe Webhooks are now configured for your WordPress site.
 
 You can add **Stripe** to any existing **Payment Form**, which is a form with [Payment Item](/add-payment-item-field-in-payment-forms) and [Payment Method](/add-payment-method-field-in-payment-forms) fields.
 
-Go to the **Editor** page of your form by clicking its **Edit** option.
+Go to **Forms** in the **Fluent Forms Navbar** and click your form's title to open its **Editor** page.
 
 ![Open Integrate Stripe](/images/payments/payment-gateways/integrate-stripe/Open-desired-form-scaled.webp)
 
-On the **Editor** page, hover over the **Payment Method** field and click the **Pencil Icon** to open the **Input** **Customization** menu on the right side.
+On the **Editor** page, hover over the **Payment Method** field and click the **Pencil Icon** to open the **Customize** tab on the right side.
 
 Go to **Payment Methods**, check the **Stripe** option, and click the **Dropdown Arrow**. These options appear:
 
@@ -140,7 +142,7 @@ Click **Save** to save your changes.
 
 To display the form on a **Page/Post**, copy the **Shortcode** from the top right side and paste it into the Page or Post.
 
-To see a preview of the form, click **Preview** in the form editor.
+To see a preview of the form, click the **Preview** (eye) icon in the top bar of the form editor.
 
 Before you go live, submit a test payment in **Test** mode, then check it under **Payments** in the **Fluent Forms Navbar** and in the form entry.
 
@@ -197,7 +199,7 @@ When a visitor selects a wallet, the form shows the message **Another step will 
 
 You can customize the **Stripe Settings** for a specific form.
 
-Click **Forms** in the **Fluent Forms Navbar**, then click the **Settings** (gear) icon of your form.
+Click **Forms** in the **Fluent Forms Navbar**, then click the **Configuration** (gear) icon of your form.
 
 ![Open Settings Integrate Stripe](/images/payments/payment-gateways/integrate-stripe/Open-Form-Settings-scaled.webp)
 
@@ -209,13 +211,13 @@ Click **Save** to save your changes.
 
 ### A. Stripe Meta Data
 
-Check **Push Form Data to Stripe** to send the form submission date to your Stripe account.
+Check **Push Form Data to Stripe** to send form submission data to your Stripe account as metadata. Then map each **Field Label** to a **Field Value** to choose which data Stripe receives.
 
 ![Stripe Meta Data Option](/images/payments/payment-gateways/integrate-stripe/14.-Stripe-meta-data-option.webp)
 
 ### B. Stripe Account
 
-Select which Stripe account credentials (**Global** or **Custom**) this form uses. Select **Custom Stripe Credentials** to set up a different Stripe account for this form.
+Select which Stripe account credentials this form uses: **As per global settings** or **Custom Stripe Credentials**. Select **Custom Stripe Credentials** to set up a different Stripe account for this form.
 
 ![Custom Stripe Credentials](/images/payments/payment-gateways/integrate-stripe/15.-Custom-Stripe-Credentials.webp)
 
