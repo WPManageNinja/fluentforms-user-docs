@@ -74,7 +74,7 @@ Advanced settings let you adapt the field to specific use cases.
 
 **C. Conditional Logic:** Create rules that show or hide the field based on submission values. To learn more, read the [Conditional Logic documentation](/set-up-forms-with-conditional-logic). 
 
-**D. Max Repeat Inputs:** Set the maximum number of rows users can add to this repeated field. Leave blank or set to 0 for unlimited entries.
+**D. Max Repeat inputs:** Set the maximum number of rows users can add to this repeated field. Leave blank or set to 0 for unlimited entries.
 
 ![Advanced Options](/images/form-fields/advanced-fields/repeat-input-field/Advanced-Options-04-3-scaled.webp)
 

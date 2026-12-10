@@ -62,7 +62,7 @@ Click the **Three-Dot** option on the right to add a default value.
 
 **H. Required:** Turn on **Required** to make users fill in this field before they submit.
 
-**I. Enable Quantity Mapping:** Select **Yes** to enable Quantity Mapping. This maps the field to a [product quantity](/add-item-quantity-field-in-payment-forms). Then use **Choose a Target Product Field** to pick the product.
+**I. Enable Quantity Mapping:** Select **Yes** to enable Quantity Mapping. This maps the field to a [product quantity](/add-item-quantity-field-in-payment-forms). Then use **Target Product Field** to pick the product.
 
 > [!Note]
 > When **Quantity Mapping** is on, the slider accepts only whole numbers between its **Min Value** and **Max Value**. Keep **Step** at a whole number such as 1, not "any". A decimal or out-of-range value stops the submission with the message "This payment item is invalid".

@@ -51,6 +51,7 @@ Hover over the field and click the **Pencil Icon** to open **Customize**. It has
 - Add options with **Plus (+)**
 - Remove options with **Minus (−)**
 - Enable **Show Value** for backend values
+- Click **Clear Selection** to remove the default rating
 - Use **Bulk Edit** for batch changes
 
 **E. Show Text:** Choose whether to display rating option labels.

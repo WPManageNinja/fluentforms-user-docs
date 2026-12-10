@@ -53,11 +53,11 @@ Hover over the field and click the **Pencil Icon** to open **Customize**.
 **G. Ranking Layout:** Choose how options are displayed:
 
 - **List Ranking:** Standard vertical list
-- **Grid Ranking:** Horizontal grid layout. When selected, use **Grid Columns** to set the number of columns.
+- **Grid Ranking:** Horizontal grid layout. When selected, use **Grid Columns** to set the number of columns (2 to 6).
 
 **H. Show Position Number:** Display numbered badges (1, 2, 3) next to each option.
 
-**I. Accent Color:** Set a custom color for position number badges.
+**I. Accent Color:** Set a custom color for position number badges. This option appears only when **Show Position Number** is on. Leave it empty to use the form's primary color.
 
 **J. Show Reset Icon:** Show a button that clears ranking selections so users can start over.
 

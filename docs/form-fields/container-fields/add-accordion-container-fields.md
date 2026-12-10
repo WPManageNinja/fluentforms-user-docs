@@ -20,7 +20,7 @@ Go to **Forms** in the Fluent Forms navbar. Click the title of the form you want
 
 In the editor, click the **Plus Icon** and open the [Container](/add-container-fields) module. You can also find **Container** in the right sidebar under the **Input Fields** tab.
 
-Click the **Accordion Container**, or drag and drop it into your editor.
+Click **Accordion/Tab**, or drag and drop it into your editor. Fluent Forms adds two blocks: a **Start of new** block and a **Close of previous** block. Place the fields for the section between them.
 
 ![Accordion Field](/images/form-fields/container-fields/add-accordion-container-fields/accordion-field-02-scaled.webp)
 
@@ -34,7 +34,7 @@ Click an **Accordion/Tab** container in the editor. The right sidebar shows its 
 
 ![Customize](/images/form-fields/container-fields/add-accordion-container-fields/Input-customization-03-scaled.webp)
 
-**C. Display Mode:** Choose how the section appears. There are two options:
+**C. Display Mode:** Choose how the section appears. **Accordion** is the default. There are two options:
 
  * **1. Accordion:** This mode creates a collapsible section. Users see a title bar with a **plus (+)** icon. Clicking this bar expands the section to reveal the fields inside.
 
@@ -50,17 +50,17 @@ Click an **Accordion/Tab** container in the editor. The right sidebar shows its 
 
 - **Both:** Use this for any middle sections. This setting tells Fluent Forms to "close the previous section and start a new one."
 
-- **Close:** Use this to end the group. You can also use **Both** for the last section.
+- **Close:** Use this to end the group. A **Close** block shows only the **Accordion/Tab Type** setting. You can also use **Both** for the last section.
 
-**Start Collapsed:** (Accordion Mode Only) When checked, the accordion is closed when the form first loads. The user must click to open it.
+**Start Collapsed:** (Accordion Mode Only) Checked by default. When checked, the accordion is closed when the form first loads. The user must click to open it.
 
-**Collapse When Others Opened:** (Accordion Mode Only) Check this to enable the classic accordion effect. When a user opens this section, any other open sections in the group close automatically.
+**Collapse When Others Opened:** (Accordion Mode Only) Checked by default. It gives the classic accordion effect. When a user opens this section, any other open sections in the group close automatically.
 
 **E. Container Class:** Add a custom CSS class. Use this class in your stylesheet for advanced custom styling.
 
 ## Embed the Form into Frontend
 
-Click **Save** in the top-right corner to keep your changes. Click the **Preview** (eye) icon at the top right to see a preview.
+Click **Save** at the top right to keep your changes. Click the **Preview** (eye) icon at the top right to see a preview.
 
 To show the form on a page or post, copy the **Shortcode** (for example, [fluentform id="1"]) from the top of the editor. Paste it into a "Shortcode" block in the Gutenberg editor or any page builder.
 
@@ -72,11 +72,11 @@ On the live form, the Accordion Container works like this:
 
 - **Collapsed View:** If you enabled the "Start Collapsed" setting, the section is closed when the form first loads. Users see only the **Accordion Title** and **Description**, with a Plus Icon (+) on the right.
 
-- **Expanding the Section:** When a user clicks anywhere on the title bar or the **Plus Icon (+)**, the container expands and reveals all the fields you placed inside it (like "Textarea" or "Country").
+- **Expanding the Section:** When a user clicks anywhere on the title bar or the **Plus Icon (+)**, the container expands and reveals all the fields you placed inside it (for example, **Company Name** and **Your Message**).
 
 - **Expanded View:** Once expanded, the icon changes to a **Minus Icon (-)**. A user can click this icon or the title bar again to collapse the section and hide the fields.
 
 > [!Note]
 > The **+** and **−** icons expand or collapse one accordion section only. To let users add duplicate rows of fields, use the [Repeat Container Field](/add-repeat-container-field) or [Repeat Input Field](/repeat-input-field) instead.
 
-![Final Fluent Forms](/images/form-fields/container-fields/add-accordion-container-fields/final-form-07.webp)
+![Collapsed accordion on the form](/images/form-fields/container-fields/add-accordion-container-fields/final-form-07.webp)

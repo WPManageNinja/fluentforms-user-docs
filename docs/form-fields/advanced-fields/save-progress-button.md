@@ -64,7 +64,7 @@ With **Image**, add the image **URL**. You can also add **Image Alt text** for t
 
 **E. Success Message:** Enter the text users see when their progress is saved.
 
-**F. Allow Only for Logged-in Users:** Select **Yes** to let **only** logged-in users use Save & Resume. Select **No** to let all users save their progress.
+**F. Allow Only For Logged In User:** Select **Yes** to let **only** logged-in users use Save & Resume. Select **No** to let all users save their progress.
 
 **G. Enable Email Link:** Select **Yes** to let users get an **Email Resume Link**, or **No** to turn it off.
 

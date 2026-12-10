@@ -48,7 +48,7 @@ These options in the **Customize** tab configure the **Shortcode** field.
 
 Advanced settings let you adapt the field to specific use cases.
 
-**A. Element Label:** The field title users see when they fill out the **Shortcode** field. Enter text that explains the purpose of the field.
+**A. Element Class:** Add custom CSS classes to the field.
 
 **B. Conditional Logic:** Create rules that show or hide the field based on submission values. To learn more, read the [Conditional Logic documentation](/set-up-forms-with-conditional-logic). 
 

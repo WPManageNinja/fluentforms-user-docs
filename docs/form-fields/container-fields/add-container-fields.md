@@ -30,13 +30,13 @@ Click the **Column Layout** you want, or drag and drop it into your editor. For 
 
 ![Container Fields Three Column Container](/images/form-fields/container-fields/add-container-fields/2.-Container-Fields-Three-column-container-scaled.webp)
 
-Click the **Plus Icon** in each column to add a field.
+Click the **Plus Icon** in a column to add a field. A search box opens with the **Recent**, **General**, **Advanced**, and **Payment** tabs. Search for a field or click it to add it to that column.
 
-For example, add the **Name**, **Email**, and **Custom Submit Button** fields inside the three columns. To learn about each field, see [Name Input Field](/name-input-field).
+For example, add a **Simple Text** field for the name, an **Email** field, and a **Website URL** field inside the three columns. To learn about each field, see [Simple Text Field](/adding-a-simple-text-input-field).
 
 ![Plus Icon Add Fields](/images/form-fields/container-fields/add-container-fields/3.-Plus-Icon-to-add-fields-scaled.webp)
 
-You can also drag and drop the **Name**, **Email**, and **Custom Submit Button** fields into the columns.
+You can also drag and drop fields from the right sidebar into the columns.
 
 > [!Note]
 > Adding a [Custom Submit Button](/custom-submit-button) to a container hides the form’s default **Submit** button. Only the custom button is shown.
@@ -55,9 +55,9 @@ Hover over the **Container** field and click the **Pencil Icon**. The **Customiz
 
 **B. Conditional Logic:** Make the container field work conditionally based on your submission values. To learn more, read the [Conditional Logic documentation](/set-up-forms-with-conditional-logic).
 
-**C. Column Width %:** Set the width of the columns. The minimum column width is 10%. You can also drag the column borders to resize them visually with the [Resizeable Container](/resizeable-container).
+**C. Column Width %:** Set the width of each column (**Column 1**, **Column 2**, and so on). The columns share the width equally by default, for example **33.33** each in a three-column container. The minimum column width is 10%. You can also drag the column borders to resize them visually with the [Resizeable Container](/resizeable-container).
 
-**D. Auto Width:** Click **Yes** to calculate column widths automatically. Click **No** to set the widths yourself.
+**D. Auto Width:** **Yes** (default) calculates column widths automatically. Click **No** to set the widths yourself.
 
 ![Container Customize](/images/form-fields/container-fields/add-container-fields/6.-Container-input-customization-scaled.webp)
 
@@ -66,7 +66,7 @@ To customize a field inside a column, hover over it and click the **Pencil Icon*
 > [!Tip]
 > Match the form to your site design with the [Official Form Styler of Fluent Forms](/official-form-styler) or custom CSS in [Fluent Forms Styling/Custom CSS](/stylingcustom-css).
 
-![Plencil Icon Customize Fields](/images/form-fields/container-fields/add-container-fields/7.-Plencil-Icon-to-customize-fields-scaled.webp)
+![Pencil Icon to customize a field inside a column](/images/form-fields/container-fields/add-container-fields/7.-Plencil-Icon-to-customize-fields-scaled.webp)
 
 ## Embed the Form into Frontend
 
