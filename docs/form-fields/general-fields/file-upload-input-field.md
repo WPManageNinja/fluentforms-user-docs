@@ -17,7 +17,7 @@ The **File Upload** input field in [Fluent Forms](https://fluentforms.com/) lets
 
 Go to **Forms** in the Fluent Forms navbar. Click the title of the form you want to edit to open the form editor.
 
-![Edity Fluent Forms](/images/form-fields/general-fields/file-upload-input-field/edity-form-01-scaled.webp)
+![Edit form in Fluent Forms](/images/form-fields/general-fields/file-upload-input-field/edity-form-01-scaled.webp)
 
 In the editor, click the **Plus Icon** and open the **General Fields** module. You can also find **General Fields** in the right sidebar under the **Input Fields** tab.
 
@@ -41,45 +41,41 @@ These options in the **Customize** tab configure the **File Upload** field.
 
 **A. Element Label:** The field title users see when they fill out the **File Upload** field. Enter text that explains the purpose of the field.
 
-**B. Button Text:** The text on the button users click to browse their local directory and choose an image file.
+**B. Button Text:** The text on the button users click to choose a file. The default is **Choose File**.
 
-Example: *“Choose File”* or *“Upload Image”*.
-
-**C. Upload Button Interface:** Choose a regular **Button** or a **Dropzone** as the upload interface users see on the form.
+**C. Upload Button Interface:** Choose a regular **Button** (default) or a **Dropzone** as the upload interface users see on the form.
 
 **D. Label Placement:** Set where the label appears. The options are **Default**, **Top**, **Right**, **Bottom**, **Left**, and **Hide Label**. **Default** uses your global label placement settings.
 
 **E. Admin Field Label:** The admin field label is a title shown only to admins. Use it to show a different label when admins view form submissions.
 
-**F. Required:** Turn on **Required** to make users upload at least one file before they submit.
+**F. Required:** Turn on **Required** to make users upload at least one file before they submit. When it is on, a **Global Error Message** toggle appears. Leave it on to show the site-wide message (**This field is required** by default), or turn it off and enter a **Custom Error Message** for this field only. Learn more in [Error Message Customization](/error-message-customization).
 
-**G. Max File Size:** Set a size limit for uploaded images.
+**G. Max File Size:** Set a size limit for each uploaded file. Choose **KB** or **MB**, then enter the maximum size. The default is **1 MB**.
 
-- Choose between KB or MB.
+**H. Global Error Message:** The message shown when a file exceeds the limit. The default is **Validation fails for maximum file size**. To add a **Custom Error Message**, turn off the **Global Error Message** toggle on the right.
 
-- Define the maximum size allowed.
+**I. Max Files Count:** Set the number of files a user can upload. The default is **1**.
 
-**H. Global Error Message:** Customize the warning message if the uploaded image exceeds the limit.
+**J. Global Error Message:** The message shown when users exceed the allowed number of uploads. The default is **Validation fails for maximum file count**. To add a **Custom Error Message**, turn off the **Global Error Message** toggle on the right.
 
-To add a **Custom Error Message**, disable the **Global Error Message** with the **Radio** button on the right.
+**K. Allowed Files:** Check the file formats your users can upload. The default error message for other formats is **Invalid file type**.
 
-**I. Max Files Count:** Set the number of images a user can upload.
+- Images (jpg, jpeg, gif, png, bmp)
 
-**J. Global Error Message:** Define the error message if users exceed the allowed number of uploads.
+- Audio (mp3, wav, ogg, and more)
 
-To add a **Custom Error Message**, disable the **Global Error Message** with the **Radio** button on the right.
+- Video (avi, mov, mp4, and more)
 
-**K. Allowed Files:** Check the file formats your users can upload:
+- PDF (pdf)
 
-- Images (jpg, png, gif, bmp)
+- Docs (doc, ppt, xls, docx, xlsx, pptx, odt, rtf, txt, and more)
 
-- Audio (mp3, wav, ogg, etc.)
+- Zip Archives (zip, gz, gzip, rar, 7z)
 
-- Video (avi, mov, mp4, etc.)
+- Executable Files (exe)
 
-- PDFs
-
-- Docs/Spreadsheets (ppt, xls, docx, etc.)
+- CSV (csv)
 
 ![Basic Options](/images/form-fields/general-fields/file-upload-input-field/basic-options-04-4-scaled.webp)
 

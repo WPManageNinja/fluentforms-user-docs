@@ -40,25 +40,24 @@ Hover over the field and click the **Pencil Icon** to open **Customize**. It has
 
 **C. Admin Field Label:** A label shown only to admins when viewing submissions.
 
-**D. Placeholder:** Hint text shown when no option is selected.
+**D. Placeholder:** Hint text shown when no option is selected. The default is **- Select -**.
 
-**E. Options:** Manage dropdown choices:
+**E. Options:** Manage the dropdown choices:
 
-- Add items users can choose from
-- Set a default selection
-- Show values for admin reference
-- Drag to reorder options
-- Use the **Plus** icon to add options
+- Type each choice's label in its row. Click **Add Option** to add a row, and click the trash icon to remove one.
+- Drag the handle on the left of a row to reorder the options.
+- Click the circle in a row to make that option the default selection. Click **Clear Selection** to remove the default.
+- Turn on **Enable Option Grouping** to sort the options into labeled groups. See [Option Grouping](#option-grouping) below.
 
-**F. Show & Calc Value:** Display values and use them in [numeric calculations](/numeric-calculation).
+**F. Show Values & Calc Values:** Check **Show Values** to give each option a separate value. The value is what Fluent Forms saves, while users see the label. Check **Calc Values** to give each option a number to use in [numeric calculations](/numeric-calculation).
 
-**G. Bulk Edit / Predefined Data Sets:** Import predefined datasets (for example, countries or states) instead of adding each option manually.
+**G. Bulk Edit / Predefined Data Sets:** Edit all options at once as text, or import predefined datasets (for example, countries or states) instead of adding each option manually.
 
 **H. Shuffle the available options:** Randomize the option order for each visitor.
 
 **I. Enable Searchable Smart Options:** Add a search box for long dropdown lists.
 
-**J. Required:** Require a selection before submission.
+**J. Required:** Require a selection before submission. When it is on, a **Global Error Message** toggle appears. Leave it on to show the site-wide message (**This field is required** by default), or turn it off and enter a **Custom Error Message** for this field only. Learn more in [Error Message Customization](/error-message-customization).
 
 ![Dropdown field options settings](/images/form-fields/general-fields/dropdown-field/input-customization-1-scaled.webp)
 
@@ -66,14 +65,15 @@ Hover over the field and click the **Pencil Icon** to open **Customize**. It has
 
 **Option Grouping** organizes related choices under bold heading labels. The frontend renders them as native HTML optgroup blocks.
 
-Under **Options**, turn on **Enable Option Grouping**. The flat options list becomes a grouped layout.
+Under **Options**, turn on **Enable Option Grouping**. The flat options list becomes a grouped layout with **Group 1** and **Group 2**. Each group header shows how many options it holds. **Bulk Edit / Predefined Data Sets** is hidden while grouping is on.
 
 #### Configure Groups and Options
 
-- **Create New Option Group:** Add a new option category
-- **Group Label:** Enter the non-selectable heading text (for example, *Group 1*, *Group 2*)
-- **Manage Choices Inside Groups:** Use **+** to add entries, edit labels and values, or **−** to remove rows
-- **Reorder & Remove:** Drag to reorder groups or individual options. Use the trash icon to delete a group and all nested choices
+- **Group Name:** Enter the non-selectable heading text (for example, *Group 1*, *Group 2*).
+- **Options:** Edit the choices inside the group. Click **Add Option** to add a choice, and click the trash icon to remove one.
+- **Delete group:** Remove the group and all the choices inside it.
+- **Add Another Group:** Add a new group below the last one.
+- **Reorder:** Drag the handle on a group header to reorder the groups. Click the arrow on a header to collapse or expand the group.
 
 > [!Note]
 > Turning **Enable Option Grouping** off flattens your structure. Grouped choices merge into a single list and group header labels are dropped.

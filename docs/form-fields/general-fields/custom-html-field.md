@@ -30,7 +30,7 @@ Hover over the field and click the **Pencil Icon**. The **Customize** tab opens 
 
 ![Customize](/images/form-fields/general-fields/custom-html-field/input-customization-03-3-scaled.webp)
 
-**A. HTML Code:** Add any valid HTML code. The form shows it as regular content.
+**A. HTML Code:** Add any valid HTML code. The form shows it as regular content. Use the **Visual** tab to format text with the editor toolbar, or the **Code** tab to type HTML directly.
 
 For example:
 
@@ -44,14 +44,14 @@ For example, the shortcode could be {dynamic.YOUR_INPUT_NAME}.
 
 **Smart Code Picker:** You do not need to type smart codes by hand. Use the smart code picker in the **HTML Code** section to browse the available smart codes and insert one at your cursor position.
 
-- Click **Add shortcodes** in the **HTML Code** section.
+- Click **Add Shortcodes** at the top right of the **HTML Code** editor.
 - Select the smart code you want. It is added to your HTML code.
 
 **C. Conditional Logic:** Create rules that show or hide the field based on submission values. To learn more, read [Set up Forms with Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic). 
 
 **D. Container Class:** Add custom CSS classes to the field’s wrapper. This can be used to style the current element.
 
-![Customization Fluent Forms](/images/form-fields/general-fields/custom-html-field/Customization-04-scaled.webp)
+![Custom HTML Code settings](/images/form-fields/general-fields/custom-html-field/Customization-04-scaled.webp)
 
 ## Embed the Form into Frontend
 

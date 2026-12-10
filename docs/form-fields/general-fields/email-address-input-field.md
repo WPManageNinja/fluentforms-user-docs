@@ -14,13 +14,13 @@ This guide shows you how to configure the **Email Address** field.
 
 ## Adding the Email Field
 
-Go to **Forms** from the Fluent Forms navbar, then click **Add New Form** to create a form or **Edit** on an existing form to open the editor.
+Go to **Forms** in the Fluent Forms navbar. Click the title of the form you want to edit, or click **Add Form** at the top right to create a new one.
 
 ![Adding Fluent Forms](/images/form-fields/general-fields/email-address-input-field/adding-the-form-01-scaled.webp)
 
 In the editor, click the **Plus Icon** and open the **General Fields** module. You can also find **General Fields** in the right sidebar under the **Input Fields** tab.
 
-Click the **Email Address** field, or drag and drop it into your editor.
+Click the **Email** field, or drag and drop it into your editor.
 
 ![Email Address Input Field step](/images/form-fields/general-fields/email-address-input-field/new-4-scaled.webp)
 
@@ -46,9 +46,9 @@ These options in the **Customize** tab configure the **Email Address** field.
 
 **D. Placeholder:** Set the text shown while the field is empty, so users know what to enter. This is the HTML input placeholder attribute.
 
-**E. Required:** Choose whether users can submit the form with this field empty.
+**E. Required:** Turn this on to stop users from submitting the form with this field empty. When it is on, a **Global Error Message** toggle appears. Leave it on to show the site-wide message (**This field is required** by default), or turn it off and enter a **Custom Error Message** for this field only. Learn more in [Error Message Customization](/error-message-customization).
 
-**F. Validate Email:** Select **Yes** to show an Error message when a user enters an invalid email. Select **No** to skip this check. For real-time verification of deliverable addresses, see [Email Validation with Clearout](/email-validation-with-clearout).
+**F. Validate Email:** This toggle is on by default, so users see an error when they enter an invalid email address. The default message is **This field must contain a valid email**. Turn off its **Global Error Message** toggle to write your own message. Turn **Validate Email** off to skip this check. For real-time verification of deliverable addresses, see [Email Validation with Clearout](/email-validation-with-clearout).
 
 ![Basic Options](/images/form-fields/general-fields/email-address-input-field/Basic-Options-04-3-scaled.webp)
 
@@ -66,15 +66,15 @@ Advanced settings let you adapt the field to specific use cases.
 
 **E. Help Message:** Add text that appears as a help message for the user.
 
-**Validate as Unique:** Require the email address to be unique among all submissions. If it is not unique, users see the message you set in **Validation Message for Duplicate**. Learn more in [Unique Field Validation](/unique-field-validation).
+**F. Validate as Unique:** Require the email address to be unique among all submissions of this form. When you check it, a **Validation Message for Duplicate** box appears (default: **Email address need to be unique.**). Users see this message if they enter an email that was already submitted. Learn more in [Unique Field Validation](/unique-field-validation).
 
-**F. Prefix Label:** Add text that shows in the input field as a prefix.
+**G. Prefix Label:** Add text that shows in the input field as a prefix.
 
-**G. Suffix Label:** Add text that shows in the input field as a suffix.
+**H. Suffix Label:** Add text that shows in the input field as a suffix.
 
-**H. Name Attribute:** The input field’s name attribute is the HTML equivalent of the same name. You do not need to change it.
+**I. Name Attribute:** The input field’s name attribute is the HTML equivalent of the same name. You do not need to change it.
 
-**I. Conditional Logic:** Create rules that show or hide the field based on submission values. To learn more, read [Set up Forms with Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic). 
+**J. Conditional Logic:** Create rules that show or hide the field based on submission values. To learn more, read [Set up Forms with Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic). 
 
 ![Advanced Option](/images/form-fields/general-fields/email-address-input-field/Advanced-option-05-scaled.webp)
 

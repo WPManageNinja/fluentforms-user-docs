@@ -37,23 +37,23 @@ Hover over the field and click the **Pencil Icon** to open **Customize** on the 
 
 **A. Element Label:** The field title users see on the form.
 
-**B. Button Text:** The label on the browse/upload button (for example, *Choose File* or *Upload Image*).
+**B. Button Text:** The label on the upload button. The default is **Choose File**.
 
-**C. Upload Button Interface:** Choose a standard **Button** or an interactive **Dropzone**.
+**C. Upload Button Interface:** Choose a standard **Button** (default) or an interactive **Dropzone**.
 
-**D. Label Placement:** Set label position to **Default**, **Top**, **Right**, **Bottom**, **Left**, or **Hide Label** (uses your global label placement).
+**D. File Location Type:** Choose **As Per Global Settings** or **Custom**. With **Custom**, a **Save Uploads in** option appears. Choose **Fluent Forms Default** or the WordPress **Media Library**.
 
-**E. Admin Field Label:** A label shown only to admins when viewing submissions.
+**E. Label Placement:** Set label position to **Default**, **Top**, **Right**, **Bottom**, **Left**, or **Hide Label** (**Default** uses your global label placement).
 
-**F. Required:** Require at least one image before submission.
+**F. Admin Field Label:** A label shown only to admins when viewing submissions.
 
-**G. Max File Size:** Set a size limit in **KB** or **MB**. Customize the error message shown when a file exceeds the limit, or disable the global message to enter a custom one.
+**G. Required:** Require at least one image before submission. When it is on, a **Global Error Message** toggle appears. Leave it on to show the site-wide message (**This field is required** by default), or turn it off and enter a **Custom Error Message** for this field only. Learn more in [Error Message Customization](/error-message-customization).
 
-**H. Max File Count:** Set how many images a user can upload. Customize the error message for exceeding the limit.
+**H. Max File Size:** Set a size limit in **KB** or **MB**. The default is **1 MB**. The default error message is **Validation fails for maximum file size**. Turn off **Global Error Message** to enter your own.
 
-**I. Allowed Images:** Allow **JPG**, **PNG**, and/or **GIF**. Set a validation error message for disallowed formats.
+**I. Max Files Count:** Set how many images a user can upload. The default is **1**. The default error message is **Validation fails for maximum file count**.
 
-**J. File Location Type:** Choose **As Per Global Settings** or **Custom**. With **Custom**, store uploads in the Fluent Forms default location, the WordPress **Media Library**, or both.
+**J. Allowed Images:** Allow **JPG**, **PNG**, and/or **GIF**. The default error message for other formats is **Allowed image types does not match**.
 
 ![Image Upload field options](/images/form-fields/general-fields/image-upload-input-field/image-upload-option-1-scaled.webp)
 
@@ -65,7 +65,7 @@ Hover over the field and click the **Pencil Icon** to open **Customize** on the 
 
 **Crop Type** controls how the image can be cropped:
 
-- **Crop Ratio (Aspect Ratio):** Choose a predefined ratio from the **Crop Ratio** dropdown:
+- **Crop Ratio (Aspect Ratio):** Choose a predefined ratio from the **Crop ratio** dropdown:
   - **Free (Default):** Crop freely without fixed proportions
   - **1:1:** Square crop for profile or avatar images
   - **4:3:** Standard landscape ratio
@@ -91,7 +91,7 @@ Hover over the field and click the **Pencil Icon** to open **Customize** on the 
 
 ## Embed the Form into Frontend
 
-Click **Save**, then **Preview** to preview your changes.
+Click **Save** to keep your changes. Click the **Preview** (eye) icon at the top right to see the form preview.
 
 To show the form on the frontend, copy the form **Shortcode** from the top right and paste it into a page or post.
 

@@ -16,7 +16,7 @@ This guide shows you how to add a country dropdown list to your form.
 
 Go to **Forms** in the Fluent Forms navbar. Click the title of the form you want to edit to open the form editor.
 
-![Edit From Country List Field in](/images/form-fields/general-fields/country-list-field/edit-from-01-scaled.webp)
+![Open a form to add the Country List field](/images/form-fields/general-fields/country-list-field/edit-from-01-scaled.webp)
 
 In the editor, click the **Plus Icon** and open the **General Fields** module. You can also find **General Fields** in the right sidebar under the **Input Fields** tab.
 
@@ -44,17 +44,13 @@ These options in the **Customize** tab configure the **Country List Input** fiel
 
 **C. Admin Field Label:** The admin field label is a title shown only to admins. Use it to show a different label when admins view form submissions.
 
-**D. Enable Searchable Smart Options:** Turn on this feature so users can quickly find a country in the long list.
-
-For example, if your country is the United States (US), type ‘UN’ to see a list of UN-related countries. Scroll to your country and select it. You can also search by the full country name.
+**D. Enable Searchable Smart Options:** Check this box to add a search box to the dropdown, so users can quickly find a country in the long list. For example, type **Uni** to narrow the list to countries such as **United Kingdom** and **United States (US)**, then select one.
 
 ![Searchable Options](/images/form-fields/general-fields/country-list-field/searchable-options-04.webp)
 
-**E. Placeholder:** Set a placeholder that tells users what the field is for.
+**E. Placeholder:** Set the text shown before a country is selected. The default is **Select Country**.
 
-**F. Required:** Turn on **Required** so users can’t skip this field. It is off by default.
-
-**Global error message:** Enable this option to show a global [error message](/error-message-customization) when a required field is empty. The default message says this field is **required**.
+**F. Required:** Turn on **Required** so users can’t skip this field. It is off by default. When it is on, a **Global Error Message** toggle appears. Leave it on to show the site-wide message (**This field is required** by default), or turn it off and enter a **Custom Error Message** for this field only. Learn more in [Error Message Customization](/error-message-customization).
 
 ![Country List Options](/images/form-fields/general-fields/country-list-field/Country-list-options-04-scaled.webp)
 
@@ -68,21 +64,21 @@ Advanced settings let you adapt the field to specific use cases.
 
 **C. Default Country:** Set a default country if most of your users come from one country, such as the United States. Otherwise, leave it blank.
 
-**D. Country List Options:** Customize which countries show in the dropdown. Select one of these four options:
+**D. Country List:** Customize which countries show in the dropdown. Select one of these four options:
 
 - **Show All:** Display all countries. This is the default option.
 
-- **Hide These:** Hide specific countries. You can choose multiple countries.
+- **Hide these:** Hide specific countries. Pick them in the box that appears. You can choose multiple countries.
 
 ![Hide These](/images/form-fields/general-fields/country-list-field/Hide-these-06-scaled.webp)
 
-- **Only Show These:** Show only the countries you pick.
+- **Only show these:** Show only the countries you pick.
 
 - **Priority Based:** Highlight certain countries at the top of the list. For example, if most of your users are from the US, UK, and Canada, prioritize these.
 
-Priority countries rank first in the search results. Two more options exist: the **Primary Countries Label** and the **Other Countries Label**. Use them to label the primary and other countries on the priority list.
+Pick the priority countries in the box that appears. They show first in the dropdown. Two more options appear: **Primary Countries Label** and **Other Countries Label**. Use them to name the group of priority countries and the group of all other countries.
 
-![Prority Based](/images/form-fields/general-fields/country-list-field/prority-based-07-scaled.webp)
+![Priority Based](/images/form-fields/general-fields/country-list-field/prority-based-07-scaled.webp)
 
 **E. Help Message:** Add text that appears as a help message for the user. For example, you could add a note like ‘**Select the country you are from’** to help users understand what to do.
 
@@ -98,10 +94,10 @@ Click **Save** to keep your changes. Click the **Preview** (eye) icon at the top
 
 To show the form on a page or post, copy the **Shortcode** from the top right and paste it into that page or post.
 
-![Save Country List Field in](/images/form-fields/general-fields/country-list-field/save-form-08-scaled.webp)
+![Save Country List Field](/images/form-fields/general-fields/country-list-field/save-form-08-scaled.webp)
 
 ### Preview of Added Country List Field
 
 Here is the preview of the added country list field under the Form.
 
-![Preview Country List 1024x488](/images/form-fields/general-fields/country-list-field/preview-country-list-09-1024x488.webp)
+![Preview Country List](/images/form-fields/general-fields/country-list-field/preview-country-list-09-1024x488.webp)

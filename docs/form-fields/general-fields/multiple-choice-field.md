@@ -48,31 +48,31 @@ These options in the **Customize** tab configure the **Multiple Choice** field.
 
 **E. Options:** Create multiple choices for users to select from.
 
-- **Enable Option Grouping:** Turn this on to organize your choices into labeled sections. Click **Create New Option Group** to add a group, then add options inside it.
+- **Enable Option Grouping:** Turn this on to organize your choices into labeled sections. Each group has a **Group Name**, its own **Options** with an **Add Option** button, and a **Delete group** link. Click **Add Another Group** below the last group to add one. **Bulk Edit / Predefined Data Sets** is hidden while grouping is on.
 
 ![Enable Option Grouping](/images/form-fields/general-fields/multiple-choice-field/enable-option-grouping.webp)
 
-- **Add, Remove, or Edit Options.**
+- **Add, Remove, or Edit Options:** Type each option's label in its row. Click **Add Option** to add a row, and click the trash icon to remove one.
 
-- **Insert an Option Anywhere** using the Plus Icon.
+- **Set Default Options:** Tick the box in a row to select that option by default. Click **Clear Selection** to remove the defaults.
 
-- **Drag & Drop to Rearrange Options.**
+- **Rearrange Options:** Drag the handle on the left of a row to reorder the options.
 
-**F. Show Values / Calc Values:** Turn on **Show Values** to display each option's value for admin reference, or **Calc Values** to assign numeric values so you can perform [numeric calculations](/numeric-calculation).
+**F. Show Values / Calc Values:** Check **Show Values** to give each option a separate value that Fluent Forms saves, while users see the label. Check **Calc Values** to assign numeric values so you can perform [numeric calculations](/numeric-calculation).
 
 ![Basic Options](/images/form-fields/general-fields/multiple-choice-field/Basic-options-04-6-scaled.webp)
 
-**G. Bulk Edit/Predefined Data Sets:** Choose a predefined data set for the field, or import one, instead of adding each option manually. This suits lists like countries or states.
+**G. Bulk Edit / Predefined Data Sets:** Opens the **Edit your options** window. Type one option per line as **LABEL:VALUE**, or click a predefined data set (for example, **Countries** or **U.S. States**), then click **Yes, Confirm!**.
 
 ![Bulk Edit Predefined Data Sets](/images/form-fields/general-fields/multiple-choice-field/bulk-edit-predefined-data-sets.webp)
 
-**H. Shuffle the available options:** Turn this on so every user sees the options in a random order.
+**H. Shuffle the available options:** Check this so every user sees the options in a random order.
 
-**I. Required:** Turn on **Required** to make users select an option before they submit.
+**I. Required:** Turn on **Required** to make users select an option before they submit. When it is on, a **Global Error Message** toggle appears. Leave it on to show the site-wide message (**This field is required** by default), or turn it off and enter a **Custom Error Message** for this field only. Learn more in [Error Message Customization](/error-message-customization).
 
-**J. Max Selection:** Set the maximum number of options a user can select. Leave it blank for no limit.
+**J. Max Selection:** Set the maximum number of options a user can select. Leave it blank for no limit. When you enter a number, a **Global Error Message** toggle appears for this rule (default **You have selected more options than allowed**).
 
-**K. Min Selection:** Set the minimum number of options a user must select before submitting the form. Leave it blank for no minimum.
+**K. Min Selection:** Set the minimum number of options a user must select before submitting the form. Leave it blank for no minimum. When you enter a number, a **Global Error Message** toggle appears for this rule (default **Please select at least the minimum number of options**).
 
 ![Max and Min Selection](/images/form-fields/general-fields/multiple-choice-field/max-and-minimum.webp)
 
@@ -94,7 +94,7 @@ Advanced settings let you adapt the field to specific use cases.
 
 **G. Conditional Logic:** Create rules that show or hide the field based on submission values. To learn more, read [Set up Forms with Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic). 
 
-![Advance Doptions](/images/form-fields/general-fields/multiple-choice-field/Advance-doptions-05-scaled.webp)
+![Advanced Options](/images/form-fields/general-fields/multiple-choice-field/Advance-doptions-05-scaled.webp)
 
 ## Embedding the Form into Frontend
 
