@@ -10,7 +10,7 @@ Quick answers to the most common questions about **Fluent Forms**. If you can't 
 
 ### Is Fluent Forms free?
 
-Yes. The core plugin is free in the WordPress plugin directory. The [**Pro Add-on**](/upgrade-to-pro-add-on) adds premium fields, integrations, payments, conversational forms, and more.
+Yes. The core plugin is free in the WordPress plugin directory. The [**Pro Add-on**](/upgrade-to-pro-add-on) adds premium fields, more integrations, more payment gateways, and more. [Conversational Forms](/create-a-conversational-form) are included in the free plugin.
 
 ### Do I need to install Fluent Forms before installing the Pro Add-on?
 
@@ -18,7 +18,7 @@ Yes. Install and activate the free core plugin first. See [How to Install Fluent
 
 ### Can I migrate from Contact Form 7 / WPForms / Gravity Forms?
 
-Yes. Fluent Forms has built-in importers for Contact Form 7, WPForms, Gravity Forms, Ninja Forms, Caldera Forms, and more. See [Fluent Forms Migrator](/migrator-wpforms-contact-form-7-gravity-forms-ninja-forms-caldera-forms).
+Yes. Fluent Forms has built-in importers for Contact Form 7, WPForms, Gravity Forms, Ninja Forms, and Caldera Forms. See [Fluent Forms Migrator](/migrator-wpforms-contact-form-7-gravity-forms-ninja-forms-caldera-forms).
 
 ### Where is form submission data stored?
 
