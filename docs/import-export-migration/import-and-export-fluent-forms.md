@@ -48,5 +48,6 @@ If your account can't add custom code, Fluent Forms skips custom JS, CSS, and ad
 
 ## Related Tools
 
+- Export submissions: **Tools** > **Export Entries** downloads a form's entries as **CSV**, **Excel (xslx)**, **ODS**, or **JSON (.json) Data**. See [Managing Entries](/managing-entries#export-entries).
 - Import submissions: [Importing Entries](/importing-entries).
 - Move forms from another form plugin: [Migrate to Fluent Forms](/migrator-wpforms-contact-form-7-gravity-forms-ninja-forms-caldera-forms).
