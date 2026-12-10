@@ -38,11 +38,15 @@ Connect the gateway you want to use. Stripe is available in the free plugin. The
 - [Paystack](/integrate-paystack) (Pro) — accept payments across Africa with Paystack.
 - [Authorize.Net](/integrate-authorizenet) (Pro) — process cards with Authorize.Net.
 
+The **Offline Payment** method (Pro) records payments you take outside your site. You turn it on under **Payment Methods** in [Payment Settings](/configure-payment-settings).
+
 ## Payment Reports
 
 See every transaction and subscription at a glance.
 
 - [Payment Reports](/payment-reports) — track payments, subscriptions, and totals in one dashboard.
+
+To see single transactions, click **Payments** in the **Fluent Forms Navbar**. The **Transactions** list shows each payment with its form, customer, amount, source, and status.
 
 ## Where to go next
 
