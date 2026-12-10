@@ -10,7 +10,7 @@ This guide shows you how to enable weekly email summaries, choose who receives t
 
 ## Set Up Email Summaries
 
-Go to **Global Settings** in the Fluent Forms navbar, open **General** in the left sidebar, and select **Email Summaries**.
+Click the **Global Settings** gear icon at the top right of the Fluent Forms navbar. Open **General** in the left sidebar and select **Email Summaries**.
 
 The **Email Summaries** toggle is on by default. The **Site Admin** receives the report every **Monday**. Turn the toggle off to stop weekly summaries.
 

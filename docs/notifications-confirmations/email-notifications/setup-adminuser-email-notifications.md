@@ -14,17 +14,17 @@ This guide shows you how to set up the **Admin/User Email Notification**.
 
 ## Email Notifications for Admin/User
 
-Go to **Forms** in the top navbar. Click **Edit** on the form where you want to set the email notification to open its **Editor**.
+Go to **Forms** in the top navbar. Click the title of the form where you want to set the email notification to open its **Editor**.
 
 ![Editor Fluent Forms](/images/notifications-confirmations/email-notifications/setup-adminuser-email-notifications/1.-desired-Form-Editor-3-scaled.webp)
 
 Click **Configuration** in the top bar and open **Email Notifications** under **Responses** in the left rail.
 
-Fluent Forms creates one **Admin Notification Email** by default. Turn on its toggle to use it, or click the **Settings Icon** to edit it.
+Fluent Forms creates one **Admin Notification Email** by default. It starts as **Inactive**. Turn on its toggle to use it, or click the **Edit** (pencil) icon to change it.
 
-To create a new one, click **Add Notification**. This guide creates a new notification as an example.
+To create a new one, click **Add Notification** in the top right. This guide creates a new notification as an example.
 
-In the notification list, you can also turn a notification on or off, duplicate it with **Duplicate notification settings**, or remove it with **Delete notification**. If your site has no SMTP plugin yet, the page shows a **Setup SMTP** prompt.
+Each row in the list also has a **Duplicate notification settings** icon and a **Delete notification** (trash) icon. If your site has no SMTP plugin yet, the page shows a **Setup SMTP** prompt.
 
 ![Settings Integration Email Notification Add Notification Setup Admin/User Email Notifications](/images/notifications-confirmations/email-notifications/setup-adminuser-email-notifications/2.-Settings-Integration-Email-Notification-Add-new-notification-2-scaled.webp)
 
@@ -79,13 +79,13 @@ For payment forms, the **Send Email** option sets when Fluent Forms sends the em
 
 ### C. Subject
 
-Set a subject for your email notification. To add data from submitted entries, use the **{ }** shortcode icon in the right corner of the **Subject** field.
+Set a subject for your email notification. The **Subject** is required. To add data from submitted entries, use the **{ }** shortcode icon in the right corner of the **Subject** field.
 
 ![Subject Option Fluent Forms](/images/notifications-confirmations/email-notifications/setup-adminuser-email-notifications/6.-Subject-option.webp)
 
 ### D. Email Body
 
-Set the body of your email.
+Set the body of your email. The **Email Body** is required.
 
 Use the **Add Shortcodes** drop-down arrow in the right corner to add dynamic data. For every available smart shortcode, see [Shortcodes in Confirmation Settings](/shortcodes-in-confirmation-settings).
 
@@ -95,7 +95,7 @@ For advanced customization, edit the email body as **HTML Codes** in the **Code*
 
 #### Send Email as Raw HTML Format
 
-This option lets you send the email body in **HTML format**. Type your HTML and shortcodes directly into the box.
+Check **Send Email as RAW HTML Format** at the top right of the **Email Body** box to send the body as raw **HTML**. The editor turns into a plain text box, where you type your HTML and shortcodes directly.
 
 ![Send Email As Raw HTML Format](/images/notifications-confirmations/email-notifications/setup-adminuser-email-notifications/8.-Send-email-as-Raw-HTML-Format.webp)
 
@@ -109,7 +109,9 @@ Use this option to send the notification only when the conditions you set are me
 
 ### F. Media File Attachments (Pro)
 
-Use **Media File Attachments** to send **PDF or image attachments** with the email notification. This option is available in **Fluent Forms Pro**. To remove a file, click the Trash Icon.
+Use **Media File Attachments** to attach files from your media library to the email notification. Click **Upload Media** to pick a file. This option is available in **Fluent Forms Pro**. To remove a file, click the Trash Icon.
+
+If your form has an upload field, an **Email Attachments** option appears above **Media File Attachments**. Check the upload fields whose files you want to attach to the email.
 
 If you use the [PDF module](/pdf-module), a **PDF Attachments** option also appears here. Select a PDF template to attach to the email.
 

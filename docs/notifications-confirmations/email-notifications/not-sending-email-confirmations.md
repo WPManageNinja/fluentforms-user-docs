@@ -12,13 +12,13 @@ This guide shows you how to troubleshoot and fix email deliverability issues wit
 
 First, check that your **Email Notification** setting is enabled.
 
-Go to **Forms** in the **Fluent Forms Navbar**, open the form with the issue, and click **Configuration**.
+Go to **Forms** in the top navbar, click the title of the form with the issue, and click **Configuration** in the top bar.
 
 ![Open Settings Fluent Forms Not Sending](/images/notifications-confirmations/email-notifications/not-sending-email-confirmations/1.-open-desired-form-settings-scaled.webp)
 
 Open **Email Notifications** under **Responses** in the left rail. The page lists all the **Email Notifications** you added.
 
-If your notification shows **Inactive**, turn on its **Toggle** switch. The notification becomes **Enabled**.
+If your notification shows **Inactive**, turn on its **Toggle** switch. The notification becomes **Active**.
 
 > [!Note]
 > To learn more about setting up email notifications, see [Admin/User Email Notifications](/setup-adminuser-email-notifications).
@@ -29,30 +29,28 @@ If your notification shows **Inactive**, turn on its **Toggle** switch. The noti
 
 Check the **Submission Logs** of the form with the email issue. They record all submission activity of a form in one place and can show why the email was not sent.
 
-Click **Entries** on the form with the issue. The page lists all submission entries for that form.
+Click **Entries** in the top bar of the form with the issue. The page lists all submission entries for that form.
 
 ![Open Entries Fluent Forms Not Sending](/images/notifications-confirmations/email-notifications/not-sending-email-confirmations/3.-Open-desired-form-entries-scaled.webp)
 
-Click the **Eye Icon** under the **Actions** column to open the entry you want to check. To learn more about **Form Entries**, see [Managing Entries in Fluent Forms](/managing-entries).
+Click the **ID** of the entry you want to check to open it. To learn more about **Form Entries**, see [Managing Entries in Fluent Forms](/managing-entries).
 
 ![Open Submission Entry Fluent Forms Not Sending](/images/notifications-confirmations/email-notifications/not-sending-email-confirmations/4.-open-desired-submission-entry-scaled.webp)
 
-On the entry page, scroll down to see the **Submission Logs** for this submission.
+On the entry page, scroll down to see the **Submission Logs** for this submission. The **General** tab lists the email logs.
+
+![Submission Logs Fluent Forms](/images/notifications-confirmations/email-notifications/not-sending-email-confirmations/5.-Submission-logs-of-a-form-scaled.webp)
 
 > [!Note]
 > To learn more about submission activity logs and API calls, see [Activity Logs](/activity-logs) and [API Logs](/api-logs).
 
-The message **Email Notification broadcasted** means Fluent Forms triggered the email successfully.
+An **EmailNotification (Email sending initiated)** log with the **Info** status means Fluent Forms handed the email to WordPress. Its message, **Email Notification broadcasted to**, shows the recipient address and the subject. This log does not prove that the email reached the inbox.
 
-![Submission Logs Fluent Forms](/images/notifications-confirmations/email-notifications/not-sending-email-confirmations/5.-Submission-logs-of-a-form-scaled.webp)
+![Email sending initiated log](/images/notifications-confirmations/email-notifications/not-sending-email-confirmations/7.-Sucess-message.webp)
 
-If the form fails to trigger an email notification, the **Submission Logs** show an error message with a "**Failed**" status that explains the reason.
+If WordPress reports that sending failed, the **Submission Logs** show an **Email sending failed** log with the **Failed** status. Its message shows the error that WordPress returned. If the notification has no valid recipient or subject, you see an **Email sending skipped** log with the **Error** status instead.
 
 ![Failed Message Fluent Forms](/images/notifications-confirmations/email-notifications/not-sending-email-confirmations/6.-Failed-message.webp)
-
-If the form triggers the email notification and sends it to the destination, the **Submission Logs** show a "**Success**" status.
-
-![Success Message Fluent Forms](/images/notifications-confirmations/email-notifications/not-sending-email-confirmations/7.-Sucess-message.webp)
 
 ## Check SMTP for Emails
 

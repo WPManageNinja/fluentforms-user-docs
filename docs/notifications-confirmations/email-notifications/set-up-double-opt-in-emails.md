@@ -14,7 +14,7 @@ This guide shows you how to set up double opt-in emails.
 
 Click the **Global Settings** gear icon in the Fluent Forms top bar. In the left rail, select **Double Opt-in Settings**.
 
-Turn on the **Enable Double Optin Module** toggle.
+Turn on the **Enable Double Optin Module** toggle, then click **Save**. The toggle can show as on before you have ever saved this page. Click **Save** at least once, because the **Double Opt-in** item appears in a form's **Configuration** rail only after the module is saved as enabled.
 
 ![Double Optionemail Settings](/images/notifications-confirmations/email-notifications/set-up-double-opt-in-emails/double-optionemail-settings-02-scaled.webp)
 
@@ -34,9 +34,9 @@ Configure the double opt-in email with these options.
 
  * **From Email:** Enter the email address the notification email is sent from.
 
- * **Reply To:** Enter the reply-to address for the notification email.
+ * **Reply to:** Enter the reply-to address for the notification email.
 
-If the Reply To field is empty, the email sent by your domain's SMTP works by default.
+If the **Reply to** field is empty, the email sent by your domain's SMTP works by default.
 
 ### Delete Unconfirmed Entries
 
@@ -58,7 +58,7 @@ This example uses a contact form.
 
 ![Contact Fluent Forms](/images/notifications-confirmations/email-notifications/set-up-double-opt-in-emails/contact-form-scaled.webp)
 
-Click **Configuration** in the top bar. Under **Security & Validation** in the left rail, open **Double Opt-in**. Turn on **Enable Double Optin Confirmation before Form Data Processing**.
+Click **Configuration** in the top bar. Under **Security & Validation** in the left rail, open **Double Opt-in**. Turn on **Enable Double Optin Confirmation before Form Data Processing**. The other options appear after you choose the **Primary Email Field**.
 
  * **Primary Email Field:** Select the email field to verify. Fluent Forms sends the double opt-in email to the address in this field.
 
@@ -66,11 +66,11 @@ Click **Configuration** in the top bar. Under **Security & Validation** in the l
 
 You can also enter your own email body.
 
- * **Email Type:** Choose **As Per Global Settings** (the settings you set earlier) or **Customized Double Opt In Email**.
+ * **Email Type:** Choose **As Per Global Settings** (the settings you set earlier) or **Customized Double Optin Email**. The customized option adds **Optin Email Subject** and **Optin Email Body** boxes, plus **Send Email as RAW HTML Format**, for this form only. Keep the `#confirmation_url#` smartcode in the body.
 
-To skip double opt-in for logged-in users, check **Disable Double Opt-In for the logged-in-user**.
+To skip double opt-in for logged-in users, keep **Disable Double Optin for Logged in users** checked. It is checked by default.
 
-To skip double opt-in for contacts already subscribed in FluentCRM, check **Disable Double Opt-in if the contact email is subscribed in FluentCRM**. To connect your forms with the CRM, see the [FluentCRM Integration](/fluentcrm-integration) documentation.
+To skip double opt-in for contacts already subscribed in FluentCRM, keep **Disable Double Optin if contact email is subscribed in FluentCRM** checked. It is also checked by default. To connect your forms with the CRM, see the [FluentCRM Integration](/fluentcrm-integration) documentation.
 
 Click **Save**.
 

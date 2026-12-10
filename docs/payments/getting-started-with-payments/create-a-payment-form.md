@@ -8,7 +8,7 @@ In **Fluent Forms**, you can create **Payment Forms** to accept payments through
 
 ## Creating a Payment Form
 
-Go to **Forms** in the **Fluent Forms Navbar**, choose a **Form**, and click the **Pencil/Edit** icon to open its **Editor** page.
+Go to **Forms** in the **Fluent Forms Navbar** and click the title of a **Form** to open its **Editor** page.
 
 > [!Note]
 > If you do not have a form yet, read [Create a Form from Scratch](/create-a-form) or [Create a Form using Templates](/using-and-customizing-pre-built-quick-forms) first.
@@ -23,7 +23,7 @@ On the **Editor** page, add the fields you need from the **Payment Fields** modu
 
 ## Enabling Payment Module
 
-Enable the **Payment Fields** module before you add payment fields to a form.
+Turn on the global **Payment Module** before you add payment fields to a form. The **Payment Fields** section of the editor appears only when it is on.
 
 Click the **Settings** (gear) icon in the **Fluent Forms Navbar**, open **Payment Settings** from the left sidebar, and click **Configuration**. Turn on the **Payment Module** toggle to activate payment-related fields for all forms.
 
@@ -54,7 +54,7 @@ The **Payment Fields** module lists only the payment methods you have enabled. T
 
 That page lists all the available payment platforms.
 
-Turn on the toggle beside each gateway you want to use, or click **Manage** to open that gateway's settings and finish the setup. Enabled gateways become available in the **Payment Method** field for every form. For gateway setup, see [Accepting Payments](/payments-overview).
+Click **Manage** beside each gateway you want to use, add its credentials, and click **Save**. Then turn on the gateway's toggle. A toggle turns on only after the gateway's credentials are saved. Enabled gateways become available in the **Payment Method** field for every form. For gateway setup, see [Accepting Payments](/payments-overview).
 
 ![Enable Payment Methods Globally For All Create a Payment Form](/images/payments/getting-started-with-payments/create-a-payment-form/6.-Enable-desired-payment-methods-globally-for-all-forms-scaled.webp)
 
@@ -67,7 +67,7 @@ You can customize payment settings **globally** for all forms or **individually*
 
 ## Integrating Form in WordPress Site
 
-Click **Save** to save your changes. To see a preview, click **Preview** in the form editor.
+Click **Save** to save your changes. To see a preview, click the **Preview** (eye) icon in the top bar of the form editor.
 
 To display the form on a **Page**/**Post**, copy the **Shortcode** from the top right side.
 

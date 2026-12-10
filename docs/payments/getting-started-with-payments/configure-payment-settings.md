@@ -10,7 +10,7 @@ This article shows you how to set up the **Payment Settings** for all Payment Fo
 
 ## Configuring Payment Settings Globally
 
-Click the **Settings** (gear) icon in the **Fluent Forms Navbar**, open **Payment Settings** from the left sidebar, and click **Configuration**. Three tabs appear:
+Click the **Settings** (gear) icon in the **Fluent Forms Navbar**, open **Payment Settings** from the left sidebar, and click **Configuration**. You can also click **Payment Settings** at the top right of the **Payments** page. Three tabs appear:
 
 **1. General**
 
@@ -42,7 +42,7 @@ This tab has the options below. The **Currency** setting applies globally to all
 
 **A. Default Currency**: Select the default currency for your payment forms from the dropdown list. You can also set the currency for a specific form in the form's payment settings.
 
-**B. Currency Sign Position**: Select one of four options: **Left ($ 99.99)**, **Right (99.99 $)**, **Left with space ($ 99.99)**, or **Right with space (99.99 $)**.
+**B. Currency Sign Position**: Select one of four options: **Left ($99.99)**, **Right (99.99$)**, **Left with space ($ 99.99)**, or **Right with space (99.99 $)**.
 
 **C. Currency Separators**: Choose **Comma as Thousand and Dot as Decimal (EG: 12,000.00)** or **Dot as Thousand and Comma as Decimal (EG: 12.000,00)** from the dropdown list.
 
@@ -60,11 +60,18 @@ This setting applies globally to all forms. Click **Save** to save the configura
 
 ![Page And Subscription Management Tab](/images/payments/getting-started-with-payments/configure-payment-settings/3.-Page-and-Subscription-Management-tab-1-scaled.webp)
 
-#### A. Payment (History) Management Page
+#### A. Payment Management Page
 
 Select an existing page where logged-in users can see their **Payment History** (**single payments** and **subscriptions**).
 
-You can also add the **Payment History** with the shortcode **[fluentform_payments]** on the selected page.
+Add the shortcode **[fluentform_payments]** to the selected page. It shows the payment history of the logged-in user.
+
+The shortcode also accepts these optional attributes:
+
+- **payment_statuses**: Show only payments with the listed statuses, separated by commas. For example, [fluentform_payments payment_statuses="paid"].
+- **subscription_statuses**: Show only subscriptions with the listed statuses, separated by commas. For example, [fluentform_payments subscription_statuses="active,trialling"].
+
+Logged-out visitors see nothing. To show them a message, wrap it in the shortcode, for example [fluentform_payments]Please log in to see your payments.[/fluentform_payments].
 
 Click **Save**, then preview the WordPress page to see the result.
 
@@ -82,7 +89,7 @@ The preview below shows the **Payment History Page**. It has these sections:
 
 Select an existing page where users can view their payment receipts and manage single and subscription payments.
 
-You can also add the Payment Receipt with the shortcode **[fluentform_payment_view]** on the selected page.
+Add the shortcode **[fluentform_payment_view]** to the selected page.
 
 Click **Save**, then preview the WordPress page to see the result.
 
@@ -93,13 +100,13 @@ The preview below shows a single **Payment Receipt** on the **Payment Receipt** 
 ![Specific Payment Receipt](/images/payments/getting-started-with-payments/configure-payment-settings/7.-Form-of-a-specific-Pyment-Receipt.webp)
 
 > [!Tip]
-> Open a single payment receipt from **Payments** in the **Fluent Forms Navbar** (the transactions list) by clicking the transaction.
+> To check a payment in the admin, click **Payments** in the **Fluent Forms Navbar**. The **Transactions** list opens. Click a transaction **ID** to open its entry with the payment details.
 
 ![Payment History View Button](/images/payments/getting-started-with-payments/configure-payment-settings/8.-Payment-History-View-button.webp)
 
 #### C. Subscription Management
 
-Turn this on to let your users manage their own subscriptions, such as canceling an active subscription. Subscription management works only with the Stripe payment method.
+Check **Subscription Management** to let your users manage their own subscriptions, such as canceling an active subscription. Subscription management works only with the Stripe payment method.
 
 Click **Save** to save the configuration.
 
@@ -107,7 +114,7 @@ Click **Save** to save the configuration.
 
 ## Configuring Payment Settings in a Specific Form
 
-Click **Forms** in the **Fluent Forms Navbar**, then click the **Settings** (gear) icon of your **Payment Form**.
+Click **Forms** in the **Fluent Forms Navbar**, then click the **Configuration** (gear) icon of your **Payment Form**.
 
 ![Open Settings Configure Payment Settings](/images/payments/getting-started-with-payments/configure-payment-settings/Open-Form-Settings-3-scaled.webp)
 
@@ -117,11 +124,11 @@ Click **Payment Settings** in the left sidebar. These options appear:
 
 **B. Transaction Type:** Select **Products / Services** or **Donations**.
 
-**C. Customer Email:** Map the **Email field** by clicking the **Arrow** **Icon**. This field is optional but recommended.
+**C. Customer Email:** Select the email field from your form's email inputs in the dropdown. This field is optional but recommended.
 
-**D. Customer Name**: Select the name field from your form inputs. This field is optional but recommended. If the user is logged in, Fluent Forms picks this data from the logged-in user. Click the arrow icon to get the shortcode list for dynamic data.
+**D. Customer Name**: Select the name field from your form inputs. This field is optional but recommended. If the user is logged in, Fluent Forms picks this data from the logged-in user. Click the **{ }** icon to get the shortcode list for dynamic data.
 
-**E. Customer Address**: Select the customer address field from your form's address inputs. It is required for payments in India. Click the arrow icon to get the shortcode list for dynamic data.
+**E. Customer Address**: Select the customer address field from your form's address inputs in the dropdown. It is required for payments in India.
 
 Click **Save** to save your changes.
 
@@ -129,7 +136,7 @@ Click **Save** to save your changes.
 
 ### Form-specific Payment Method Settings
 
-This page also has **Three** major **Payment Method Settings** options that you can customize for this form:
+Below the general options, the page shows a settings section for each gateway that has form-level options and is selected in this form's **Payment Method** field. Three gateways have these options:
 
 1. **Stripe:** To learn more, see [How to Integrate Stripe with Fluent Forms](/integrate-stripe).
 
@@ -142,18 +149,18 @@ Click **Save** to save your changes.
 ![Specific Payment Method Settings](/images/payments/getting-started-with-payments/configure-payment-settings/5.-Form-specific-payment-method-settings-scaled.webp)
 
 > [!Note]
-> Form-specific payment options appear only when the gateway is enabled under **Settings → Payment Settings → Payment Methods**.
+> Form-specific payment options appear only when the gateway is enabled under **Settings → Payment Settings → Payment Methods** and the form has a **Payment Method** field. If the form has no **Payment Method** field yet, the page shows a notice instead.
 
 **To enable payment methods globally, follow these steps:**
 
 Click the **Settings** (gear) icon in the **Fluent Forms Navbar**, open **Payment Settings** from the left sidebar, and click **Payment Methods**. All the available payment platforms appear.
 
-Turn on the toggle next to each payment platform you want. This activates the payment methods in the **Payment** **Fields** module for every form.
+Turn on the toggle next to each payment platform you want. A toggle turns on only after you save that gateway's credentials under **Manage**; otherwise an error lists the missing keys. This activates the payment methods in the **Payment** **Fields** module for every form.
 
 - Use the search box to find a gateway quickly.
 - Each gateway row shows an **Enabled** or disabled badge. Click **Manage** to open its settings.
-- Disabling a gateway asks you to confirm, because it removes the saved API keys and disconnects the account.
-- **Test Payment** (Pro) lets you record payments taken elsewhere or rehearse the checkout.
+- When you turn off **Stripe**, Fluent Forms asks you to confirm, because disabling it removes its saved API keys and disconnects the account.
+- The last row is the **Offline Payment** method (Pro). It lets you record payments taken elsewhere or rehearse the checkout. Its settings page is titled **test**, and forms show it as **Offline Payment** by default.
 
 ### Coupons
 
