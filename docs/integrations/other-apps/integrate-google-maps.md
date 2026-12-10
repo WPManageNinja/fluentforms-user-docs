@@ -13,7 +13,7 @@ The **Google Maps** integration lets your users **auto-fill** the [Address field
 
 Click the gear icon in the Fluent Forms top bar to open **Global Settings**, open **Other Settings** in the left menu, and click **Google Maps Integration**.
 
-On the **Google Maps Integration Settings** page, Fluent Forms asks for the **Google Maps API Key** from your Google Account. Enter the key and click **Save** to connect Google Maps to Fluent Forms.
+On the **Google Map Integration Settings** page, Fluent Forms asks for the **Google Map API Key** from your Google Account. Enter the key and click **Save** to connect Google Maps to Fluent Forms.
 
 ![Google Maps Integration Settings Page](/images/integrations/other-apps/integrate-google-maps/1.-Google-Maps-Integration-Settings-page-scaled.webp)
 
@@ -63,17 +63,17 @@ You can also click **New project** in the top right corner of the popup to creat
 
 ### Connect Google Maps with Fluent Forms
 
-Return to the **Google Maps Integration Settings** page. To open it, click the gear icon in the top bar for **Global Settings** and go to **Other Settings** → **Google Maps Integration**.
+Return to the **Google Map Integration Settings** page. To open it, click the gear icon in the top bar for **Global Settings** and go to **Other Settings** → **Google Maps Integration**.
 
 Paste the **API Key** you copied from **Google** into the **Google Map API Key** field.
 
 Optional settings:
 
-- **Use Google Places API (New):** Turn this on to use the new Places API for address autocomplete. It needs **Places API (New)** enabled in Google Cloud Console.
-- **Use Advanced Marker for the map:** Turn this on to use the advanced map marker. It appears only when **Use Google Places API (New)** is on and needs a **Google Map ID**.
+- **Places API (New):** Check **Use Google Places API (New)** to use the new Places API for address autocomplete. It needs **Places API (New)** enabled in Google Cloud Console.
+- **Advanced Marker:** Check **Use Advanced Marker for the map** to use the advanced map marker. It appears only when **Use Google Places API (New)** is on and needs a **Google Map ID**.
 - **Google Map ID:** Enter a Map ID that you create in the **Map Management** section of Google Cloud Console.
 
-Click **Save** to enable the **Google Map Integration** module.
+Click **Save** in the top right corner to enable the **Google Map Integration** module.
 
 ![Paste API Key](/images/integrations/other-apps/integrate-google-maps/11.-Paste-API-Key-scaled.webp)
 
@@ -85,7 +85,7 @@ Click **Save** to enable the **Google Map Integration** module.
   <iframe src="https://www.youtube.com/embed/qwibDvaUoUo" title="YouTube video player" frameborder="0" allow="accelerated-sensors; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-Go to **Forms** in the **Fluent Forms Navbar**, select a **Form** that has an **Address** field, and click **Editor**.
+Go to **Forms** in the **Fluent Forms Navbar** and open a form that has an **Address** field. The form opens on the **Editor** tab.
 
 > [!Note]
 > If you do not have a form yet, see [Create a Form from Scratch](/create-a-form) or [Create a Form using Templates](/using-and-customizing-pre-built-quick-forms).
@@ -105,11 +105,14 @@ Set **Autocomplete Provider** to **Google Maps**. These options appear:
   - **On Click:** A Click Icon appears next to the Address box. Fluent Forms detects the user’s location when the user clicks that icon.
   - **Disable:** Turns off Auto Locate.
 
+> [!Note]
+> The **Autocomplete Provider** dropdown also offers **OpenStreetMap Geolocation (Nominatim)** (Pro). It needs no API key, but it is limited to 1 request per second across all users and needs attribution, so it suits low-traffic forms.
+
 ![Input Customization Tab Address Field](/images/integrations/other-apps/integrate-google-maps/14.-Input-Customization-tab-of-Address-field-scaled.webp)
 
 ## Embed the Form on the Frontend
 
-Click **Save** **Form** to save all your changes.
+Click **Save** in the top right corner of the editor to save all your changes.
 
 To display the form on the front end, click the **Embed** (</>) icon in the top bar. To preview the form, click the **Preview** (eye) icon next to it.
 

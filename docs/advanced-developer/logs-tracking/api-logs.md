@@ -11,7 +11,7 @@ The **API Logs** feature stores all records of API activity in your forms in one
 > [!Note]
 > This list shows entry activity only when an **action** was recorded for that submission.
 
-Go to **Tools** in the Fluent Forms top menu and click **API Logs** in the left menu. The page lists the API logs of all your forms.
+Go to **Tools** (under **More**) in the Fluent Forms top menu and click **API Logs** in the left menu. The page lists the API logs of all your forms.
 
 ![Tools API Logs](/images/advanced-developer/logs-tracking/api-logs/1.-Tools-API-Logs-scaled.webp)
 
@@ -74,7 +74,7 @@ If an action did not complete, use the **Resend Email Notification** and **Entry
 
 ### Replay Action for API Logs
 
-To re-run an action, such as reprocessing the integration for an entry, click the **Replay Action** icon under the **Action** column. Replay needs Fluent Forms Pro.
+To re-run an action, such as reprocessing the integration for an entry, click the **Replay Action** icon at the right end of its row. Replay needs Fluent Forms Pro.
 
 ![Replay Action Fluent Forms](/images/advanced-developer/logs-tracking/api-logs/10.-Replay-Action-scaled.webp)
 
@@ -84,7 +84,7 @@ To re-run several actions at once, select the logs individually or click the **C
 
 ### Delete API Logs
 
-To delete an API log, click the **Delete Icon** under the **Action** column.
+To delete an API log, click the **Delete** (trash) icon at the right end of its row.
 
 ![Delete Single Log](/images/advanced-developer/logs-tracking/api-logs/12.-Delete-single-log-scaled.webp)
 

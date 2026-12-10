@@ -11,7 +11,11 @@ Before you begin, make sure you have the necessary plugins installed and activat
 - Fluent Forms
 - **WPML Core Plugin** (requires a paid license)
 - **WPML String Translation Add-on** (requires a paid license)
-- **Fluent Forms Connector for WPML**
+- **Multilingual Forms for Fluent Forms (WPML)** (free connector add-on)
+
+To install the connector, go to **Integrations** in the Fluent Forms top menu and open the **Fluent Forms** tab. Find **Multilingual Forms for Fluent Forms (WPML)** and click **Install**.
+
+![Install the Multilingual Forms for Fluent Forms (WPML) add-on from the Integrations page](/images/advanced-developer/localization/translate-forms-with-wpml/install-wpml-connector.webp)
 
 Once everything is ready, you are just a few clicks away from a multilingual form experience.
 
@@ -35,9 +39,9 @@ To enable translation for a specific form, go to **Forms** in the Fluent Forms t
 
 ![Translate Forms with WPML step](/images/advanced-developer/localization/translate-forms-with-wpml/04-2.webp)
 
-In the left sidebar, open **Integrations & Add-ons** and click **WPML Translations**. Then turn on **Enable Translation for this form** and click **Save**.
+In the left sidebar, open **Integrations & Add-ons** and click **WPML Translations**. Then turn on **Enable Translation for this form** and click **Save** at the top right.
 
-You also see a **Reset WPML Translation** button on this page. It removes all existing translations for this form.
+You also see a **Reset WPML Translation** button on this page. It removes all existing translations for this form. A confirmation ("This will permanently reset the WPML settings. Continue?") appears before it resets them.
 
 ![Translate Forms with WPML step](/images/advanced-developer/localization/translate-forms-with-wpml/05-3.webp)
 
@@ -96,7 +100,7 @@ After that, you see your form in the language you provided.
 
 ### Translation Toggle Not Visible in Form Settings?
 
-Make sure the **Fluent Forms Connector for WPML** plugin is installed and activated.
+Make sure the **Multilingual Forms for Fluent Forms (WPML)** plugin is installed and activated. The **WPML Translations** menu appears only when it is active.
 
 ### Translated Form Not Showing on the Front End?
 

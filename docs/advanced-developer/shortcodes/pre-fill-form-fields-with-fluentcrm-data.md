@@ -13,7 +13,9 @@ This guide walks you through the steps to automatically populate form fields wit
 
 ## Enable the FluentCRM Module
 
-Before you use this feature, make sure **FluentCRM** is installed and activated on your website. Then follow these steps to enable the FluentCRM integration module.
+Before you use this feature, make sure **FluentCRM** is installed and activated on your website. The **FluentCRM Data** smart code comes from the FluentCRM plugin, so it is available in the form editor as soon as FluentCRM is active.
+
+If you also want to add or update FluentCRM contacts when users submit the form, enable the FluentCRM integration module:
 
 1. Go to **Integrations** in the Fluent Forms top menu.
 2. Search for **FluentCRM** in the search bar. Find the FluentCRM integration card that says *Connect FluentCRM with Fluent Forms*.
@@ -60,12 +62,12 @@ Once you complete the customization, follow these steps.
 
 1. Click **Save** to save all your changes.
 2. Click the **Preview** (eye) icon at the top right to see the form preview.
-3. Copy the **Shortcode** from the top-right corner.
-4. **Paste** it into the **page** or **post** where you want the form to appear.
+3. Click the shortcode chip at the top right to copy the **Shortcode**. You can also click the **Embed** (`</>`) icon to open the **Embed in a Page** popup, where you can add the form to an existing page or create a new page.
+4. **Paste** the shortcode into the **page** or **post** where you want the form to appear.
 
 ![Save Pre-Fill Form Fields with](/images/advanced-developer/shortcodes/pre-fill-form-fields-with-fluentcrm-data/save-form-07-2-scaled.webp)
 
-![Embed in a Pgae](/images/advanced-developer/shortcodes/pre-fill-form-fields-with-fluentcrm-data/embed-in-a-page.webp)
+![Embed in a Page popup](/images/advanced-developer/shortcodes/pre-fill-form-fields-with-fluentcrm-data/embed-in-a-page.webp)
 
 ## Pre-populated FluentCRM Data Field Preview
 
@@ -75,7 +77,7 @@ After embedding, you can preview the form with the pre-populated FluentCRM data 
 
 ## FluentCRM Contact Data
 
-To verify the pre-populated data, go to **Contacts** in **FluentCRM** and find the contact with the custom profile data. Now match the field **slug** with the **FluentCRM** smart code you used in the form. To learn about custom profile data, read the [FluentCRM custom contact fields documentation](https://fluentcrm.com/docs/global-custom-contact-fields/#:~:text=When%20you%20need%20additional%20fields,as%20in%20the%20below%20screenshot.).
+To verify the pre-populated data, go to **Contacts** in **FluentCRM** and find the contact with the custom profile data. Now match the field **slug** with the **FluentCRM** smart code you used in the form. When FluentCRM is active, the entry details page in Fluent Forms also shows a **FluentCRM Profile** card for the contact who submitted the form. To learn about custom profile data, read the [FluentCRM custom contact fields documentation](https://fluentcrm.com/docs/global-custom-contact-fields/#:~:text=When%20you%20need%20additional%20fields,as%20in%20the%20below%20screenshot.).
 
 ![Custom FluentCRM Data](/images/advanced-developer/shortcodes/pre-fill-form-fields-with-fluentcrm-data/custom-fluentcrm-data-09-scaled.webp)
 

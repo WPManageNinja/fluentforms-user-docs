@@ -80,7 +80,7 @@ If an action did not complete, use the **Resend Email Notification** and **Entry
 
 ### Delete Activity Logs
 
-To delete an activity log, click the **Delete Icon** under the **Action** column.
+To delete an activity log, click the **Delete** (trash) icon at the right end of its row.
 
 ![Delete Single Activity Log](/images/advanced-developer/logs-tracking/activity-logs/10.-Delete-Single-activity-log-scaled.webp)
 

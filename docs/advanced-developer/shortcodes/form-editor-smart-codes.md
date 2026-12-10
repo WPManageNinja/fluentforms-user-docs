@@ -8,8 +8,6 @@ Fluent Forms offers various **dynamic smart codes** that can be used in the form
 
 This article explains each available smart code and how it works within Fluent Forms.
 
-So, Let's get started.
-
 ## How to Add a Smart Code
 
 Open your form in the **Editor** and click a field. Open the **Customize** tab and expand **Advanced Options**. In the **Default Value** field, type a smart code, or click the **three-dot icon** and pick one from the list. On some fields, this option is called **Dynamic Default Value**. When a visitor opens the form, Fluent Forms replaces the smart code with the real value.
@@ -25,7 +23,7 @@ These codes fetch **basic website, user, and browser details**.
 
 | Smart Code | Description |
 | --- | --- |
-| `{get.YOUR_GET_PARAM}` | Fetches data from the web address (URL). For example, `{get.input_text}` shows the value of `?input_text=hello`. In the list, it is called **Populate by GET Param**. |
+| `{get.param_name}` | Fetches data from the web address (URL). Replace `param_name` with your parameter name. For example, `{get.input_text}` shows the value of `?input_text=hello`. In the list, it is called **Populate by GET Param**. |
 | `{wp.admin_email}` | Shows the site admin's email. |
 | `{wp.site_url}` | Displays the website link. |
 | `{wp.site_title}` | Shows the website name. |
@@ -42,6 +40,7 @@ These codes fetch **basic website, user, and browser details**.
 | `{browser.name}` | Displays the user's web browser (example: Chrome). |
 | `{browser.platform}` | Shows the user's operating system (example: Windows, Mac). |
 | `{random_string.your_prefix}` | Creates a random string that starts with your prefix. |
+| `{cookie.cookie_name}` | Shows the value of a browser cookie. Replace `cookie_name` with the cookie name. In the list, it is called **Cookie Value**. |
 
 For a full walkthrough of URL parameters, see [Set Default Form Value from URL Parameters](/set-default-form-value-from-url-parameters).
 
@@ -51,13 +50,12 @@ These codes do not appear in the list, but you can type them in the **Default Va
 
 | Smart Code | Description |
 | --- | --- |
-| `{cookie.cookie_name}` | Shows the value of a browser cookie. |
 | `{user.meta.META_KEY}` | Gets extra user info using a user meta key. |
 | `{date.F j, Y}` | Shows the date in any [PHP date format](https://www.php.net/manual/en/function.date.php). For example, November 20, 2026. |
 
 ### EmbeddedPost Smart Codes
 
-These codes pull details about the **page or post** where the form is placed.
+These codes pull details about the **page or post** where the form is placed. The first three appear in the list as **Embedded Post/Page ID**, **Embedded Post/Page Title**, and **Embedded URL**. Type the `{embed_post.meta.META_KEY}` code yourself.
 
 | Smart Code | Description |
 | --- | --- |
@@ -72,7 +70,7 @@ These codes work if you use [**FluentCRM**](/fluentcrm-integration) and want to 
 
 | Smart Code | Description |
 | --- | --- |
-| `{fluentcrm.CONTACT_DATA_KEY}` | Shows a value from the FluentCRM contact. Replace `CONTACT_DATA_KEY` with the data you want. |
+| `{fluentcrm.CONTACT_DATA_KEY}` | Shows a value from the FluentCRM contact. Replace `CONTACT_DATA_KEY` with the data you want. In the list, it is called **FluentCRM Data**. It appears only when the FluentCRM plugin is active. |
 | `{fluentcrm.CONTACT_DATA_KEY\|fallback}` | Shows the fallback text if the contact has no value, or the visitor is not logged in. |
 
 You can use these keys in place of `CONTACT_DATA_KEY`:

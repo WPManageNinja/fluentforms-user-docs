@@ -85,18 +85,18 @@ Enter a **Feed** **Name** for your integration feed. This field is required. The
 
 After you select the table, the feed settings open with these options:
 
-1. **Name:** Fluent Forms gives the integration a default name. Change it at any time.
+1. **Feed Name:** Fluent Forms gives the integration a default name. Change it at any time.
 2. **Airtable Configuration:** Use the Arrow Icon to select the **Base** and **Table** that receive your records. You can change them at any time.
 3. **Map Fields:** Link your Airtable fields with the form fields. Use the Shortcode Arrow to select the value for each field.
 4. **Enable Typecast:** Choose whether Airtable converts the submitted values to the matching field types automatically.
 5. **Conditional Logics:** Run the Airtable integration only when your submission values match the conditions you set. See the [Conditional Logic guide](/set-up-forms-with-conditional-logic).
-6. **Enable This Feed:** Check this option to keep the feed enabled so all its actions run.
+6. **Enable this feed:** Turn on this toggle at the top of the feed editor to keep the feed enabled so all its actions run.
 
 Click **Save** when the setup is done. Airtable is now connected to this form.
 
 ![Save Feed Button Integrate Airtable](/images/integrations/other-apps/integrate-airtable/12.-Save-Feed-button-scaled-3.webp)
 
-The **Airtable Integration Feed** now appears in the list. Click the **Settings Icon** to modify it or the **Trash Icon** to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
+The **Airtable Integration Feed** now appears in the list. Click the **Edit** icon to modify it, the **Duplicate** icon to copy it, or the **Trash** icon to delete it. Turn the **Toggle** off to disable the feed, and on to enable it again.
 
 ![Added Airtable Integration Feed](/images/integrations/other-apps/integrate-airtable/13.-Added-Airtable-Integration-Feed-scaled.webp)
 

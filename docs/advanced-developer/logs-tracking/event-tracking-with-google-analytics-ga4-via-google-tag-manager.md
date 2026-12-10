@@ -7,7 +7,7 @@ description: "Fluent Forms integrates with Google Analytics (GA4) through Google
 **Fluent Forms** integrates with **Google Analytics (GA4)** through **Google Tag Manager (GTM)**. This setup helps you track form engagement and improve conversions. This guide applies to GA4.
 
 > [!Note]
-> This GTM and GA4 setup tracks **standard forms**. The snippet in this guide looks for the `frm-fluent-form` class, which [Conversational Forms](/create-a-conversational-form) do not use, so it does not track them.
+> This GTM and GA4 setup is built for forms embedded in your pages. The snippet in this guide looks for the `frm-fluent-form` class and listens for the `fluentform_submission_success` event. A [Conversational Form](/create-a-conversational-form) opened on its own full-page URL does not load your theme's header, so your GTM container (and this tracking) does not run there. Test conversational forms that you embed in a page before you rely on the data.
 
 ## Overview
 

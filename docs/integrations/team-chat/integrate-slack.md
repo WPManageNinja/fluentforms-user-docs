@@ -33,7 +33,7 @@ The feed settings open with these options:
 - **Feed Name:** Enter a name for your Slack feed.
 - **Slack Title:** Enter the text that appears as the notification title in your Slack channel.
 - **Webhook URL:** Enter the **Webhook URL** of the Slack channel that receives the notification. To get it, follow the steps in [Get the Webhook URL from Slack](#getting-webhook-url-from-slack).
-- **Select Fields (Pro):** Check the input fields whose information you want to send to the Slack channel. Check **Check All** to select every field at once.
+- **Select Fields (Pro):** Check the input fields whose information you want to send to the Slack channel. Check **Check all** to select every field at once.
 - **Slack Footer message:** Enter the text that appears as the footer of the notification.
 
 ![Slack Feed Settings](/images/integrations/team-chat/integrate-slack/slack-feed-settings.webp)
