@@ -8,6 +8,9 @@ The **Frontend Entry View** feature lets users or admins view a submitted form t
 
 You control who can view these entries: only the person who submitted the form, other admins, or anyone with the link. To display entries publicly in a table instead, see [Show Fluent Forms Entries in Frontend using Ninja Tables](/show-entries-in-frontend-using-ninja-tables).
 
+> [!Note]
+> **Front End Entry View** is a **Pro** feature. See [Upgrade to Fluent Forms Pro Add-on](/upgrade-to-pro-add-on).
+
 This article shows you how to enable the frontend entry view and share the view link with the form submitter.
 
 ## Enable Frontend Entry View
@@ -20,9 +23,9 @@ Turn on the **Enable Front End View of User Submission** toggle. More options ap
 
 Add a paragraph with the visual editor or code editor, and style it as you like. You can include media files or [shortcodes](/shortcodes-in-confirmation-settings) to personalize the content.
 
-### Only Submitter or Admin Can View
+### Enable Restriction
 
-Check **Only Submitter or Admin Can View** to limit the submission to the **form submitter** or an **admin**. If you leave it unchecked, **anyone with the link** can view the entry.
+Under **Enable Restriction**, check **Only Submitter or Admin Can View** to limit the submission to the **form submitter** or an **admin**. If you leave it unchecked, **anyone with the link** can view the entry. The line below the checkbox shows which rule is active.
 
 ### Background Color
 

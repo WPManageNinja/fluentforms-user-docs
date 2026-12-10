@@ -16,6 +16,7 @@ Global filters at the top of the **Reports** page refine the data in all charts.
 
 - **All Forms:** View data for all of your forms, or select a specific one.
 - **Date Range:** Select a predefined time period (for example, Last 6 months) or set a custom date range. By default, the reports show the last 30 days, based on your site's timezone.
+- **Download report:** Click **Download report** to save the current report as a PDF. This button appears when the [Fluent Forms PDF Generator](/pdf-module) add-on is active.
 
 ### Overview
 
@@ -45,13 +46,11 @@ The dashboard has several charts to help you interpret your form data.
 ![Reports Dashboard Overview step](/images/managing-submissions/reports/reports-dashboard-overview/3-1-scaled.webp)
 
 > [!Note]
-> To see **Views** data, turn off **Disable Form Analytics** in **Global Settings**. When this setting is on, **Views** does not appear in your Reports dashboard.
+> To collect **Views** data, keep **Disable Form Analytics** turned off. Find it in **Global Settings** > **Data & Privacy**. When this setting is on, Fluent Forms stops recording form views.
 
 ![1536x273](/images/managing-submissions/reports/reports-dashboard-overview/image-1-1536x273-1.webp)
 
 **Submission Timeline Patterns (Pro):** A heatmap that shows when your audience is most active. Each row is a day of the week, and each column is an hour of the day. Darker blocks mean more submissions, as the **Low** to **High** legend shows.
-
-Use the **AM (12-11)** or **PM (12-11)** toggles at the top right to focus on specific time periods.
 
 **API Logs:** Monitors the status of your third-party integrations. Filter the view by status:
 

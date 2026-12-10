@@ -39,9 +39,11 @@ The page shows visual data for choice fields such as **checkboxes**, **dropdowns
 
 ![Chart Fluent Forms](/images/managing-submissions/entries/visual-representation-of-form-entries/chart-05.webp)
 
-Use the chart icons to switch between **Pie chart**, **Bar chart**, and **Horizontal bar chart**. Click **Print Report** to print the report.
+Use the chart icons to switch between **Pie chart**, **Bar chart**, and **Horizontal bar chart**. Click **Print report** to print the report.
 
-The **Other info** sections show the total number of form entries, the browser used during submission, and the device name. Use the **Filter Data by Status** checkboxes (Unread, Read, Favorites, and Spam) to refine the report. Click **View Regular Entries** to return to the entries table.
+The **Submission Stats** card shows **Total Entries**, **Unread Entries**, and **Read Entries** with a submission chart. Use its date range picker to view the stats for a specific period.
+
+The **Other Info** section shows the total number of form entries, the browser used during submission, and the device name. Use the **Filter Data by Status** checkboxes (Unread, Read, Favorites, and Spam) to refine the report. Click **View Regular Entries** to return to the entries table.
 
 ![Print Report](/images/managing-submissions/entries/visual-representation-of-form-entries/print-report-06-scaled.webp)
 

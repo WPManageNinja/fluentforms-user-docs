@@ -21,7 +21,7 @@ Turn on the toggle to activate the approval functionality.
 
 ## Configuring Global Settings
 
-Click **Global Settings** in the top menu, then click **Admin approval** in the left sidebar. Here you manage approval notifications. Choose from these options, as shown in the screenshot below:
+Click the **Global Settings** (gear) icon at the top right, then click **Admin Approval** in the left sidebar. Here you manage approval notifications. Choose from these options, as shown in the screenshot below:
 
 **A. Send Email Notification:** Choose **Site Admin** or **Custom Email** as the recipient.
 
@@ -56,14 +56,13 @@ To enable Admin Approval for a form, follow these steps:
 When you decline a submission, Fluent Forms can send an **email notification** to the user. To enable it:
 
 1. Make sure your form includes an email field.
-2. Select that field from the dropdown. Leave it empty to send no notification.
-3. Configure the **Declined Submission Notification** settings.
-4. Customize the **email subject** and **body**. The body supports Raw HTML format.
-5. Check the option to **Send an Email** in RAW HTML Format if you want it.
+2. Under **Declined Submission Notification**, select that field from the **Select an email field** dropdown. Leave it empty to send no notification.
+3. Fill in the **Declined Email Subject** and the **Declined Email Body**.
+4. Check **Send Email as RAW HTML Format** if you want to send the body as raw HTML.
 
 ## Disabling Admin Approval for Logged-In Users
 
-To approve submissions from logged-in users automatically, check **Disable Admin Approval for Logged in users**. Users with authenticated accounts then bypass the approval process.
+To approve submissions from logged-in users automatically, keep **Disable Admin Approval for Logged in users** checked. This option is on by default, so logged-in users bypass the approval process. Uncheck it to hold every submission for approval.
 
 Click **Save** to save the settings.
 

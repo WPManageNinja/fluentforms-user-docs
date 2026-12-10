@@ -18,7 +18,7 @@ On forms with payments, you can also filter by payment status and payment method
 
 Click the **Search** icon in the table toolbar to find specific form entries. The global **Entries** screen shows the last 30 days by default.
 
-To bring in entries from another source, go to **Tools** > **Import Entries**. To learn more, see [Importing Entries in Fluent Forms](/importing-entries).
+To bring in entries from another source, go to **More** > **Tools** > **Import Entries**. To learn more, see [Importing Entries in Fluent Forms](/importing-entries).
 
 ![Entries Dashboards Fluent Forms](/images/managing-submissions/entries/managing-entries/entries-dashboards-scaled.webp)
 
@@ -68,7 +68,7 @@ With submitted entries, you can manage, highlight, edit, and process them indivi
 
 **Status tabs:** The tabs above the table show **All**, **Unread**, **Read**, **Favorites**, **Spam**, and **Trashed** entries. Click a tab to sort your entries.
 
-**Advanced Filter:** For more specific filtering, turn on the **Advanced Filter** with the toggle button. For a focused walkthrough, see [How to Search and Filter Form Entries](/search-and-filter-form-entries). Then click **Add** to set your filter options. You can filter entries by **Inputs**, **User**, and **Entry Attributes**. Click **Filter** to apply them.
+**Advanced Filter:** On a form's **Entries** page, turn on the **Advanced Filter** with the toggle button. For a focused walkthrough, see [How to Search and Filter Form Entries](/search-and-filter-form-entries). Then click **Add** to set your filter options. You can filter entries by **Inputs**, **User**, and **Entry Attributes**. Click **Filter** to apply them.
 
 Conditions inside a group are joined with AND. Click **Add OR Group** to add another group of conditions. To remove a filter, click the **Delete** icon. To **clear** **all filters** at once, click **Clear Filters**.
 
@@ -80,11 +80,15 @@ Conditions inside a group are joined with AND. Click **Add OR Group** to add ano
 
 **Date Range:** Select a specific date or date range at the top of the page to filter your entries.
 
-To view the details of an entry, click its ID. To mark an entry as a favorite, click its **star** icon. To switch to a denser table, use the **Compact View** option. Use the **With Notes** filter to show only entries that have notes.
+**More actions:** On a form's **Entries** page, the **three-dot** menu at the top right opens the [Visual Report](/visual-representation-of-form-entries) and the **Import** screen for that form.
+
+To view the details of an entry, click its ID. To mark an entry as a favorite, click its **star** icon. To switch to a denser table, click the **Compact View** icon in the table toolbar.
 
 ### Bulk Actions and Row Actions
 
-Select one or more entries with the checkboxes, then choose an action from the **Select bulk action** dropdown. Actions include marking entries as **Read**, **Unread**, **Spam**, or **Trashed**, adding or removing **Favorites**, **Print Entries**, **Resend Notifications** (Pro), and **Delete Permanently**.
+Select one or more entries with the checkboxes, then choose an action from the **Select bulk action** dropdown and click **Apply**. Under **Statuses**, you can mark entries as **Read**, **Unread**, **Spam**, or **Trashed**. Under **Other**, you can **Delete Permanently**.
+
+On a single form's **Entries** page, the **Other** group also has **Mark as Favorites**, **Remove from Favorites**, and **Print Entries**. **Resend Notifications** (Pro) appears there too when the form has at least one active email notification.
 
 To act on a single entry, click the **three-dot** menu at the end of the row. You can move an entry to the trash with **Move to Trash**, bring it back with **Restore**, or delete it permanently from the **Trashed** tab.
 
@@ -131,11 +135,11 @@ To export from a form's **Entries** page, click **Export** at the top, then choo
 
 ![Export options on the Entries page](/images/managing-submissions/entries/managing-entries/unnamed-5.webp)
 
-The **Export** button appears on a form's **Entries** page, not on the global **Entries** screen. It opens a **Select fields for export** dialog with **Select All** and **Other Fields**. 
+The **Export** button appears on a form's **Entries** page, not on the global **Entries** screen. It opens a **Select fields for export** dialog with **Select All** and **Other Fields**. Check **With Notes** to add each entry's submission notes to the file. The export includes every entry that matches the current filters.
 
 If you don't select any fields, Fluent Forms exports the default entry columns instead of every field in the form.
 
-To export without opening the form, go to **Tools** in the top navigation bar and click **Export Entries** in the left menu. On the **Export Submission Data** card, choose the form from the **Select Form** dropdown. 
+To export without opening the form, go to **More** > **Tools** in the top navigation bar and click **Export Entries** in the left menu. On the **Export Submission Data** card, choose the form from the **Select Form** dropdown. 
 
 Then select a **File Type**: **CSV**, **Excel (xslx)**, **ODS**, or **JSON (.json) Data**. Click **Export Entries** to download the file. This page has no field selection.
 

@@ -8,6 +8,9 @@ Some forms don’t need to keep data for long, like weekly bookings, surveys, or
 
 You can delete entries right after submission or after a set number of days. This keeps your data tidy and your site running smoothly.
 
+> [!Note]
+> **Compliance Settings** is a **Pro** feature. See [Upgrade to Fluent Forms Pro Add-on](/upgrade-to-pro-add-on).
+
 ## Accessing the Compliance Settings
 
 First, open the settings panel for the form you want to configure. In your WordPress dashboard, go to **Fluent Forms** > **Forms**. Click the **Settings** (gear) icon on the form's row, or open the form and click **Configuration** in the top bar.

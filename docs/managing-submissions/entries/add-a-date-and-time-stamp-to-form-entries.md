@@ -10,9 +10,9 @@ This guide shows you how to check the default timestamp and add a custom date an
 
 ## Check Default Timestamps
 
-Open the [Entries](/managing-entries) section in your Fluent Forms dashboard. Each submission shows a **Time** column with when the form was submitted, such as "4 minutes ago". The single entry page shows **Date Submitted** and **Submitted On**.
+Open the [Entries](/managing-entries) section in your Fluent Forms dashboard. Each submission shows a **Time** column with when the form was submitted, such as "4 minutes ago". The single entry page shows the full date and time under **Submitted On**.
 
-Hover over the timestamp to see the exact **month**, **day**, and **time**.
+Hover over the timestamp to see the exact **date** and **time**.
 
 ![Defualt Date And Time](/images/managing-submissions/entries/add-a-date-and-time-stamp-to-form-entries/defualt-date-and-time-01-scaled.webp)
 
@@ -22,12 +22,12 @@ To add a custom timestamp, open the form editor and add a [Hidden Field](/hidden
 
 ![Hidden Field](/images/managing-submissions/entries/add-a-date-and-time-stamp-to-form-entries/Hidden-field-02-scaled.webp)
 
-Click the **three-dot menu** in the **Input Customization** section. Select one of the predefined formats:
+Select the field, open the **Customize** tab, and click the **three-dot menu** in the **Default Value** box. Select one of the predefined formats:
 
 - **Date (mm/dd/yyyy)**
 - **Date (dd/mm/yyyy)**
 
-Then click **Save Form**.
+Then click **Save**.
 
 ![a Date and Time Stamp to Form Entries step](/images/managing-submissions/entries/add-a-date-and-time-stamp-to-form-entries/03-1-scaled.webp)
 
