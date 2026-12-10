@@ -71,7 +71,7 @@ This option sets where the **Error Message** of your **Input Fields** appears. Y
 
 ![Error Message Option](/images/design-styling/form-layout-settings/7.-Error-message-option.webp)
 
-In this example, **Below Input Fields** is selected. The **Error Message** appears below the **Email** field because the email address is invalid.
+In this example, **Below Input Fields** is selected. The **Error Message** "This field is required." appears below each required field.
 
 ![Preview Error Message Form Layout Settings](/images/design-styling/form-layout-settings/8.-preview-of-error-message.webp)
 
@@ -85,6 +85,6 @@ This option sets the **Asterisk Marker Position** for **Required** **Input Field
 
 ![Asterisk Position Option](/images/design-styling/form-layout-settings/9.-Asterisk-position-option.webp)
 
-In this example, **Right to Label** is selected. The **Asterisk ( * )** appears right next to the required fields, **Email** and **Country**.
+In this example, **Right to Label** is selected. The **Asterisk ( * )** appears right next to the labels of the required fields, **First Name** and **Email**.
 
 ![Preview Asterisk Marker Position Form Layout Settings](/images/design-styling/form-layout-settings/10.-preview-of-asterisk-marker-position.webp)

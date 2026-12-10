@@ -32,7 +32,7 @@ After you add the field, hover over it and click the **Pencil Icon**. The **Cust
 
 - Advanced Options
 
-![Ad 4nxcfzlitbhlasejrzhrss Etwgfmnrggbzuxeqthf4hw Fg6ukornuryjmytbjc1yqrzx462ljymx59rsvlwn1tg3mdtto03](/images/form-fields/advanced-fields/action-hook-field/AD_4nXcfzLitBhLasEJrZHRSs-EtWGfmnRGGbzuXeqthf4HW-fG6ukOrNURYJMYtbJC1YqrZx462LjYmx59rSvlwn1tg3mDTtO03_DasAJg-zAgMmmu7_15sDP-BkzggW0i9EK-AKzCWFQ.png)
+![Action Hook field Customize tab](/images/form-fields/advanced-fields/action-hook-field/AD_4nXcfzLitBhLasEJrZHRSs-EtWGfmnRGGbzuXeqthf4HW-fG6ukOrNURYJMYtbJC1YqrZx462LjYmx59rSvlwn1tg3mDTtO03_DasAJg-zAgMmmu7_15sDP-BkzggW0i9EK-AKzCWFQ.png)
 
 ### Action Hook Input Options
 
@@ -40,12 +40,14 @@ These options in the **Customize** tab configure the **Action Hook** field.
 
 **A. Hook Name:** Enter a unique hook name to trigger custom functionality at this location.
 
-You get one parameter to work with: $form.
+Your function receives one parameter: `$form`. For example, if the **Hook Name** is `YOUR_CUSTOM_HOOK_NAME`:
 
-add_action(‘HOOK_NAME’, ‘your_function_name’, 10, 3 );
-function your_function_name( $form ) {
-  // do whatever you want
+```php
+add_action('YOUR_CUSTOM_HOOK_NAME', 'your_function_name', 10, 1);
+function your_function_name($form) {
+    // do whatever you want
 }
+```
 
 ![Action Hook Options](/images/form-fields/advanced-fields/action-hook-field/action-Hook-options-04.png)
 

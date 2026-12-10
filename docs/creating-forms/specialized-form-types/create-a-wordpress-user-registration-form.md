@@ -50,20 +50,21 @@ Click **Add New Integration** and select **User Registration or Update Integrati
 The feed settings page opens. Set up the **Name**, **Password**, and **Email Address** fields and the other options:
 
 * **Name:** Enter a name for the registration feed.
-* **Service:** Select the type of service for the feed, **User Registration** or **User Update**.
-* **Map Fields:** Link your **user registration or user update fields** to the **Form Fields**. Use the **Shortcode Arrow** to select the **value** for each form field.
+* **Services:** Select the type of service for the feed, **User Registration** or **User Update**.
+* **Map Fields:** Link your **user registration fields** to the **Form Fields**. Select your email field in the **Email Address** dropdown (required). **Username** is optional; leave it empty to use the email as the username. For **First Name**, **Last Name**, and **Password**, click the **Add Shortcodes** button (`{ }`) to select the form field value. Leave **Password** empty to auto-generate one.
 * **Default User Role:** Select the user role assigned at registration.
 * **User Meta:** Add custom user meta fields. In the first column, type the **meta key**. In the second column, select the corresponding **form field value**. Click the **Plus Icon** to add more meta keys.
-* **Auto Login:** Enable **Allow the user to log in automatically after registration** to log users in right after they submit the form.
+* **ACF Plugin Mapping** and **Metabox Meta Mapping:** These sections appear when the ACF or Meta Box plugin is active. Use them to map form fields to the plugin's user fields.
+* **Auto Login:** Enable **Allow the user login automatically after registration** to log users in right after they submit the form.
 * **Email Notification:** Enable **Send default WordPress welcome email to user after registration** to send the default WordPress welcome email.
-* **Form Validation:** Enable this option to prevent duplicate registrations. It checks whether the user already exists in the database.
+* **Form Validation:** Enable **Do not submit the form if user already exist in Database** to prevent duplicate registrations.
 * **Conditional Logics:** Run the User Registration feed only when your submission values match your conditional logic. To learn more, read [Set up Forms with Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic).
-* **Status:** Enable this option to activate the integration.
+* **Enable This feed:** Use the toggle at the top of the feed page to turn the feed on or off.
 
 > [!Note]
 > The **User Meta** key must match the form field’s **name attribute**.
 
-Click **Save**. The feed is now part of this form, and users can register and update in a single form.
+Click **Save**. The feed is now part of this form.
 
 ![Registration feed](/images/creating-forms/specialized-form-types/create-a-wordpress-user-registration-form/Add-New-User-Registration-Integration-Feed-Fluent-Forms-02-26-2025_05_17_PM-scaled.webp)
 
@@ -79,4 +80,4 @@ Open the **Entries** section of this form to see the contacts added through the 
 
 ![Registration preview](/images/creating-forms/specialized-form-types/create-a-wordpress-user-registration-form/demo-08-scaled.webp)
 
-Your form now registers and updates users.
+Your form now registers new WordPress users. To let logged-in users edit their profile, see [Create a WordPress User Update Form](/create-a-wordpress-user-update-form).

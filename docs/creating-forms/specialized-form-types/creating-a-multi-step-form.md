@@ -60,12 +60,12 @@ The **Progress Indicator** setting controls how step progress shows at the top o
 
 ### Animation & Page Controls
 
-- **Animation Type:** Choose the transition style when moving between steps (**Slide Left/Right**, **Fade In/Out**, **Slide Down/Up**, or **None**).
+- **Animation type:** Choose the transition style when moving between steps (**Slide Left/Right**, **Fade In/Out**, **Slide Down/Up**, or **None**).
 - **Step Titles:** Enter your own text labels for **Step 1**, **Step 2**, and so on, to replace the default step text.
 - **Disable auto focus when changing each page:** Check this to stop the page from scrolling to the top of the form when a user changes steps.
 - **Enable auto page change for single radio field:** When enabled, the form moves to the next step as soon as a user selects an option in the last radio field of the current step.
-- **Enable Per-step data save (Save and Continue):** Saves each step as the user proceeds, so they can resume the form later.
-- **Resume Step from last form session:** Shows visitors the step where they left off. This option appears only after you enable **Per-step data save**.
+- **Enable Per step data save (Save and Continue):** Saves each step as the user proceeds, so they can resume the form later.
+- **Resume Step from last form session:** Shows visitors the step where they left off. This option appears only after you check **Enable Per step data save**.
 
 > [!Tip]
 > If your site has a sticky header menu, the form may hide beneath it while auto-scroll is on. See [Set Scroll Offset of Form Steps](/set-scroll-offset-of-form-steps).

@@ -14,11 +14,15 @@ This guide shows you how to apply custom CSS and JavaScript to your forms. You c
 
 ## Accessing Custom CSS/JS Settings
 
-Go to **Forms** in the top menu and click **Edit** on your form to open the **Editor** page.
+Go to **Forms** in the top menu and click the title of your form to open the **Editor** page.
 
 ![Edit Fluent Forms Styling/Custom CSS](/images/design-styling/stylingcustom-css/Form-Edit-1-scaled.webp)
 
-Click **Configuration** in the top bar, expand **Appearance** in the left rail, and select **Custom CSS & JS**. You see a field for custom CSS and your form's **unique class** (for example, `.fluent_form_40`).
+Click **Configuration** in the top bar, expand **Appearance** in the left rail, and select **Custom CSS & JS**. The screen has these sections:
+
+* **Custom CSS:** Write CSS for this form only. The section shows your form's **unique class** (for example, `.fluent_form_40`). You can also use `.fluent_form_FF_ID`, where `FF_ID` is replaced with your form ID. Do not include `<style></style>` tags.
+* **Custom Javascript:** Add JavaScript that runs after the form loads. Use the `$form` variable to work with the form's jQuery object. Do not include `<script></script>` tags. Custom JavaScript does not work on conversational forms.
+* **Extra CSS Form Class (Pro):** Add your own class to the form wrapper, so you can target the form from your theme or a global stylesheet.
 
 ![Fluent Forms Styling/Custom CSS step](/images/design-styling/stylingcustom-css/02-5-scaled.webp)
 

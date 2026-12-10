@@ -27,7 +27,13 @@ The **Elements** tab styles each part of the form. Use **Style Preset** to choos
 
 ![Official Form Styler of Fluent Forms step](/images/design-styling/official-form-styler/02-6-scaled.webp)
 
-To customize the look yourself, choose **Custom (Advanced Customization)**. This unlocks the **Label Style**, **Placeholder**, **Inputs & Text Area**, **Radio & Checkbox**, **Submit Button**, and **Container** sections below the presets. Click **Reset** to return to the preset defaults. Click **Export** to download your style and reuse it on another form.
+To customize the look yourself, choose **Custom (Advanced Customization)**. This unlocks the **Label Style**, **Placeholder**, **Inputs & Text Area**, **Radio & Checkbox**, and **Submit Button** sections below the presets. Click **Reset** to return to the preset defaults. Click **Export** to download your style and reuse it on another form.
+
+To adjust a ready-made preset instead, select it and check **Customize Selected Preset**. The same sections open with the preset's styles as the starting point.
+
+The **Container** section is always available, even when you use a preset.
+
+Some sections appear only when your form has the matching field: **Custom Html & Section Break**, **Grid Table Style**, **Range Slider Style**, **Net Promoter Style**, **Payment Summary Style**, **Payment Coupon Style**, **Multi Page - Header Style**, **Multi Page - Next Button Style**, **Multi Page - Previous Button Style**, and **Image or File Button Style**.
 
 **Label Style:** Open **Label Style** to change the color of the field labels. You can also set typography: font size, font weight, text decoration, line height, and letter spacing.
 
@@ -47,11 +53,11 @@ Switch between the **Normal** and **Focus** tabs to style each state. The **Focu
 
 **Radio & Checkbox:** Open **Radio & Checkbox**. When you enable **Smart UI**, you see three styling options for the radio and checkbox fields. Define the border, item, and background colors for the checked state.
 
-To add a **Custom Border**, check **Use Custom Border Style**.
+To add a **Custom Border**, turn on **Use custom Border style**.
 
 ![General Tab Customize Style](/images/design-styling/official-form-styler/Genral-tab-customize-style-1-scaled.webp)
 
-**Image or File Button Style:** Customize the image or file button to match your site’s design. You can set the background color, text color, typography, and border options, and add box shadows.
+**Image or File Button Style:** This section appears when your form has a file or image upload field. Customize the upload button to match your site’s design. You can set the text color, background color, alignment, width, padding, typography, and border options, and add box shadows.
 
 These options apply to both the **Normal** state and the **Hover** state.
 

@@ -11,16 +11,16 @@ This guide shows you how to create a **Post Form**, map its fields with a Post F
 > [!Note]
 > **Post Form** requires **Fluent Forms Pro**. See [Upgrade to Fluent Forms Pro Add-on](/upgrade-to-pro-add-on).
 
-## Enable the Advanced Post/CPT Creation Module
+## Enable the Post/CPT Creation Module
 
 > [!Note]
-> Before you create a **Post Form**, enable the **Advanced Post/CPT Creation** module. Without it, **Post Fields** will not appear under **Input Fields** in the Form Builder.
+> Before you create a **Post Form**, enable the **Post/CPT Creation** module. Without it, **Post Fields** will not appear under **Input Fields** in the Form Builder.
 
 To enable the module:
 
 1. Click **Integrations** in the Fluent Forms top bar.
 2. Open the **WP Core Modules** tab.
-3. Find **Advanced Post/CPT Creation**, or search for it.
+3. Find **Post/CPT Creation**, or search for it.
 4. Turn on the **Toggle**.
 
 ![Enable post module](/images/creating-forms/specialized-form-types/create-a-post-form/1.-Enable-PostCPT-Creation-option-scaled.webp)
@@ -34,7 +34,7 @@ From your **WordPress Dashboard**, go to **Fluent Forms → Forms** and click **
 The **Create A New Form** window opens. Click **Create a Post Form**.
 
 > [!Note]
-> The **Create a Post Form** option appears only after you enable **Advanced Post/CPT Creation** under **Integrations**. See [Enable the Advanced Post/CPT Creation Module](#enable-the-advanced-postcpt-creation-module) above.
+> The **Create a Post Form** option appears only after you enable **Post/CPT Creation** under **Integrations**. See [Enable the Post/CPT Creation Module](#enable-the-post-cpt-creation-module) above.
 
 ![Create post form](/images/creating-forms/specialized-form-types/create-a-post-form/3.-Create-a-Post-Form-scaled.webp)
 
@@ -108,21 +108,21 @@ The feed settings page opens. It has these options:
 
 * **Feed Name:** Name your Post Feed so you can find it later. You can change the name anytime.
 * **Post Type:** You cannot change the Post Type here, so select it at the start of form creation.
-* **Submission Type:** Select **New Post** or **Update Post**.
-* **Allow Logged out user to create Posts:** Keep **Allowed** checked so visitors who are not logged in can submit the form. Uncheck it to require login.
+* **Submission Type:** Select **New Post** or **Update Post**. For **Update Post**, only one feed works per form; if you add more, the first one runs.
+* **Allow Logged out user to create posts:** Keep **Allowed** checked so visitors who are not logged in can submit the form. Uncheck it to require login.
 * **Post Status:** Select **Draft**, **Pending**, **Private**, or **Publish**.
 * **Comment Status and Post Format:** Select the comment status, **Open** or **Close**, and choose the post format.
 * **Default Category:** Select a default category from the post categories on your WordPress site.
-* **Post Fields Mapping:** Link your **Post Fields** to the **Form Fields**. Use the **Three-Dot** button on the right to select the **value** for each form field from the **Post Fields Shortcode**.
+* **Post Fields Mapping:** Link your **Post Fields** to the **Form Fields**. Click the **Add Shortcodes** button (`{ }`) on the right of each row to select the **value** for each form field. Taxonomy fields and the featured image map automatically from your form fields.
 * **Meta Fields Mapping:** Save extra post data beyond title, content, and taxonomies. Post meta stores custom information on each WordPress post created from your form.
 
 * **Add Meta Field:** Click **+ Add Meta Field** in the **Meta Fields Mapping** section.
 * **Meta key:** Enter the WordPress meta key (for example, from ACF **Field Name** or your custom field slug).
-* **Form field:** Use the **three-dot** button to map a form field value to that meta key.
+* **Form field:** Click the **Add Shortcodes** button (`{ }`) to map a form field value to that meta key.
 
 Complete **Post Fields Mapping** first, then add custom meta fields. If you use **ACF**, **Meta Box**, or **JetEngine**, extra mapping sections may appear in the same feed. For the full setup with custom field plugins, see [Mapping Meta Fields with Meta Keys in Fluent Forms](/mapping-meta-fields-with-meta-keys).
 
-The last option is **Enable Conditional Logic**. It runs this Post Feed only when your conditions are met. See [Conditional Email Notification in Fluent Forms](/conditional-email-notification).
+The last option, under **Conditional Logics**, is **Enable conditional logic**. It runs this Post Feed only when your conditions are met. See [Set Up Forms With Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic).
 
 Click **Save** to save your Post Feed configuration.
 
@@ -138,7 +138,7 @@ Click **Save** to save your changes.
 
 To preview the form, click the **Preview** (eye) icon.
 
-To display the form on your site, click the copy icon next to the **Shortcode** in the top bar.
+To display the form on your site, click the copy icon next to the **Shortcode** in the top bar. You can also click the **Embed in a page** icon (`</>`) to add the form to an existing page or a new page.
 
 ![Save post form](/images/creating-forms/specialized-form-types/create-a-post-form/14.-Save-Form-scaled.webp)
 

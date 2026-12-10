@@ -19,7 +19,7 @@ Click **Integrations** in the Fluent Forms top bar and search for the **[Quiz Mo
 
 ## Create Your Quiz Questions
 
-Use the [Radio Field](/radio-field) to write your quiz questions. Give each question several answer options. Then customize each question and its options in the **Customize** tab.
+Use the [Radio Field](/radio-field) to write your quiz questions. Give each question several answer options. Then customize each question and its options in the **Customize** tab. Check **Show Values** so you can set a value for each answer.
 
 ![Quiz question field](/images/creating-forms/specialized-form-types/creating-a-personality-quiz-form/question-02-scaled.webp)
 
@@ -31,7 +31,7 @@ Add the **Quiz Score** field to calculate results. Search for it in the **Input 
 
 ## Configure Personality Quiz Settings
 
-Open the **Customize** tab of the quiz score field and set **Score Type** to **Personality Quiz**.
+Open the **Customize** tab of the quiz score field and set **Select Score Type** to **Personality Quiz**.
 
 ![Quiz answer options](/images/creating-forms/specialized-form-types/creating-a-personality-quiz-form/unnamed-1-3.webp)
 
@@ -39,10 +39,10 @@ Open the **Customize** tab of the quiz score field and set **Score Type** to **P
 
 After you set the Personality Quiz mode:
 
-- On the left side, add your Personality Types and define the result for each type.
-- On the right side, assign each answer option a value that matches a personality type.
+- In the **Quiz Score** field, add your types under **Personality Types**. The first column is the label and the second column is the value. Use the plus and minus icons to add or remove types, or click **Bulk Edit**.
+- In each **Radio Field** question, set each answer's value to the value of the personality type it stands for.
 
-Fluent Forms uses this mapping to calculate which personality type best fits the user's selections.
+Fluent Forms adds up the answers for each personality type. The type with the highest score becomes the result.
 
 ![Personality quiz type](/images/creating-forms/specialized-form-types/creating-a-personality-quiz-form/personality-quiz-type-04-scaled.webp)
 
@@ -50,7 +50,10 @@ Fluent Forms uses this mapping to calculate which personality type best fits the
 
 Click **Configuration** in the top bar of your form, then select **Quiz Settings** from the left menu.
 
-Check that all your **Radio Field** questions are included and configured correctly. Click **Save**.
+1. Turn on **Enable Quiz Module**.
+2. Keep **Show Result on confirmation page** checked to add the result to the confirmation message. You can also check **Randomize Questions** or **Randomize Options**.
+3. Under **Quiz Questions**, turn on the toggle for each question you want to count.
+4. Click **Save**.
 
 ![Quiz settings](/images/creating-forms/specialized-form-types/creating-a-personality-quiz-form/quiz-setting-enable-05-scaled.webp)
 

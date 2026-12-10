@@ -54,9 +54,9 @@ Turns a Radio or checkbox list into an inline horizontal list, not evenly spaced
 
 ### ff_scrolled_text
 
-Converts an HTML field into a box with a fixed height. The box shows a scroll bar when the text is long.
+Converts a Custom HTML field or a [section break](/section-break) into a box with a fixed height (200px). The box shows a scroll bar when the text is long.
 
-Use it to show a large amount of content, such as a Terms of Service agreement, without linking to it or making the form very long. This class works only on [section breaks](/section-break) and with any form label position setting.
+Use it to show a large amount of content, such as a Terms of Service agreement, without linking to it or making the form very long. It works with any form label position setting.
 
 ![Scroll Text](/images/design-styling/use-css-ready-classes/scroll-text-03-scaled.webp)
 

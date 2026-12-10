@@ -39,10 +39,11 @@ The feed settings page opens. Set **Services** to **User Update**, name the feed
 
 * **Name:** Enter a name for the user update feed.
 * **Services:** Select the type of service for the feed. Here, choose **User Update**.
-* **Map Fields:** Link your **user update fields** to the **Form Fields**. Use the **Shortcode Arrow** to select the **value** for each form field.
+* **Map Fields:** Link your **user update fields** to the **Form Fields**. You can map **Username**, **Email Address**, **First Name**, **Last Name**, **Nickname**, **Website Url**, **Biographical Info**, **Password**, and **Repeat Password**. Click the **Add Shortcodes** button (`{ }`) next to each one to select the form field value. All of them are optional.
 * **User Meta:** Add custom user meta fields. In the first column, type the **meta key**. In the second column, select the corresponding **form field value**. Click the **Plus Icon** to add more meta keys.
-* **Conditional Logic:** Run the feed only when your conditions match. To learn more, see [Set Up Forms With Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic).
-* **Status:** Enable this option to activate the integration.
+* **ACF Plugin Mapping** and **Metabox Meta Mapping:** These sections appear when the ACF or Meta Box plugin is active. Use them to map form fields to the plugin's user fields.
+* **Conditional Logics:** Run the feed only when your conditions match. To learn more, see [Set Up Forms With Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic).
+* **Enable This feed:** Use the toggle at the top of the feed page to turn the feed on or off. The note under it reminds you that this action runs only if the user is logged in.
 
 > [!Note]
 > The **User Meta** key must match the form field’s **name attribute**.

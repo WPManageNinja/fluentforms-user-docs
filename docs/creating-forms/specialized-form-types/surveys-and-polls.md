@@ -27,13 +27,13 @@ Add input fields to build your survey or poll, such as:
 
 These fields define the structure of your survey or poll.
 
-![Enable survey module](/images/creating-forms/specialized-form-types/surveys-and-polls/01-scaled-2.webp)
+![Survey form in the editor](/images/creating-forms/specialized-form-types/surveys-and-polls/01-scaled-2.webp)
 
 ## Configuring Survey Settings
 
 Click **Configuration** in the top bar of your form, open **Privacy & Data** from the left menu, and select **Survey Analytics**.
 
-![Add new form](/images/creating-forms/specialized-form-types/surveys-and-polls/02-1-scaled.webp)
+![Survey Analytics settings](/images/creating-forms/specialized-form-types/surveys-and-polls/02-1-scaled.webp)
 
 Turn on **Show Survey Results after Submission** to let respondents see the combined results after they submit the form.
 
@@ -44,13 +44,15 @@ Under **Result Display Options**, choose what to show:
 
 Click **Save**.
 
-![Survey form fields](/images/creating-forms/specialized-form-types/surveys-and-polls/03-1-scaled-2.webp)
+![Survey result display options](/images/creating-forms/specialized-form-types/surveys-and-polls/03-1-scaled-2.webp)
 
 Copy the form's shortcode and paste it into a page or post.
 
-After submission, the survey results appear as a **Chart**.
+After submission, the combined results appear below the confirmation message, with a bar for each option.
 
-![Survey settings](/images/creating-forms/specialized-form-types/surveys-and-polls/04-scaled-2.webp)
+To see the results in your dashboard, open the form's **Entries**, click the **More actions** (three-dot) icon at the top right, and select **Visual Report**. It shows a chart and a table for each survey field.
+
+![Survey visual report](/images/creating-forms/specialized-form-types/surveys-and-polls/04-scaled-2.webp)
 
 ## Displaying Survey Results on a Page
 
@@ -85,4 +87,4 @@ Copy this shortcode to show results for multiple fields:
 [fluentform_survey form_id="89" label='yes' counts='yes' field_name='input_radio,checkbox']
 ```
 
-![Survey form preview](/images/creating-forms/specialized-form-types/surveys-and-polls/05.webp)
+![Survey results shortcode preview](/images/creating-forms/specialized-form-types/surveys-and-polls/05.webp)
