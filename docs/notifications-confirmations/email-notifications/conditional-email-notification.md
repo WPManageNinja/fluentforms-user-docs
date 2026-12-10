@@ -8,13 +8,13 @@ description: "Fluent Forms offers the “Conditional Logic” feature, which sen
 
 ## Conditional Email Notification
 
-Go to **Forms** in the top navbar. Click **Edit** on the form where you want to set the conditions to open its **Editor**.
+Go to **Forms** in the top navbar. Click the title of the form where you want to set the conditions to open its **Editor**.
 
 ![Editor Fluent Forms](/images/notifications-confirmations/email-notifications/conditional-email-notification/1.-desired-Form-Editor-scaled.webp)
 
 Click **Configuration** in the top bar and open **Email Notifications** under **Responses** in the left rail.
 
-Turn on the default **Admin Notification** with its toggle. Then click the **Settings Icon** to set conditions.
+Fluent Forms creates an **Admin Notification Email** for each form. It starts as **Inactive**. Turn it on with its toggle, then click the **Edit** (pencil) icon on its row to set conditions.
 
 Or click **Add Notification** to create a new one. To learn how to add a notification to a form, read [Admin & User Email Notifications](/setup-adminuser-email-notifications).
 
@@ -27,13 +27,13 @@ This guide uses the existing notification as an example.
 > [!Note]
 > Conditional logic in email notifications is available in **Fluent Forms Pro**.
 
-On the **Email Notification** settings page of your form, scroll down to **Conditional Logics** and check the **Enable conditional logic** box.
+On the notification settings page, scroll down to **Conditional Logics** and check the **Enable conditional logic** box.
 
 #### Setting Condition/s
 
 When you enable the option, you can set the **Parameter**, its **Operator**, and the corresponding **Value**.
 
-You can also choose whether **All** or **Any** of your conditions must match to send the notification. The selected parameter triggers the action only if the condition is met.
+In the **Send this notification if** dropdown, choose **All** (every condition must match), **Any** (one condition is enough), or **Group** (sets of conditions joined with OR). The notification is sent only when the conditions are met.
 
 - **Parameter:** The first field. Select the **input field** to check against the value.
 - **Operator:** The middle field. Select how to compare the parameter and the value.
@@ -41,7 +41,7 @@ You can also choose whether **All** or **Any** of your conditions must match to 
 
 > For example, select "Email" and "Country" as the parameters, use "contains" and "equal" as the operators, and enter "@gmail.com" and "United States" as the corresponding values. When users from the United States with an email address containing @gmail.com submit the form, Fluent Forms sends the notification to the specified email address.
 
-To add a condition, click the **Plus Icon**. To delete a condition, click the **Minus Icon** in the right corner.
+To add a condition, click the **plus (+)** icon at the end of a row. To delete a condition, click the **trash** icon next to it. Use the **{ }** icon in the value box to insert a smartcode.
 
 Click **Save** to activate the conditions.
 

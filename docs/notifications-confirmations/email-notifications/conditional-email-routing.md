@@ -10,13 +10,13 @@ This guide shows you how to configure **Email Routing** so notifications go to d
 
 ## Conditional Email Routing
 
-Go to **Forms** in the top navbar. Click **Edit** on the form where you want to set the conditions to open its **Editor**.
+Go to **Forms** in the top navbar. Click the title of the form where you want to set the conditions to open its **Editor**.
 
 ![Editor Fluent Forms](/images/notifications-confirmations/email-notifications/conditional-email-routing/1.-desired-Form-Editor-2-scaled.webp)
 
 Click **Configuration** in the top bar and open **Email Notifications** under **Responses** in the left rail.
 
-Turn on the default **Admin Notification** with its toggle. Then click the **Settings Icon** to set conditions.
+Turn on the default **Admin Notification Email** with its toggle. Then click the **Edit** (pencil) icon on its row to set the routing.
 
 Or click **Add Notification** to create a new one. To learn how to add a notification to a form, read [Admin & User Email Notifications](/setup-adminuser-email-notifications).
 
@@ -26,11 +26,11 @@ This guide uses the existing notification as an example.
 
 ### Configuring Email Routing
 
-On the **Email Notification** settings page of your form, select **Configure Routing** from the **Send to** options. Additional options, similar to conditional logic, appear.
+On the notification settings page, select **Configure Routing** from the **Send to** options. A routing rule row appears below it.
 
 #### Setting Condition/s
 
-When you select **Configure Routing**, click **Add a routing rule** to add an **Email Address**, a field to check, its **Operator**, and the corresponding **Value**. The selected parameter triggers the action only if the condition is met.
+Fill in the first rule, then click the **plus (+)** icon (**Add a routing rule**) to add more. Each rule has an **Email Address**, a field to check, an **Operator**, and a **Value**.
 
 Each routing rule reads from left to right:
 
@@ -43,7 +43,7 @@ The notification goes to the address when the condition is met.
 
 > For example, set two email routes "admin@gmail.com" and "moderator@gmail.com", choose "Country" as the field, use "equal" as the operator, and enter "United States" and "Bangladesh" as the values. When users from the United States submit the form, Fluent Forms sends the notification to admin@gmail.com. For users from Bangladesh, it sends the notification to moderator@gmail.com.
 
-To add a condition, click the **Plus Icon**. To delete a condition, click the **Minus Icon** in the right corner.
+To add a rule, click the **plus (+)** icon. To delete a rule, click its **trash** icon (**Remove this routing rule**). The trash icon appears once you have more than one rule.
 
 Click **Save** to activate the conditions.
 

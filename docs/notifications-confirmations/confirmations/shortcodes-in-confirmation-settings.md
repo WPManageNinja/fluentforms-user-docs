@@ -89,7 +89,7 @@ These shortcodes display **form submission details** dynamically.
 
 ## Payment Details
 
-These shortcodes display **transaction details** in emails, confirmation messages, PDFs, and reports.
+These shortcodes display **transaction details** in emails, confirmation messages, PDFs, and reports. The **Payment Details** group, and the payment rows under **Entry Attributes** (`{submission.currency}` to `{submission.payment_total}`), appear only in forms that have payment fields.
 
 | Shortcode | Description |
 | --- | --- |

@@ -12,13 +12,13 @@ description: "Fluent Forms allows you to send a Default/Customized Confirmation 
 
 ## Confirmation Settings
 
-Go to **Forms** in the top navbar and click **Edit** on your form to open the **Editor**. You can also create a new form.
+Go to **Forms** in the top navbar and click the title of your form to open the **Editor**. You can also create a new form.
 
 ![Editor Fluent Forms](/images/notifications-confirmations/confirmations/setup-form-submission-confirmation-message/1.-desired-Form-Editor-4-scaled.webp)
 
 Click **Configuration** in the top bar and open **Confirmation Settings** under **Responses** in the left rail.
 
-Choose one of three **Confirmation Types**:
+Under **Confirmation Type**, choose one of three cards:
 
 **1. Same Page**
 
@@ -26,7 +26,7 @@ Choose one of three **Confirmation Types**:
 
 **3. To a Custom URL**
 
-Click **Save** to save your changes.
+Click **Save** in the top right to save your changes.
 
 ![Confirmation Settings Option](/images/notifications-confirmations/confirmations/setup-form-submission-confirmation-message/2.-Confirmation-Settings-option-scaled.webp)
 
@@ -36,9 +36,9 @@ The sections below explain each confirmation type.
 
 This option is selected by default. It shows the confirmation message on the same page where the form is embedded.
 
- * **A. Message to show:** Fluent Forms shows a default confirmation message. Keep it or customize it. Use **Add Media** and **Add Shortcodes** in the right corner to add media and shortcodes. For the full list of smart shortcodes, see [Shortcodes in Confirmation Settings](/shortcodes-in-confirmation-settings). For advanced customization, edit the message as **HTML Codes** in the **Code** tab.
+ * **A. Message to show:** Fluent Forms shows a default confirmation message: "Thank you for your message. We will get in touch with you shortly". Keep it or customize it. Use **Add Media** and **Add Shortcodes** in the right corner to add media and shortcodes. For the full list of smart shortcodes, see [Shortcodes in Confirmation Settings](/shortcodes-in-confirmation-settings). For advanced customization, edit the message as **HTML Codes** in the **Code** tab.
 
- * **B. After Form Submission:** Choose **Hide Form** or **Reset Form** after each form submission.
+ * **B. After Form Submission:** Choose **Hide Form** (the default) to replace the form with the message, or **Reset Form** to clear the form and show it again with the message.
 
 Click **Save**.
 
@@ -50,7 +50,7 @@ This option redirects your subscribers to a page on your website after they subm
 
  * **A. Select Page:** Choose the page to redirect your subscriber to after form submission. The dropdown lists all your site's pages.
 
- * **B. Redirect Query String:** Turn on **Pass Field Data Via Query String** to pass the field data in the URL. Add values with the **{ }** shortcode icon in the right corner.
+ * **B. Pass Field Data Via Query String:** Check this box to add submitted values to the redirect URL. A **Redirect Query String** box appears. Enter the parameters, for example `phone={inputs.phone}&email={inputs.email}`. Fluent Forms adds them to the URL after a `?`, or after a `&` if the URL already has a query string.
 
  * **C. Redirection Message:** Customize the message shown after form submission. Use **Add Media** and **Add Shortcodes** in the right corner to add media and shortcodes. For advanced customization, edit the message as **HTML Codes** in the **Code** tab.
 
@@ -62,11 +62,11 @@ Click **Save**.
 
 This confirmation type redirects your subscriber to a page or website outside your domain through a custom URL.
 
- * **A. Custom URL:** Enter the **Redirect URL** to send your subscriber to after form submission. Add shortcodes with the **{ }** icon.
+ * **A. Custom URL:** Enter the redirect URL to send your subscriber to after form submission. Add shortcodes with the **{ }** icon.
 
- * **B. Redirect Query String:** Turn on **Pass Field Data Via Query String** to pass the field data in the URL. Add values with the **{ }** shortcode icon in the right corner.
+ * **B. Pass Field Data Via Query String:** Check this box to add submitted values to the redirect URL. Enter the parameters in the **Redirect Query String** box that appears, for example `name={inputs.names}`.
 
-Suppose your form has a field like **Name**. If you enable **Pass Field Data via Query String**, the URL after submission can look like this: `https://yourwebsite.com/thank-you/?name=JohnDoe`
+Suppose your form has a **Name** field and you enter `name={inputs.names}` as the query string. The URL after submission can look like this: `https://yourwebsite.com/thank-you/?name=JohnDoe`
 
 - Here, 'name=JohnDoe' is passed through the query string.
 
