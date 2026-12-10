@@ -10,7 +10,7 @@ This article shows you how to add the **Payment Item** field to a form in Fluent
 
 ## Add Payment Item Field
 
-Go to **Forms** in the Fluent Forms navbar, open your payment form, and click the **Edit** icon to open the form editor.
+Go to **Forms** in the Fluent Forms navbar and click the title of your payment form to open the form editor.
 
 > [!Note]
 > If you do not have a payment form yet, see [How to Create a Payment Form With Fluent Form](/create-a-payment-form).
@@ -20,7 +20,7 @@ Go to **Forms** in the Fluent Forms navbar, open your payment form, and click th
 On the **Editor** page, go to **Input Fields** in the right sidebar, open the **Payment Fields** dropdown section, and add the **Payment Item** field.
 
 > [!Note]
-> Enable **Payment Fields** on your form first. See [How to Create a Payment Form With Fluent Form](/create-a-payment-form).
+> The **Payment Fields** section appears only when the global **Payment Module** is on. See [How to Create a Payment Form With Fluent Form](/create-a-payment-form).
 
 ![Add Payment Item Field](/images/payments/payment-fields/add-payment-item-field-in-payment-forms/2.-Add-Payment-Item-field-scaled.webp)
 
@@ -72,11 +72,11 @@ Use this option to offer one item or product to your user.
 
 ##### 2. Radio
 
-Use this option to offer multiple items and let users choose one or more of them when they pay. It shows the item selection as **Radio** buttons.
+Use this option to offer multiple items and let users choose one of them when they pay. It shows the item selection as **Radio** buttons.
 
 - **Payment Items:** Add as many items as you want, each with a fixed price. Click the **Plus** icon to add an item and the **Minus** icon in the right corner to delete it. Turn on the **Photo** checkbox in the top-right corner to add product images.
 
-To set the default products, check the radio button next to them.
+To set the default product, select the radio button next to it.
 
 To clear all default selections, click **Clear Selection** at the bottom-left corner. You can also rearrange product rows with drag and drop.
 
@@ -84,7 +84,7 @@ To clear all default selections, click **Clear Selection** at the bottom-left co
 
 ##### 3. Checkbox
 
-This option works like **Radio**, but it shows the item selection as **Checkboxes**. It also offers multiple items and lets users choose one or more of them when they pay.
+This option works like **Radio**, but it shows the item selection as **Checkboxes**, so users can choose one or more items when they pay.
 
 ![Checkbox Tab Fluent Forms](/images/payments/payment-fields/add-payment-item-field-in-payment-forms/7.-Checkbox-tab.webp)
 
@@ -92,7 +92,7 @@ This option works like **Radio**, but it shows the item selection as **Checkboxe
 
 Use this option to let users choose only one item from several when they pay. It shows the item selection as a **Dropdown List**.
 
- - **Payment Items:** Add as many items as you want, each with a fixed price. Click the **Plus** icon to add an item and the **Minus** icon in the right corner to delete it. Turn on the **Photo** checkbox in the top-right corner to add product images. To set the default products, check the radio button next to them. To clear all default selections, click **Clear Selection** at the bottom-left corner. You can also rearrange product rows with drag and drop.
+ - **Payment Items:** Add as many items as you want, each with a fixed price. Click the **Plus** icon to add an item and the **Minus** icon in the right corner to delete it. Turn on the **Photo** checkbox in the top-right corner to add product images. To set the default product, select the radio button next to it. To clear all default selections, click **Clear Selection** at the bottom-left corner. You can also rearrange product rows with drag and drop.
 
  - **Placeholder:** Text that tells users what the Payment Item field is for. It is the equivalent of the HTML input placeholder attribute. Users see this text while the field is empty.
 
@@ -100,12 +100,12 @@ Use this option to let users choose only one item from several when they pay. It
 
 #### E. Required
 
-Select **Yes** to make the field mandatory for a successful form submission. Select **No** to keep it optional.
+Turn on the **Required** toggle to make the field mandatory for a successful form submission. Leave it off to keep the field optional.
 
 ### 2. Advanced Options
 
  * **A. Container Class**: Adds your custom CSS classes to the field's wrapper.
- * **B. Help Message**: Text shown to the user as a help message. To learn more, read this Documentation.
+ * **B. Help Message**: Text shown to the user as a help message.
  * **C. Name Attribute**: The HTML name attribute of the input field. You do not need to change it.
  * **D. Layout**: Select the layout used to display the checkable items.
  * **E. Dynamic Default Value**: Enter a value to pre-populate the field.
@@ -122,7 +122,7 @@ After you customize the field, add the [Payment Method](/add-payment-method-fiel
 
 ## Embed the Form into Frontend
 
-Click **Save Form** to save your changes. To see a preview, click **Preview** in the form editor.
+Click **Save** to save your changes. To see a preview, click the **Preview** (eye) icon in the top bar of the form editor.
 
 To display the form on a Page or Post, copy the **Shortcode** from the top right side and paste it into the Page or Post.
 

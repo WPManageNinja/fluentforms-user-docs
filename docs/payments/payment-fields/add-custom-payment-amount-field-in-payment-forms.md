@@ -8,7 +8,7 @@ In **Fluent Forms**, the **Custom Amount** field lets users pay any amount they 
 
 ## Add Custom Payment Amount Field
 
-Go to **Forms** in the Fluent Forms navbar, open your payment form, and click the **Edit** icon to open the form **editor**.
+Go to **Forms** in the Fluent Forms navbar and click the title of your payment form to open the form **editor**.
 
 This guide uses an existing form to show the whole process.
 
@@ -17,7 +17,7 @@ This guide uses an existing form to show the whole process.
 On the **Editor** page, go to **Input Fields** in the right sidebar, open the **Payment Fields** module, and add the **Custom Payment Amount** field.
 
 > [!Note]
-> Enable **Payment Fields** on your form first. See [How to Create a Payment Form With Fluent Form](/create-a-payment-form).
+> The **Payment Fields** section appears only when the global **Payment Module** is on. See [How to Create a Payment Form With Fluent Form](/create-a-payment-form).
 
 ![Add Custom Amount Payment](/images/payments/payment-fields/add-custom-payment-amount-field-in-payment-forms/2.-Add-Custom-Amount-Payment-scaled.webp)
 
@@ -42,7 +42,7 @@ This tab has several settings for the field.
 
 **D. Placeholder**: Text that tells users what the **Custom Payment Amount** field is for. It is the equivalent of the HTML input placeholder attribute. Users see this text while the field is empty.
 
-**E. Required**: Select **Yes** to make the field mandatory for a successful form submission. Select **No** to keep it optional.
+**E. Required**: Turn on the **Required** toggle to make the field mandatory for a successful form submission. Leave it off to keep the field optional.
 
 **F. Min Value**: Sets the minimum amount users can enter. Turn on the toggle to add an error message.
 
@@ -62,7 +62,7 @@ The **Advanced Options** tab has these settings:
 
 **C. Element Class**: Adds your custom CSS classes to this input field.
 
-**D. Help Message**: Text shown to the user as a help message. To learn more, read this Documentation.
+**D. Help Message**: Text shown to the user as a help message.
 
 **E. Prefix Label**: Text shown as a prefix in the input field.
 
@@ -85,7 +85,7 @@ After you customize the field, add the [Payment Method](/add-payment-method-fiel
 
 ## Embed the Form into Frontend
 
-Click **Save Form** to save your changes. To see a preview, click **Preview** in the form editor.
+Click **Save** to save your changes. To see a preview, click the **Preview** (eye) icon in the top bar of the form editor.
 
 To display the form on a Page or Post, copy the **Shortcode** from the top right side and paste it into the Page or Post.
 

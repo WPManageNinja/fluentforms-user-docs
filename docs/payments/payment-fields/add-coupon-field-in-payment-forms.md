@@ -13,7 +13,7 @@ The **Coupon** feature lets you add coupons and apply discounts to your payment 
 
 Enable the **Coupon Module** before you add a coupon field.
 
-Click the **Settings** (gear) icon in the **Fluent Forms Navbar**, open **Payment Settings** from the left sidebar, click **Coupons**, and press **Enable Coupons**. Fluent Forms creates the coupon table the first time you enable it.
+Click the **Settings** (gear) icon in the **Fluent Forms Navbar**, open **Payment Settings** from the left sidebar, click **Coupons**, and press **Enable Coupons**. Fluent Forms creates the coupon table the first time you enable it. After that, the page shows your coupon list.
 
 ![Enable Coupon Field](/images/payments/payment-fields/add-coupon-field-in-payment-forms/1.-Enable-Coupon-Field-scaled.webp)
 
@@ -25,21 +25,21 @@ If the Coupons page has no coupon yet, create one. Click **Add New Coupon**.
 
 Fill in the following information to create a coupon code:
 
- **A. Coupon Title:** A name for your coupon, so you can find it later.
+ **A. Title:** A name for your coupon, so you can find it later.
 
- **B. Coupon Code:** The code users enter, such as FluentForm10. Use only letters or numbers.
+ **B. Coupon Code:** The code users enter, such as 10PERCENT. Use only letters or numbers.
 
- **C. Discount Type:** Select **Percent** or a fixed amount.
+ **C. Type:** Select **Percentage** or **Fixed Amount**.
 
- **D. Discount Amount/Percent:** Enter the amount or percent of the discount.
+ **D. Discount Amount:** Enter the amount or percent of the discount.
 
  **E. Min Purchase Amount:** The minimum purchase amount required to receive any discount. Leave blank if there is no minimum.
 
- **F. Stackable:** Check **Yes** to let users combine this coupon code with other coupons.
+ **F. Stackable:** Select **Yes** to let users combine this coupon code with other coupons.
 
- **G. Coupon Schedule (Start Date):** Pick the start date for this coupon. Leave blank if there is no start date.
+ **G. Coupon Schedule (Start date):** Pick the start date for this coupon. Leave blank if there is no start date.
 
- **H. Coupon Schedule (End Date):** Pick the expiry date. After that date, the coupon does not work. Leave blank if there is no end date.
+ **H. Coupon Schedule (End date):** Pick the expiry date. After that date, the coupon does not work. Leave blank if there is no end date.
 
  **I. Applicable Forms:** Select one or more forms where this coupon applies. Leave blank to apply the coupon to all forms.
 
@@ -47,7 +47,7 @@ Fill in the following information to create a coupon code:
 
  **K. Success Message:** The message users see after each successful coupon application. You can also use the smart codes below this field.
 
- **L. Failed Message:** The message users see when a coupon fails. You can set separate messages for an **Inactive Coupon**, an expired date, and a crossed usage limit. If a coupon is not **Stackable**, users who apply it with another coupon see a message that the coupon cannot be used with other codes.
+ **L. Failed Message:** The message users see when a coupon fails. You can set separate messages for **Inactive Coupon**, **Date Expire**, **Allowed Form**, and **Limit Crossed**. If a coupon is not **Stackable**, users who apply it with another coupon see a message that the coupon cannot be used with other codes.
 
  **M. Status:** Set the coupon status to Active or Inactive.
 
@@ -57,13 +57,13 @@ The form opens as a full **Add Coupon** page. When you finish, click **Save Coup
 
 After you create a coupon, it appears in the list under **Payment Settings → Coupons**.
 
-To **edit** or **delete** a coupon, click the **Pencil** or **Trash** icon. Always press **Save Coupon** after an edit to save your updates.
+To **edit** or **delete** a coupon, click the **Pencil** or **Trash** icon. Always press **Save Coupon** after an edit to save your updates. Before a coupon is removed, Fluent Forms asks you to confirm, because forms that use it stop accepting the code.
 
 ![Editdelete Added Coupon Code](/images/payments/payment-fields/add-coupon-field-in-payment-forms/4.-EditDelete-added-coupon-code-scaled.webp)
 
 ## Integrate Coupon Field in a Form
 
-Go to **Forms** in the Fluent Forms navbar, open your payment form, and click the **Edit** icon to open the form editor.
+Go to **Forms** in the Fluent Forms navbar and click the title of your payment form to open the form editor.
 
 This guide uses an existing form to show the whole process.
 
@@ -109,19 +109,17 @@ The **Advanced Options** tab has these settings:
 
 **b. Element Class**: Adds custom CSS classes to the input field itself. Use it to add custom CSS or JS for a specific input field of a form.
 
-**c. Help Message**: Text shown to the user as a help message. To learn more, read this Documentation.
+**c. Help Message**: Text shown to the user as a help message.
 
 **d. Name Attribute**: The HTML name attribute of the input field. You do not need to change it.
 
 **e. Conditional Logic**: Shows or hides the coupon field based on submission values and your conditional logic rules. To learn more, see [Set Up Forms with Conditional Logic](/set-up-forms-with-conditional-logic).
 
-**f. Calculation Field Settings**: Turn this on to use the coupon field in a calculation formula. To learn more, see [Numeric Calculation in Fluent Forms](/numeric-calculation).
-
 ![Advanced Option Fluent Forms](/images/payments/payment-fields/add-coupon-field-in-payment-forms/9.-Advanced-option-scaled.webp)
 
 ## Embed the Form into Frontend
 
-Click **Save Form** to save your changes. To see a preview, click **Preview** in the form editor.
+Click **Save** to save your changes. To see a preview, click the **Preview** (eye) icon in the top bar of the form editor.
 
 To display the form on a Page or Post, copy the **Shortcode** from the top right side and paste it into the Page or Post.
 

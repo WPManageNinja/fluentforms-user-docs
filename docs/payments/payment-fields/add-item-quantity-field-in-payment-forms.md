@@ -10,7 +10,7 @@ This guide shows you how to add and configure the **Item Quantity** field in Flu
 
 ## Add Item Quantity Field
 
-Go to **Forms** in the Fluent Forms navbar, open your payment form, and click the **Edit** icon to open the form editor.
+Go to **Forms** in the Fluent Forms navbar and click the title of your payment form to open the form editor.
 
 This guide uses an existing form to show the whole process.
 
@@ -19,7 +19,7 @@ This guide uses an existing form to show the whole process.
 On the **Editor** page, go to **Input Fields** in the right sidebar, open the **Payment Fields** module, and add the **Item Quantity** field.
 
 > [!Note]
-> Enable **Payment Fields** on your form first. See [How to Create a Payment Form With Fluent Form](/create-a-payment-form).
+> The **Payment Fields** section appears only when the global **Payment Module** is on. See [How to Create a Payment Form With Fluent Form](/create-a-payment-form).
 
 ![Add Item Quantity Field](/images/payments/payment-fields/add-item-quantity-field-in-payment-forms/2.-Add-Item-Quantity-field-scaled.webp)
 
@@ -47,7 +47,7 @@ The **Item Quantity** tab has these options:
 
 **E. Product Field Mapping**: Map the [Payment Item](/add-payment-item-field-in-payment-forms) that this Item Quantity field applies to. Use a separate **Item Quantity** field for each **Payment Item** field.
 
-**F. Required**: Select **Yes** to make the field mandatory for a successful form submission. Select **No** to keep it optional.
+**F. Required**: Turn on the **Required** toggle to make the field mandatory for a successful form submission. Leave it off to keep the field optional.
 
 **G. Min Value**: Sets the minimum quantity users must select. Turn on the toggle to add an error message.
 
@@ -65,7 +65,7 @@ The **Advanced Options** tab has these settings:
 
 **C. Element Class**: Adds your custom CSS classes to this input field.
 
-**D. Help Message**: Text shown to the user as a help message. To learn more, read this Documentation.
+**D. Help Message**: Text shown to the user as a help message.
 
 **E. Step**: Enter the step attribute for this field.
 
@@ -76,8 +76,6 @@ The **Advanced Options** tab has these settings:
 **H. Name Attribute**: The HTML name attribute of the input field. You do not need to change it.
 
 **I. Conditional Logic**: Shows or hides the Item Quantity field based on submission values and your conditional logic rules. To learn more, see [Set Up Forms with Conditional Logic](/set-up-forms-with-conditional-logic).
-
-**J. Calculation Field Settings**: Turn this on and enter a formula expression to calculate the quantity from other numeric fields. To learn more, see [Numeric Calculation in Fluent Forms](/numeric-calculation).
 
 ![Advanced Options](/images/payments/payment-fields/add-item-quantity-field-in-payment-forms/5.-Advanced-Options-2-scaled.webp)
 
@@ -90,7 +88,7 @@ After you customize the field, add the [Payment Method](/add-payment-method-fiel
 
 ## Embed the Form into Frontend
 
-Click **Save Form** to save your changes. To see a preview, click **Preview** in the form editor.
+Click **Save** to save your changes. To see a preview, click the **Preview** (eye) icon in the top bar of the form editor.
 
 To display the form on a Page or Post, copy the **Shortcode** from the top right side and paste it into the Page or Post.
 

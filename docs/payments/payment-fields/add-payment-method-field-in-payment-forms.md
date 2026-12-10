@@ -8,7 +8,7 @@ The **Payment Method** field lets you create forms that accept **Payments** thro
 
 ## Add Payment Method Field
 
-Go to **Forms** in the Fluent Forms navbar, open your **payment form**, and click the **Edit** icon to open the form editor.
+Go to **Forms** in the Fluent Forms navbar and click the title of your **payment form** to open the form editor.
 
 This guide uses an existing form to show the whole process.
 
@@ -17,7 +17,7 @@ This guide uses an existing form to show the whole process.
 On the **Editor** page, go to **Input Fields** in the right sidebar, open the **Payment Fields** module, and add the **Payment Method** field.
 
 > [!Note]
-> Enable **Payment Fields** on your form first. See [How to Create a Payment Form With Fluent Form](/create-a-payment-form).
+> The **Payment Fields** section appears only when the global **Payment Module** is on. See [How to Create a Payment Form With Fluent Form](/create-a-payment-form).
 
 ![Add Payment Method](/images/payments/payment-fields/add-payment-method-field-in-payment-forms/2.-Add-Payment-Method-scaled.webp)
 
@@ -41,14 +41,14 @@ This tab has several settings for the field. If you select only one payment meth
 
 **C. Label Placement**: Sets where the label appears. The options are **Top**, **Right**, **Bottom**, **Left**, **Hide** **Label**, and **Default.** **Default** uses your global label placement settings.
 
-   - **Payment Methods:** Lists all the available payment platforms. Check the platforms you want to use to collect payments.
+   - **Payment Methods:** Lists all the available payment platforms. Check the platforms you want to use to collect payments. Expand a platform to change its **Method Label**, the text users see for that option. If the form has a [Subscription](/add-subscription-field-in-payment-forms) field, a red warning appears under any platform that does not support subscriptions, such as Mollie.
 
 > [!Note]
 > Selected payment methods do not work until you complete payment configuration. See [Configure Payment Settings with Fluent Forms](/configure-payment-settings), then follow the guide for your gateway in the [Payments overview](/payments-overview).
 
 **D. Default Value:** Enter a value to pre-populate the field. [View all the smart codes](/form-editor-smart-codes).
 
-**E. Required**: Select **Yes** to make the field mandatory for a successful form submission. Select **No** to keep it optional.
+**E. Required**: Turn on the **Required** toggle to make the field mandatory for a successful form submission. Leave it off to keep the field optional.
 
 ![Payment Method Customization Option](/images/payments/payment-fields/add-payment-method-field-in-payment-forms/4.-Payment-Method-customization-option-scaled.webp)
 
@@ -58,7 +58,7 @@ The **Advanced Options** tab has these settings:
 
 **A. Name Attribute**: The HTML name attribute of the input field. You do not need to change it.
 
-**B. Help Message**: Text shown to the user as a help message. To learn more, read this Documentation.
+**B. Help Message**: Text shown to the user as a help message.
 
 **C. Container Class**: Adds your custom CSS classes to the field's wrapper.
 
@@ -68,7 +68,7 @@ The **Advanced Options** tab has these settings:
 
 ## Embed the Form into Frontend
 
-Click **Save Form** to save your changes. To see a preview, click **Preview** in the form editor.
+Click **Save** to save your changes. To see a preview, click the **Preview** (eye) icon in the top bar of the form editor.
 
 To display the form on a Page or Post, copy the **Shortcode** from the top right side and paste it into the Page or Post.
 
