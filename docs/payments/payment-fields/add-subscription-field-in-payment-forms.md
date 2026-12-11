@@ -4,29 +4,29 @@ description: "The Subscription field allows you to create forms with Subscriptio
 
 # Add Subscription Field in Payment Forms
 
-The **Subscription** field allows you to create forms with **Subscription** **Items** to accept **Recurring Payments.** This article will guide you through adding the **Subscription** field in your Fluent Forms for your WordPress Site.
+The **Subscription** field lets you create forms with **Subscription** **Items** that accept **Recurring Payments.** This article shows you how to add the **Subscription** field to a form in Fluent Forms.
 
 > [!Note]
-> **Subscription** requires **Fluent Forms Pro**. See [Upgrade to Fluent Forms Pro Add-on](/upgrade-to-pro-add-on).
+> The **Subscription** field is available in the free plugin. Recurring billing works with Stripe (free) and PayPal (Pro).
 
 ## Add Subscription Field
 
-First, go to the **Forms** section from the **Fluent Forms Navbar,** choose a desired **Payment Form,** and click the **Pencil/Edit** icon to open the **Editor** page of that form.
+Go to **Forms** in the **Fluent Forms Navbar** and click the title of a **Payment Form** to open its **Editor** page.
 
-For example, I choose an existing form to show the whole process.
+This guide uses an existing form to show the whole process.
 
 ![Open Subscription Field in Payment](/images/payments/payment-fields/add-subscription-field-in-payment-forms/1.-Open-desired-form-5-scaled.webp)
 
-Once you open the **Editor** page, go to the **Input Fields** in the right sidebar, open the **Payment Fields** module, and add the **Subscription** field.
+On the **Editor** page, go to **Input Fields** in the right sidebar, open the **Payment Fields** module, and add the **Subscription** field.
 
 > [!Note]
-> Enable **Payment Fields** on your form first. See [How to Create a Payment Form With Fluent Form](/create-a-payment-form).
+> The **Payment Fields** section appears only when the global **Payment Module** is on. See [How to Create a Payment Form With Fluent Form](/create-a-payment-form).
 
 ![Add Subcription Field Subscription Field in Payment](/images/payments/payment-fields/add-subscription-field-in-payment-forms/2.-Add-Subcription-field-scaled.webp)
 
-You can see that a **Subscription** field is added to the form. You can edit this field by **hovering over it** and clicking the **Pencil Icon**.
+The **Subscription** field now appears in the form. To edit it, **hover over it** and click the **Pencil Icon**.
 
-It will take you to the **Input Customization** tab on the right side and offer you the following options for customizing the Subscription field. 
+The **Customize** tab opens on the right side with these options:
 
 **1. Subscriptions**
 
@@ -36,21 +36,21 @@ It will take you to the **Input Customization** tab on the right side and offer 
 
 ### 1. Subscription
 
-Here, you will get various settings options for customizing the field. 
+This tab has several settings for the field.
 
 ![Subscription Customization Tab](/images/payments/payment-fields/add-subscription-field-in-payment-forms/4.-Subscription-customization-tab-scaled.webp) 
 
 #### A. Element Label
 
-This is the field title the users will see when filling out the **Subscription** field in a form. You can enter any text here to help users understand the purpose of the field.
+The field title users see when they fill out the **Subscription** field. Enter any text that helps users understand the field.
 
 #### B. Label Placement
 
-Using this option, you can determine the position of the label title that the user will see. The available options are Top, Right, Bottom, Left, Hide Label, and **Default**. All of those are self-explanatory except the Default. If you select the **Default** option, it will represent your global label placement settings.
+Sets where the label appears. The options are Top, Right, Bottom, Left, Hide Label, and **Default**. **Default** uses your global label placement settings.
 
 #### C. Admin Field Label
 
-The admin field label is a field title displayed only to admin users. That means, if you want to show a different field label for your admin users when they view the form submissions, you can configure that using this option. 
+A field title shown only to admin users. Use it to show a different label when admins view the form submissions.
 
 #### D. Subscription Type
 
@@ -64,12 +64,13 @@ Choose how pricing is presented to users. Fluent Forms offers two subscription t
 Use this option when you offer one recurring plan. Configure these settings:
 
 - **Plan Name:** Enter the name shown to users.
-- **Price Billing:** Set the subscription price.
+- **Price:** Set the subscription price.
 - **Billing Interval:** Choose **Daily**, **Weekly**, **Monthly**, or **Yearly**.
-- **Enable User Input Amount:** Let users enter a custom amount within your minimum and default limits. Add a **Label** for the amount field.
+- **Enable User Input Amount:** Let users enter their own amount. Set a **Minimum Amount** and a **Default Amount**, and add a **User Input Amount label** for the amount field.
 - **Has Signup Fee?:** Charge a one-time signup fee when the user subscribes.
-- **Has Trial Days?:** Offer a free trial before billing starts.
-- **Total Billing Times:** Set how many times to bill the customer. Leave blank or enter **0** for unlimited billing.
+- **Has Trial Days? (in days):** Offer a free trial before billing starts.
+- **Has End Date?:** Turn this on and pick a **Subscription End Date**. Fluent Forms calculates the billing times from that date.
+- **Total Billing times:** Set how many times to bill the customer. Leave blank or enter **0** for unlimited billing.
 
 ![Single Recurring Plan](/images/payments/payment-fields/add-subscription-field-in-payment-forms/5.-Single-recurring-plan.webp)
 
@@ -77,7 +78,7 @@ Use this option when you offer one recurring plan. Configure these settings:
 
 Use this option when you offer more than one plan. Configure these settings:
 
-- **Plan Display Type:** Choose **Radio Button** or **Dropdown** for how users select a plan.
+- **Plan Display Type:** Choose **Radio input field** or **Select input field** for how users select a plan.
 - **Pricing Plans:** Each plan uses the same options as a **Single Recurring Plan**.
 
 Click **Add New Plan** to add a plan, or click the **Trash** icon to remove one. Enable the **Default** toggle on a plan to pre-select it.
@@ -86,25 +87,25 @@ Click **Add New Plan** to add a plan, or click the **Trash** icon to remove one.
 
 #### E. Required
 
-Select the **Yes** radio button to make this field mandatory for users to fill in for successful form submission. Otherwise, check the **No** radio button to keep this field optional to fill in.
+Turn on the **Required** toggle to make the field mandatory for a successful form submission. Leave it off to keep the field optional.
 
 ### 2. Advanced Options
 
-Each option in the Advanced Options tab is explained below
+The Advanced Options tab has these settings:
 
-**A. Container Class**: Use this option to add your custom CSS classes to the field’s wrapper.
+**A. Container Class**: Adds your custom CSS classes to the field's wrapper.
 
-**B. Help Message**: You can use this option to guide your user thoroughly. Add your text here, which will be shown as a help message to the user. 
+**B. Help Message**: Text shown to the user as a help message.
 
-**C. Name Attribute**: The input field’s name attribute is the HTML equivalent of the same name. You don’t need to modify this.
+**C. Name Attribute**: The HTML name attribute of the input field. You do not need to change it.
 
-**D. Layout**: Select the Layout for checkable items
+**D. Layout**: Select the layout used to display the plan choices.
 
-**E. Conditional Logic**: This option allows the Subscription field to function conditionally based on your submission values according to your set of conditional logic/s. To learn more, read this [Documentation](/set-up-forms-with-conditional-logic).
+**E. Conditional Logic**: Shows or hides the Subscription field based on submission values and your conditional logic rules. To learn more, see [Set Up Forms with Conditional Logic](/set-up-forms-with-conditional-logic).
 
 ![Advanced Options Fluent Forms](/images/payments/payment-fields/add-subscription-field-in-payment-forms/7.-Advanced-options-scaled.webp)
 
-Once you complete all the customization, don’t forget to add the [Payment Method](/add-payment-method-field-in-payment-forms) field to collect the payments. Recurring billing is supported by gateways such as [Stripe](/integrate-stripe) and [PayPal](/integrate-paypal), so make sure one of them is configured.
+After you customize the field, add the [Payment Method](/add-payment-method-field-in-payment-forms) field to collect payments. Recurring billing works with [Stripe](/integrate-stripe) and PayPal (Pro), so configure one of them first. For PayPal, see [Integrate PayPal](/integrate-paypal).
 
 > [!Note]
 > Payment fields work only after you configure your gateway. See [Configure Payment Settings with Fluent Forms](/configure-payment-settings).
@@ -113,16 +114,14 @@ Once you complete all the customization, don’t forget to add the [Payment Meth
 
 ## Embed the Form into Frontend
 
-Once you complete the customization, click the **Save** **Form** button to save all the changes you made. Also, to see the form preview, click the **Preview & Design** button in the middle.
+Click **Save** to save your changes. To see a preview, click the **Preview** (eye) icon in the top bar of the form editor.
 
-To integrate and display the form on a specific Page/Post, **copy** the **Shortcode** from the top right side and **paste** it into your desired **Page/Post**.  
+To show the form on a page or post, click the **Embed in a page** (`</>`) icon in the top bar. Under **Use a Shortcode**, click **Copy**, then paste the shortcode into that page or post.
 
 ![Save Subscription Field in Payment](/images/payments/payment-fields/add-subscription-field-in-payment-forms/9.-Save-Form-scaled.webp)
 
-### Preview of Subscription field
+### Preview of Subscription Field
 
-Here, is the preview of the added **Subscription** field under the Payment Form. 
+The preview below shows the **Subscription** field in the payment form.
 
 ![Preview Subscription Field in Payment](/images/payments/payment-fields/add-subscription-field-in-payment-forms/10.-Form-preview.webp)
-
-This way you can easily add the **Subscription** fields in Fluent Forms!

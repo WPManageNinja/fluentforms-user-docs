@@ -4,125 +4,125 @@ description: "Razorpay is a payment processing platform that allows Fluent Forms
 
 # Integrate Razorpay
 
-[Razorpay](http://razorpay.com) is a payment processing platform that allows **Fluent Forms** a smooth online payment transaction in India, supporting various payment methods including credit cards, debit cards, net banking, UPI, and popular wallets like JioMoney, Mobikwik, Airtel Money, FreeCharge, Ola Money, and PayZapp.
+[Razorpay](http://razorpay.com) is a payment processing platform that lets **Fluent Forms** take online payments in India. It supports credit cards, debit cards, net banking, UPI, and wallets such as JioMoney, Mobikwik, Airtel Money, FreeCharge, Ola Money, and PayZapp.
 
-This article will guide you through integrating **Razorpay** into your **WordPress** **Site** with the  **Fluent Forms** plugin.
+This article shows you how to connect **Razorpay** to your **WordPress** site with the **Fluent Forms** plugin.
 
 > [!Note]
 > **Razorpay** requires **Fluent Forms Pro**. See [Upgrade to Fluent Forms Pro Add-on](/upgrade-to-pro-add-on).
 
 ## Enable Razorpay Payment Method
 
-Go to **Global Settings** from the Fluent Forms navbar, open the **Payment** tab, and select **Payment Methods**.
+Click the **Settings** (gear) icon in the **Fluent Forms Navbar**, open **Payment Settings** from the left sidebar, and select **Payment Methods**.
 
-Select **Razorpay**, then click **Enable Razorpay Payment Method** to activate Razorpay globally for all forms.
+Click **Manage** next to **Razorpay** to open its settings. Add your API Key and API Secret as shown below and click **Save**. Then return to **Payment Methods** and turn on the toggle next to **Razorpay** to enable it for all forms.
+
+> [!Note]
+> Fluent Forms checks the saved credentials when you turn the toggle on. If they are missing, the toggle stays off and an error appears, such as **Please provide Test API Key**.
 
 ![Enable Razorpay Method Integrate Razorpay](/images/payments/payment-gateways/integrate-razorpay/1.-Enable-Razorpay-method-scaled.webp)
 
 ## Configure Razorpay with Fluent Forms
 
-Once you enable Razorpay, all the required settings will appear to configure Razorpay with Fluent Forms. These are:
+The Razorpay settings page has these sections:
 
-A. Payment Method
-B. API Credentials
-C. Checkout Style
+- A. Payment Mode
+- B. API Credentials
+- C. Checkout Style
 
-Always press the **Save Settings** button to save the changes you made.
+Click **Save** after each change.
 
 ![Test API Credentials](/images/payments/payment-gateways/integrate-razorpay/2.-Test-API-Credentials-scaled.webp)
 
-### A. Payment Method
+### A. Payment Mode
 
-Before starting the configuration, select any **Payment Mode** between **Test** (for test payments) and **Live** (for real payments) as both options follow the same process, e.g., I choose the **Test Mode**.
+Select a **Payment Mode**: **Test** (for test payments) or **Live** (for real payments). Both follow the same process. This guide uses **Test** mode.
 
 ### B. API Credentials
 
-Here, you need to provide the **API Key** and **API Secret** from your **Razorpay Account** to configure Razorpay with Fluent Forms.
+Enter the **API Key** and **API Secret** from your **Razorpay Account** to connect Razorpay with Fluent Forms.
 
 #### Get the API Credentials from Razorpay
 
-First, log into your [RazorPay Account](http://dashboard.razorpay.com/signin). If you do not have an account, sign up from [here](https://easy.razorpay.com/onboarding/l1/signup?field=MobileNumber&cta_btn=Navbar_Header).
+Log in to your [RazorPay Account](http://dashboard.razorpay.com/signin). If you do not have an account, [sign up](https://easy.razorpay.com/onboarding/l1/signup?field=MobileNumber&cta_btn=Navbar_Header).
 
-Once you log in to the **RazorPay Dashboard**, go to the **Accounts & Settings** section from the **Left sidebar**, and click the **API keys** tab. 
+In the **RazorPay Dashboard**, go to **Accounts & Settings** in the **Left sidebar** and click the **API keys** tab.
 
 ![API Keys Fluent Forms](/images/payments/payment-gateways/integrate-razorpay/3.-API-Keys-scaled.webp)
 
 > [!Note]
 > To get the Key ID and Key Secret, you need to generate a new key.
 
-Click the **Regenerate Test Key** button and new keys will be generated for the configuration.
+Click **Regenerate Test Key** to generate new keys.
 
 ![Regenerate Test Key Button](/images/payments/payment-gateways/integrate-razorpay/4.-Regenerate-Test-Key-button-scaled.webp)
 
-Here, you will get your desired **Key ID** and **Key Secret**, and copy them. 
+Copy the **Key ID** and **Key Secret**.
 
 ![Copy Key ID And Key Secret](/images/payments/payment-gateways/integrate-razorpay/5.-Copy-Key-ID-and-Key-Secret.webp)
 
-Now, return to the **Razorpay Payment Method Settings** from the **Global Settings** section of **Fluent Forms**.
+Return to the **Razorpay** page under **Payment Settings → Payment Methods** (click **Manage**).
 
-Then, paste the **Key ID** and **Key Secret** into the **API Key** and **API Secret** fields respectively.
+Paste the **Key ID** and **Key Secret** into the **API Key** and **API Secret** fields.
 
-Finally, press the **Save Settings** button and your Razorpay account will be configured with **Fluent Forms** for your WordPress Site.
+Click **Save**. Fluent Forms now connects to your Razorpay account. Then turn on the toggle next to **Razorpay** on the **Payment Methods** page.
 
 ![Paste API Key And Secret](/images/payments/payment-gateways/integrate-razorpay/6.-Paste-API-Key-and-Secret-scaled.webp)
 
 ### C. Checkout Style Type
 
-Fluent Forms offers the following two different checkout styles. You can choose the **Checkout Style Type** based on your preferences.
+Fluent Forms offers two checkout styles. Choose the **Checkout Style Type** you prefer.
 
-- Modal Checkout Style
-
-- Hosted to razorpay.com
+- **Modal Checkout Style**
+- **Hosted to razorpay.com**
 
 #### Modal Checkout
 
-This checkout style lets you collect payments on your site.
+This style collects payments on your site.
 
-You can also choose a custom brand theme color for the Razorpay checkout popup or leave it blank to use the default Razorpay theme. 
+Use **Modal Theme Color** to choose a custom brand theme color for the Razorpay checkout popup, or leave it blank to use the default Razorpay theme.
 
 ![Modal Checkout Style](/images/payments/payment-gateways/integrate-razorpay/7.-Modal-Checkout-Style.webp)
 
 #### Hosted to razorpay.com
 
-This checkout style redirects users to the RazorPay Website for checkout.
+This style redirects users to the RazorPay website for checkout.
 
-Also, using this setting option, you can configure the SMS and Email notifications from RazorPay to your WordPress Site to ensure you stay updated.
-
-You can select both **SMS** and **Email**, or any one of them by simply checking the boxes to receive notifications.
+With this style, Fluent Forms creates a Razorpay payment link for each payment. Use **RazorPay Notifications** to choose whether Razorpay also sends that payment link to the customer by **SMS**, **Email**, or both.
 
 > [!Tip]
-> Click **Save Settings** to apply your changes.
+> Click **Save** to apply your changes.
 
 ![Hosted Razorpay.com Fluent Forms](/images/payments/payment-gateways/integrate-razorpay/8.-Hosted-to-Razorpay.com_.webp)
 
 ## Integrate Razorpay in Forms
 
-Once you finish setting up your **Razorpay** payment method, you can easily add this payment method to any of your existing **Payment Forms** (i.e., a form where [Payment Item](/add-payment-item-field-in-payment-forms) and [Payment Method](/add-payment-method-field-in-payment-forms) fields are added).
+You can add **Razorpay** to any existing **Payment Form**, which is a form with [Payment Item](/add-payment-item-field-in-payment-forms) and [Payment Method](/add-payment-method-field-in-payment-forms) fields.
 
-First, go to the **Editor** page of your desired form by clicking its **Edit** option.
+Go to **Forms** in the **Fluent Forms Navbar** and click your form's title to open its **Editor** page.
 
 ![Open Integrate Razorpay](/images/payments/payment-gateways/integrate-razorpay/Open-desired-form-3-scaled.webp)
 
-Once you are on the **Editor** page, go to the **Input** **Customization** menu on the right side of the added **Payment Method** field by clicking the **Pencil Icon**.
+On the **Editor** page, click the **Pencil Icon** on the **Payment Method** field to open the **Customize** tab on the right side.
 
-Now, go to the **Payment Methods**, check the **Razorpay** option, click the **Dropdown Arrow,** and you will get the option to change the **Method Label** based on your preference. 
+Go to **Payment Methods**, check the **Razorpay** option, and click the **Dropdown Arrow**. You can change the **Method Label** there.
 
 ![Check Razorpay Payment Method](/images/payments/payment-gateways/integrate-razorpay/9.-Check-Razorpay-payment-method-scaled.webp)
 
-Once you complete the edit, press the **Save Form** button to save all the changes.
+Click **Save** to save your changes.
 
-Now, to embed and display the form on a specific **Page/Post**, **copy** this **Shortcode** from the top right side and **paste** it into your desired **Page/Post**. 
+To show the form on a page or post, click the **Embed in a page** (`</>`) icon in the top bar. Under **Use a Shortcode**, click **Copy**, then paste the shortcode into that page or post.
 
-Also, to see the **Preview** of the form, click the **Preview & Design** button in the middle.
+To see a preview of the form, click the **Preview** (eye) icon in the top bar of the form editor.
 
 ![Save Button Integrate Razorpay](/images/payments/payment-gateways/integrate-razorpay/10.-Save-Form-button-scaled.webp)
 
 ### Preview of Added Payment Method
 
-Here is the **preview** of the **Payment Method** that we just added. Once a user clicks the **Submit Form** button it will redirect to **Razorpay** to complete the payment process. 
+The preview below shows the **Payment Method** you added. With **Modal Checkout Style**, the **Razorpay** checkout opens in a popup on your site. With **Hosted to razorpay.com**, Fluent Forms redirects users to Razorpay to complete the payment.
 
 ![Preview Integrate Razorpay](/images/payments/payment-gateways/integrate-razorpay/11.-Form-Preview-.webp)
 
-Here is the preview of the **Razorpay Checkout Modal**. 
+The next image shows the **Razorpay Checkout Modal**.
 
 ![Razorpay Payment Popup 1024x575](/images/payments/payment-gateways/integrate-razorpay/12.-Razorpay-payment-popup-1024x575.webp)

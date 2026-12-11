@@ -5,3 +5,10 @@ node_modules/
 .claude/*
 !.claude/skills/
 *.log
+
+# Local-only screenshot tooling (not published)
+scripts/screenshots/
+.claude/skills/
+
+# Local audit reports and fix logs (not published)
+/audit/

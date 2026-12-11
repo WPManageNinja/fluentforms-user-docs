@@ -1,12 +1,10 @@
 ---
-description: "Fluent Forms brings you an excellent feature, Meta Box plugin integration. Metabox is a free Gutenberg and GDPR-compatible WordPress custom fields plugin…"
+description: "Create Meta Box custom fields and map them to a Fluent Forms Post Feed, so form submissions save their values to your posts."
 ---
 
 # Use Meta Box Custom Fields
 
-Fluent Forms brings you an excellent feature, the **Meta Box** plugin integration. Metabox is a free Gutenberg and GDPR-compatible WordPress custom fields plugin and framework that quickly customizes a website with meta boxes and custom fields in WordPress.
-
-This article will guide you on integrating **Meta Box Custom Fields** with **Fluent Forms** on your WordPress Site.
+Fluent Forms integrates with the **Meta Box** plugin. Meta Box is a free Gutenberg and GDPR-compatible WordPress custom fields plugin and framework. It adds meta boxes and custom fields to your site. This article shows you how to use **Meta Box Custom Fields** with **Fluent Forms** on your WordPress site.
 
 ## Install Required Plugins
 
@@ -14,163 +12,169 @@ This article will guide you on integrating **Meta Box Custom Fields** with **Flu
 
 ![Meta Box Custom Field](/images/advanced-developer/custom-fields-meta/use-meta-box-custom-fields/Metabox-custom-field-01-scaled.webp)
 
-**CMB2 Plugin**: Ensure this plugin is installed to build custom fields.
+>[!Note]
+> Fluent Forms supports **Meta Box**, **ACF**, and **JetEngine** custom fields. 
 
-![Cmb2 Fluent Forms](/images/advanced-developer/custom-fields-meta/use-meta-box-custom-fields/cmb2-02-scaled.webp)
+**Fluent Forms Pro** is also required, because the **Post/CPT Creation** module is part of it.
 
 ## Add Field Groups in Meta Box
 
-To add field groups in meta box, click the **Add New Field Group** button on the **Meta Box Plugin** to create a new Field Group.
+1. In the **Meta Box Plugin**, click **Add New Field Group**.
 
 ![Custom Field Add](/images/advanced-developer/custom-fields-meta/use-meta-box-custom-fields/custom-field-add-03-scaled.webp)
 
-Now, Provide a suitable **Title** for the field group. Click the **+Add Fields** button to add custom fields.
+2. Enter a **Title** for the field group.
+3. Click **+Add Fields** to add custom fields.
 
 ![Fiel Custom](/images/advanced-developer/custom-fields-meta/use-meta-box-custom-fields/Fiel-Custom-04-scaled.webp)
 
-After clicking add fields, **scroll down to select a field type** that meets your requirements, or you can **search** the field from the search box.
+4. Scroll down to select a field type, or **search** for the field in the search box.
 
 ![Select Field use Meta Box Custom](/images/advanced-developer/custom-fields-meta/use-meta-box-custom-fields/select-field-05-scaled.webp)
 
-There are two types of tabs available for one field: the **General Tab** and the **Advanced Tab**. You can customize each tab option easily. 
+Each field has two tabs: the **General Tab** and the **Advanced Tab**.
 
 ### General Tab
 
-**Label:** This is what users will see on the form.
+**Label**: The text users see on the form.
 
-**ID**: The unique identifier for this field. It will be used for backend reference or in custom integrations. 
+**ID**: The unique identifier for this field. It is used for backend reference or in custom integrations.
 
-**Type**: The data type of the field. 
+**Type**: The data type of the field.
 
-**Label Description**: An optional description that provides additional details about the field label.
+**Label Description**: An optional description that gives more detail about the field label.
 
 **Input Description**: Instructions or context for the user when filling out this field.
 
 **Default Value**: Pre-populates the field with a default email address or text.
 
-**Placeholder**: Displays a temporary text inside the field ("Enter your email").
+**Placeholder**: Shows temporary text inside the field ("Enter your email").
 
-**Size of the Input Box**: Defines the width or size of the input field.
+**Size of the Input Box**: Sets the width or size of the input field.
 
-**Required**: Toggles whether the field is mandatory. If enabled, users cannot submit the form without completing this field.
+**Required**: Makes the field mandatory. When it is on, users cannot submit the form without completing this field.
 
-**Disabled**: If you enable this option, you can prevent users from entering data into the field.
+**Disabled**: Prevents users from entering data into the field.
 
-**Read-Only**: If enabled, the field will be non-editable while displaying the value.
+**Read-Only**: Makes the field non-editable while it displays the value.
 
-**Prepend Text**: Adds a fixed string at the beginning of the input field ( mailto:).
+**Prepend Text**: Adds a fixed string at the beginning of the input field (for example, mailto:).
 
-**Append Text**: You can add a fixed string at the end of the input field.
+**Append Text**: Adds a fixed string at the end of the input field.
 
-**Cloneable**: Allows this field to be duplicated within the form if necessary.
+**Cloneable**: Lets the form duplicate this field if necessary.
 
 ![Genral Tab](/images/advanced-developer/custom-fields-meta/use-meta-box-custom-fields/Genral-Tab-06-scaled.webp)
 
 ### Advanced Tab
 
-**Before:** A text or HTML block appearing **before the input field**. For example, add a description, label, or styling element above the field.
+**Before**: A text or HTML block that appears **before the input field**. For example, add a description, label, or styling element above the field.
 
-**After:** A text or HTML block appears **after the input field**; for example, you can add instructions, error messages, or formatting details below the field.
+**After**: A text or HTML block that appears **after the input field**. For example, add instructions, error messages, or formatting details below the field.
 
-**Custom CSS Class:** This allows you to add one or more CSS class names to style this field uniquely. For example, custom-email-class can be used to add specific styles defined in your CSS file.
+**Custom CSS Class**: Adds one or more CSS class names to style this field. For example, `custom-email-class` can add specific styles defined in your CSS file.
 
-**Custom Sanitize Callback:** Specify a custom function to sanitize the input data. This option is very useful for additional email validation or processing before saving.
+**Custom Sanitize Callback**: Specifies a custom function to sanitize the input data. It is useful for extra email validation or processing before saving.
 
-**Save the Field:** Toggle to **Enable/Disable** saving the field’s value to the database.
+**Save the Field**: Turn this on or off to save the field’s value to the database.
 
-**Custom HTML5 attributes:** You can add any custom HTML5 attributes to the field by clicking the **+Add New** button.
+**Custom HTML5 attributes**: Click **+Add New** to add any custom HTML5 attributes to the field.
 
-**Validation:**  You can define rules to validate the field input before submission of the form. To do so, click the **+Add New** button. For example, you could Create a rule for allowed domains ( @example.com) or validate format compliance.
+**Validation**: Define rules to validate the field input before the form is submitted. Click **+Add New** to add a rule. For example, create a rule for allowed domains (for example, @example.com) or validate format compliance.
 
-**Custom Settings:** If you want to add additional configuration options, click the **+Add New** button under the **Custom Settings** options.
+**Custom Settings**: Click **+Add New** under **Custom Settings** to add more configuration options.
 
-After that, click the **Publish** button to save your custom fields.
+Click **Publish** to save your custom fields.
 
 ![Advanced Tab](/images/advanced-developer/custom-fields-meta/use-meta-box-custom-fields/advanced-tab-07-04-10-2025_04_00_PM-scaled.webp)
 
 ### Settings
 
-**Location:** Configure the location where the custom fields in this group will appear. Fields will appear for posts and pages (as selected in the dropdown).
+**Location**: Sets where the custom fields in this group appear. The fields appear for posts and pages, as you select in the dropdown.
 
-**Position:** You can choose the content position from the dropdown options **After Content** or **Side** the content.
+**Position**: Choose **After Content** or **Side** from the dropdown.
 
-**Priority:** You can set the field priority to High or Low. 
+**Priority**: Set the field priority to High or Low.
 
-**Style:** This uses the **Standard WordPress meta box** style. You can also choose **no meta style** from the dropdown options.
+**Style**: Uses the **Standard WordPress meta box** style. You can also choose **no meta style** from the dropdown.
 
-You can add **Additional Settings** from here as your required options.
+Add **Additional Settings** from here as you need.
 
-After all this is done, click the **Update** or **Publish** button.
+Click **Update** or **Publish**.
 
 ![Settings use Meta Box Custom](/images/advanced-developer/custom-fields-meta/use-meta-box-custom-fields/Settings-09-scaled.webp)
 
 ## Enable Post/CPT Module
 
-To enable post/cpt module, go to **Integrations** from the Fluent Forms Navbar, search for **Post/CPT** through the search bar, and get the **Post/CPT** module.
+1. Go to **Integrations** in the Fluent Forms Navbar.
+2. Search for **Post** in the search bar and find the **Post/CPT Creation** module.
+3. Turn on the **Enabled** button.
+4. Select an existing [**Post Form**](/create-a-post-form) from the Fluent Forms dashboard, or create a new one.
 
-Now, turn on the **Enabled** button.
-
-Now, select an existing [**Post Form**](/create-a-post-form) from the Fluent Forms dashboard or create a new one. 
+>[!Note]
+> The **Post Feeds** menu appears only in a **Post Form**. A regular or blank form does not show it, so you cannot map Meta Box fields there. Create the form with the **Post Form** type first.
 
 ![Create Post](/images/advanced-developer/custom-fields-meta/use-meta-box-custom-fields/create-post-form-10-scaled.webp)
 
 ## Map Meta Box Custom Fields
 
-Now, navigate to **Settings & Integration** in the post form settings. Go to the **Post Feed** page and click the **+Add New Post** button. Scroll down to the **Meta Box Plugin Mapping** section.
+1. Open the **Configuration** tab in the post form editor.
+2. Open **Integrations & Add-ons** in the left menu and click **Post Feeds**.
+3. Click **Add Post Feed**.
+4. Scroll down to the **MetaBox (MB) Plugin Mapping** section.
+
+The mapping section loads the fields of the **Post Type** you choose in the feed. Make sure your Meta Box field group has that post type in its **Location** setting. If the section is empty, check that the **Meta Box** plugin is active and that the field group matches the feed's post type.
 
 ![Post Feed](/images/advanced-developer/custom-fields-meta/use-meta-box-custom-fields/Post-Feed-11-scaled.webp)
 
 ### Create a New Feed
 
-**A. Feed Name:** Enter a unique name that identifies your feeds.
+**A. Feed Name:** Enter a unique name for your feed.
 
-**B. Submission Type:** Click the Radio button to select the **New Post** option for creating a new post or the **Update** option for updating an old post.
+**B. Submission Type:** Select **New Post** to create a new post, or **Update Post** to update an old post.
 
-**C. Allow Logged-out users to create posts:** Checking the **Allowed** button enables non-logged-in users to submit posts.
+**C. Allow Logged out user to create posts:** Check **Allowed** to let non-logged-in users submit posts. Uncheck it (the label changes to **Not Allowed**) to limit post submission to logged-in users.
 
-Or if you uncheck the **Allowed** button, it limits post submission to logged-in users only.
+**Post Status:** Sets the status of the saved post. The options are:
 
-**Post Status:** In the post status section you can set the posts where it is saved. The three options include:
+   - **Draft:** Saves submissions for manual review before publishing.
+   - **Publish:** Makes posts live on submission.
+   - **Pending:** Saves the post as Pending Review, so an admin approves it before publication.
+   - **Private:** Makes the post visible only to site admins and editors.
 
-   - **Draft:** Save submissions for manual review before publishing.
-   - **Publish:** Automatically make posts live upon submission.
-   - **Pending Review:** Requires admin approval before publication.
+   The default is **Publish**.
 
-**Comment Status:** Choose the comment Status dropdown options.
+**Comment Status:** Choose an option from the dropdown.
 
-   - **Open:** Allows visitors to comment on the submitted post.
-   - **Closed:** Disables comments for the post.
+   - **Open:** Lets visitors comment on the submitted post.
+   - **Close:** Disables comments for the post.
 
-**Post Format:** Based on the type of content, choose the post format, such as **Standard**, **Gallery**, or **Video**.
+**Post Format:** Appears only when your theme supports post formats. Choose the format of the new post, such as **Standard**.
 
-**D. Post Fields Mapping:** Now, map the form fields to WordPress post fields (Post Title and Post Content).
+**Default Category:** Choose the category that new posts use, such as **Uncategorized**.
+
+**D. Post Fields Mapping:** Map the form fields to WordPress post fields (Post Title and Post Content).
 
    - **Post Title:** Input from the form field mapped to the post title.
    - **Post Content:** Main content submitted by the user.
-   - **Post Excerpt:** Optional; used as a summary or teaser for the post.
+   - **Post Excerpt:** Optional. Used as a summary or teaser for the post.
 
-Taxonomies (like tags or categories) and featured images will also map automatically if present in the form.
+Taxonomies (like tags or categories) and featured images also map automatically if the form has them.
 
 ![Create Feed](/images/advanced-developer/custom-fields-meta/use-meta-box-custom-fields/Create-new-feed-12-scaled.webp)
 
-**E. MetaBox (MB) Plugin Mapping:** Now scroll down to the **Meta Box Plugin Mapping** section. 
+**E. MetaBox (MB) Plugin Mapping:** Scroll down to the **MetaBox (MB) Plugin Mapping** section. Under **General Fields**, select the custom field from **Meta Box** in the **MetaBox (MB) Field** dropdown. Then enter the matching form field in **Form Field (Value)**, for example `{inputs.event_location}`. Click **Add Another General Field** to map more fields. Use **Advanced Fields** for the other Meta Box field types.
 
-In the **Advanced Fields** section, select the custom field from **Meta Box** in the dropdown on the left. Choose the corresponding **Form field** from the dropdown on the right.
+**F. Conditional Logics:** To create the **MetaBox Post** only for certain submission values, turn on **Enable conditional logic**. To learn more, read the [Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic) guide.
 
-**F. Enable Conditional Logic:** If you want to allow **MetaBox Post** conditionally based on your submission values, then **Enable Conditional Logic** options. To learn more about this conditional logic, read the [Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic) guide.
-
-Once all done, click the **Save Feed** button.
+Click **Save**.
 
 ![Map Meta Box Feed](/images/advanced-developer/custom-fields-meta/use-meta-box-custom-fields/map-the-metabox-feed-13.webp)
 
-Go to the **Preview Page** and add some data to the form. When you're done, click the **Submit** **Form** button.
+Go to the **Preview Page**, add some data to the form, and click **Submit Form**.
 
 ![Preview Post use Meta Box Custom](/images/advanced-developer/custom-fields-meta/use-meta-box-custom-fields/Preview-Post-13-1-scaled.webp)
 
-Next, go to the **Posts** page to check out your submitted post. Click on the **Edit** option of your **Post**.
-
-You’ll notice the **Metabox custom field** on the **Post** page and the value at the bottom. This is how you can apply custom fields using Fluent Forms.
+Go to the **Posts** page and click **Edit** on your submitted **Post**. The **Metabox custom field** and its value appear on the **Post** page.
 
 ![Final Custom Post](/images/advanced-developer/custom-fields-meta/use-meta-box-custom-fields/Final-Custom-post-13-scaled.webp)
-
-Following this guide, you can easily integrate **Meta Box custom fields** with **Fluent Forms**, enhancing your post-creation process with custom data tailored to your needs.

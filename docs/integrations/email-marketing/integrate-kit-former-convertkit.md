@@ -1,12 +1,12 @@
 ---
-description: "Fluent Forms integrates with Kit (Former ConvertKit), an email marketing tool that helps you collect customer information and automatically adds it to…"
+description: "Connect Kit (Former ConvertKit) with Fluent Forms to add form submissions to your Kit forms and subscriber list, tag contacts automatically, and grow your audience."
 ---
 
 # Integrate Kit (Former ConvertKit)
 
-**Fluent Forms** integrates with [Kit (Former ConvertKit)](http://convert.com), an email marketing tool that helps you collect customer information and automatically adds it to your Kit Subscriber List through the users of Fluent Forms.
+Fluent Forms integrates with [Kit (Former ConvertKit)](https://kit.com), an email marketing tool that helps you collect customer information and automatically adds it to your Kit subscriber list through the users of Fluent Forms.
 
-This article will guide you through integrating **Kit (Former ConvertKit)** with **Fluent Forms** on your **WordPress Site**.  
+This article guides you through integrating **Kit (Former ConvertKit)** with **Fluent Forms** on your WordPress site.
 
 <div class="youtube-embed">
   <iframe src="https://www.youtube.com/embed/1K5tYyIE9aQ" title="YouTube video player" frameborder="0" allow="accelerated-sensors; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -17,85 +17,78 @@ This article will guide you through integrating **Kit (Former ConvertKit)** with
 
 ## Enable ConvertKit Integration
 
-Go to **Integrations** from the **Fluent Forms Navbar**, search for **ConvertKit** through the search bar, and get the **ConvertKit** integration module.
+First, go to **Integrations** in the **Fluent Forms Navbar**, search for **ConvertKit** in the search bar, and find the **ConvertKit** integration module.
 
-Now, turn on the **Toggle** to enable the **ConvertKit**. Then, you will see the ConvertKit’s **Settings Icon** on the right side, click on it.
+Now, turn on the **Toggle** to enable **ConvertKit**. Then, click the **Manage** button next to it.
 
 ![Enabled Convertkit Fluent Forms](/images/integrations/email-marketing/integrate-kit-former-convertkit/1.-Enabled-ConvertKit-scaled.webp)
 
-Once you enable ConvertKit, you will be asked for the **ConvertKit API Key** and **ConvertKit API Secret** of your **ConvertKit Account**.
+Once you enable **ConvertKit**, Fluent Forms opens the **ConvertKit Settings** page. It asks for the **ConvertKit API Key** and **ConvertKit API Secret** of your **ConvertKit Account**.
 
 ![Convertkit API Key And Secret Key](/images/integrations/email-marketing/integrate-kit-former-convertkit/2.-ConvertKit-API-Key-and-Secret-Key-scaled.webp)
 
-### Get the ConvertKit API URL and API Key
+### Get the ConvertKit API Key and API Secret
 
-First, log in to your [ConvertKit Account](https://app.kit.com/users/login), go to the **Profile** **Menu** from the top right corner, and click the **Settings** button. 
+First, log in to your [ConvertKit Account](https://app.kit.com/users/login) and click **Settings** at the bottom of the left sidebar.
 
 ![Convertkit Settings Fluent Forms](/images/integrations/email-marketing/integrate-kit-former-convertkit/3.-ConvertKit-Settings-scaled.webp)
 
-Now, open the **Developer** tab and you will get your desired **API Key** and **API Secret.** Simply, copy them by clicking the **Copy** buttons.
+Now, open **API keys** and select the **V3 (deprecated)** tab. Here, you get your desired **API Key** and **API Secret**. Simply copy them by clicking the **Copy** buttons.
 
 ![Copy API Keys](/images/integrations/email-marketing/integrate-kit-former-convertkit/4.-Copy-API-Keys.webp)
 
 ## Connect ConvertKit with Fluent Forms
 
-Then, return to the **ConvertKit Settings** page under the **Configure Integrations** tab of the **Global Settings** section from the **Fluent Forms** **Navbar**. 
+Then, return to the **ConvertKit Settings** page. To open it, go to **Integrations** in the top bar and click **Manage** next to the module.
 
 Paste the **API Key** and **API Secret** you copied from **ConvertKit** into the **ConvertKit API Key** and **ConvertKit API Secret** fields respectively.
 
-Finally, press the **Save Settings** button to make your **ConvertKit Integration** module functional.
+Finally, click the **Save** button to make your **ConvertKit Integration** module functional.
 
 ![Paste API Keys](/images/integrations/email-marketing/integrate-kit-former-convertkit/5.-Paste-the-API-Keys-scaled.webp)
 
-Here, you can see that your ConvertKit is connected to your **Fluent Forms** successfully.
+Here, you can see that your ConvertKit is connected to Fluent Forms successfully.
 
-You can verify/disconnect it anytime by clicking the **Verify Connection Again/Disconnect ConvertKit** buttons if needed. 
+You can verify or disconnect it anytime by clicking the **Verify connection again** or **Disconnect ConvertKit** button if needed.
 
 ![Verifydisconnect Button Fluent Forms](/images/integrations/email-marketing/integrate-kit-former-convertkit/6.-VerifyDisconnect-button--scaled.webp)
 
 ## Integrate ConvertKit into Fluent Forms
 
-First, go to **Forms** from the **Fluent Forms Navbar**, **select** the **Desired Form** where you want to integrate your **ConvertKit** and click the **Settings** button. 
+First, go to **Forms** in the **Fluent Forms Navbar**, select the form where you want to integrate **ConvertKit**, and click **Configuration** in the form's top bar.
 
 > [!Note]
-> If you do not have an existing form, see [Create a Form from Scratch](/create-a-form) or [Create a Form using Templates](/using-and-customizing-pre-built-quick-forms).
+> If you do not have a form yet, see [Create a Form from Scratch](/create-a-form) or [Create a Form using Templates](/using-and-customizing-pre-built-quick-forms).
 
 ![Open Settings Integrate Kit (Former ConvertKit)](/images/integrations/email-marketing/integrate-kit-former-convertkit/Open-Desired-Form-Settings-3-scaled.webp)
 
-Once you are on the **Settings & Integrations**, go to the **Configuration Integrations** tab, click the **Add New Integration** button, and select **ConvertKit Integration** feed from the dropdown list. 
+Once you are on the **Configuration** page, go to **Integrations & Add-ons** → **Integrations**, click the **Add New Integration** button, and select the **ConvertKit Integration** feed from the drawer.
 
 ![Add Integration Button Integrate Kit (Former ConvertKit)](/images/integrations/email-marketing/integrate-kit-former-convertkit/7.-Add-New-Integration-button-scaled.webp)
 
-Here, you will find a required field to set a **Name** for your integration feed according to your preference.
-Also, you must select the **ConvertKit Form** from the dropdown where you want to send the submitted form data.
+Here, you find a required field to set a **Name** for your integration feed according to your preference. Also, you must select the **ConvertKit Form** from the dropdown where you want to send the submitted form data.
 
 ![Convertkit Dropdown Fluent Forms](/images/integrations/email-marketing/integrate-kit-former-convertkit/8.-ConvertKit-Form-dropdown-scaled.webp)
 
-Once you select the form, a pop-up page will appear with various settings options for configuring the ConvertKit.
+Once you select the form, the feed settings open with these options:
 
-1. **Name:** From here, you can change the name anytime if needed.
+1. **Enable This feed:** Keep this toggle on to ensure this integration feed remains enabled, so all the actions of this feed work properly.
+2. **Name:** From here, you can change the name anytime if needed.
+3. **ConvertKit Form:** From here, you can change the ConvertKit form anytime if needed.
+4. **Map Fields:** Use the fields under this option to properly link your ConvertKit fields with the form fields. Select a form field for **Email Address**, which is required. You can easily select the value for **First Name** using the **Shortcode Icon**.
+5. **Contact Tags:** With this option, you can add tags to your ConvertKit contacts by selecting them from the **Select Tags** dropdown. Also, check **Enable Dynamic Tag Selection** to let ConvertKit add customized tags for specific contacts based on your submission values and the conditions you set.
+6. **Conditional Logics:** Check **Enable conditional logic** to run the ConvertKit integration only when your submission values match the conditions you set. To learn more, read the [Conditional Logic guide](/set-up-forms-with-conditional-logic).
 
-2. **ConvertKit Form:** From here, you can change the ConvertKit Form anytime if needed.
-
-3. **Map Fields:** Use all the fields under this option to properly link your ConvertKit Fields with the Form Fields. You can easily select the value for the Form Fields based on the ConvertKit Fields using the Shortcode Arrow.
-
-4. **Contact Tags:** With this option, you can add tags to your ConvertKit contacts with a comma-separated list (e.g. new lead, crucial users, web source). Commas within a merge tag value will be created as a single tag. Also, you can use ShortCodes as the tag.Enable Dynamic Tag Input: This option allows ConvertKit to add customized tags for specific contacts based on your submission values according to your set conditions.
-
-5. **Conditional Logics:** This option allows ConvertKit integration to function conditionally based on your submission values according to your set conditional logic/s. To learn more, read the [Conditional Logic guide](/set-up-forms-with-conditional-logic).
-
-6. **Enable This Feed:** Check this option, to ensure this integration feed remains enabled, and all the actions of this feed function properly.
-
-Once the setup is done, finally, click the **Save Feed** button.
-And, your ConvertKit will be integrated into this specific form!
+Once the setup is done, finally, click the **Save** button. Your ConvertKit is now integrated into this specific form!
 
 ![Save Feed Button Integrate Kit (Former ConvertKit)](/images/integrations/email-marketing/integrate-kit-former-convertkit/9.-Save-Feed-button-scaled.webp)
 
-After successful Integration, now you will see that your **ConvertKit Integration Feed** has been added here. 
+After a successful integration, you see that your **ConvertKit Integration Feed** is added to the list.
 
-You can modify your feed anytime by clicking the **Settings Icon** and delete it by clicking the **Trash Icon**. 
+You can modify your feed anytime by clicking the **Edit** icon, duplicate it with the **Copy** icon, and delete it with the **Trash** icon.
 
-Also, you can disable or enable this feed anytime by turning off the **Toggle** if needed.
+Also, you can disable or enable this feed anytime by turning the **Toggle** off or on.
 
 ![Added Converkit Integration Feed](/images/integrations/email-marketing/integrate-kit-former-convertkit/10.-Added-ConverKit-Integration-feed-scaled.webp)
 
-This way you can easily integrate ConvertKit with Fluent Forms!
+This way, you can easily integrate **ConvertKit** with **Fluent Forms**!

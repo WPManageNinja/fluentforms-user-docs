@@ -1,141 +1,189 @@
 ---
-description: "The PDF Module in Fluent Form is an amazing feature that allows you to export form entries as PDF files. It is easy to save, share, and manage submissions."
+description: "The PDF Module in Fluent Forms turns form submissions into PDF files you can download from an entry or attach to email notifications."
 ---
 
 # PDF Module
 
-The PDF Module in Fluent Form is an amazing feature that allows you to export form entries as **PDF** files. It is easy to save, share, and manage submissions. 
+The **PDF Module** turns form submissions into **PDF** files. Create a PDF feed for a form, design the layout, and then download the file from an entry or attach it to your email notifications. Use it for receipts, contact lists, certificates, and any record you want to save or share.
 
-This guide will show you how to export an entry as a PDF with no hassle.
+This guide shows you how to install the PDF add-on, set global PDF styles, create a PDF feed, and download or email the PDF.
 
 ## Install and Activate the PDF Generator Plugin
 
-Install the **Fluent Forms PDF Generator** extension to enable PDF export.
+PDF export comes from the free **Fluent Forms PDF Generator** plugin. Install it from the WordPress plugin directory.
 
-In your WordPress dashboard, go to **Plugins**, click **Add New Plugin**, and search for **Fluent Forms PDF Generator**. Install and activate the plugin. A **Fluent Forms PDF** tab appears in the modules section. The extension installs from WordPress.org automatically.
+In your WordPress dashboard, go to **Plugins**, click **Add New Plugin**, and search for **Fluent Forms PDF Generator**. Click **Install Now**, then **Activate**.
 
 ![PDF Generator Plugin](/images/modules/pdf-module/pdf-generator-plugin-01-scaled.webp)
 
-## Install and Activate the PDF Feed
+## Open the PDF Module
 
-After activating the PDF generator plugin, click the **Integration** section from the top menu bar. Then, select the **Fluent Form PDF** section. Here, you will see the **Fluent Form PDF Modules**. Now, click **Install Fonts** to set up the required fonts and elements.
+After you activate the plugin, click **Integrations** in the Fluent Forms navigation bar and open the **Fluent Forms** tab. **Fluent Forms PDF** appears in the list with an **Installed** label. Click **Configure** to open its settings.
 
-Wait for the installation to complete. A success message will confirm the setup.
+If you see **Install** instead, click it to install the add-on from here.
+
+![Fluent Forms PDF listed on the Integrations page with the Configure button highlighted](/images/modules/pdf-module/PDF-module-integration-02-scaled.webp)
+
+Wait for any font installation to finish before you leave the page.
 
 > [!Note]
-> Do not close the window until the installation finishes.
-
-![PDF Module Integration](/images/modules/pdf-module/PDF-module-integration-02-scaled.webp)
-
-Your **Fluent PDF Module** is active, so you can now use the **PDF Feed** of Fluent Form.
-
-![PDF](/images/modules/pdf-module/Fluent-Form-PDF-04-1-scaled.webp)
+> If the page shows an **Install Missing Fonts** button (the label includes the number of missing fonts, for example **Install 3 Missing Fonts**), click it to download the fonts the PDF needs. Do not close the window until the installation finishes.
 
 ## Configure Global PDF Settings
 
-To configure Global PDF Settings, go to your WordPress dashboard, hover over Fluent Forms Pro, and select **Settings**. This will open Fluent Forms' **Global Settings** window.
+**Configure** opens the **Fluent PDF** settings page. You can also reach it from the Fluent Forms navigation bar. Click the **Settings** (gear) icon, expand **Other Settings** in the left sidebar, and select **PDF Settings**.
 
-Now, click on **PDF Settings**. Here, you will need to configure **PDF** settings globally. Note that each form can override this setting.
+The **Fluent PDF Settings** card sets the default layout and typography for every PDF feed. Each form's PDF feed can override these defaults.
 
-![PDF Setting](/images/modules/pdf-module/PDF-Setting-05-scaled.webp)
+- **Page Layout:** Choose the **Paper size**, the **Orientation** (**Portrait** or **Landscape**), and the **Language Direction**. Select **RTL** for right-to-left languages such as Arabic or Hebrew.
+- **Typography:** Choose the **Font Family** and set the **Font size**. Only installed fonts appear in the list. Use **Download more fonts** to add others.
+- **Colors:** Set the **Font color**, **Heading color**, and **Accent color**. Fluent Forms uses the accent color for borders and breaks.
 
-## Setting Up a PDF Feed for a Form
+Click **Save** at the top right to keep your changes.
 
-To enable PDF export for a specific form, follow these steps-
+![Fluent PDF Settings page with Page Layout, Typography, and Colors](/images/modules/pdf-module/PDF-Setting-05-scaled.webp)
 
-Open the form where you want to allow **PDF Export**. Navigate to the **Settings & Integrations** tab.
+## Add a PDF Feed to a Form
+
+Open the form and click **Configuration** in the top bar. Expand **Integrations & Add-ons** in the left sidebar and click **PDF Feeds**. Then click **Add PDF Feed** at the top right.
 
 > [!Note]
-> If you do not have any existing forms, read [Create a Form from Scratch](/create-a-form) or [Create a Form using Templates](/using-and-customizing-pre-built-quick-forms) to create a new one.
+> If you do not have a form yet, read [Create a Form from Scratch](/create-a-form) or [Create a Form using Templates](/using-and-customizing-pre-built-quick-forms).
 
-Now click on **PDF Feeds** from the left sidebar. Then click the **Add PDF Feed** button.
+![PDF Feeds page with the Add PDF Feed button highlighted](/images/modules/pdf-module/enable-PDF-Settings-06-1-scaled.webp)
 
-![Enable PDF Settings Fluent Forms PDF Module](/images/modules/pdf-module/enable-PDF-Settings-06-1-scaled.webp)
+The **Create new PDF Feed** popup asks you to select a template.
 
-## Customizing the PDF Feed
+- **General:** A basic layout for any form.
+- **Certificate:** A bordered layout for certificates.
+- **Invoice:** An invoice layout. This template appears only for forms that collect payments.
 
-A popup will appear asking you to choose a **PDF Template**. Select the available template.
+Click a template to open the feed settings.
 
-![Select PDF Template Fluent Forms PDF Module](/images/modules/pdf-module/Select-a-PDf-Template-07-scaled.webp)
+![Create new PDF Feed popup with the General template highlighted](/images/modules/pdf-module/Select-a-PDf-Template-07-scaled.webp)
+
+## Customize the PDF Feed
+
+The feed settings page has two tabs, **PDF Content** and **Appearance**. The fields on the **PDF Content** tab depend on the template you chose. The steps below cover the **General** template. For the **Certificate** template, see [Certificate Template](#certificate-template).
 
 ### PDF Content
 
-**A. Feed Title:** Set the feed title for the PDF Feed. Also, add a shortcode from the dropdown options on the right side.
+**Feed Title:** Enter a name for the feed. This name also becomes the PDF file name. Click the `{ }` icon to insert a shortcode.
 
-**B. Header Content:** Enter the header custom text here. You can also **Add Shortcode** here. 
+**Header Content:** Enter the text or media that appears at the top of every page.
 
-**C. PDF Body Content:** This section allows you to design the main content of your PDF. 
+**PDF Body Content:** Design the main part of the PDF. The default `{all_data}` shortcode adds every submitted field. Use the toolbar to format the text, or switch to the **Code** view for full HTML control.
 
-For example, using **{all_data}** will include all submitted form data in the PDF. You can also click the **Add Shortcode** button to insert dynamic content using shortcodes. This enables you to format your content precisely, creating clean, well-organized, and dynamic PDFs that display your form data exactly as needed.
+**Footer Content:** Enter the text that appears at the bottom of every page.
 
-Fluent Forms also provides an HTML editor for full control over the PDF layout and design. Click the **Code** view to access it. 
+![PDF Content tab with the Feed Title, Header Content, and PDF Body Content](/images/modules/pdf-module/3333-scaled.webp)
 
-**D. Footer Content:** Enter the custom Footer text here. 
+To add dynamic data, click **Add Shortcodes** above any editor. Pick a group on the left, such as **Input Options**, **Label Options**, **General SmartCodes**, **Entry Attributes**, **PDF**, **Post**, or **Quiz**. Then click a shortcode on the right to insert it. You can also search by name.
 
-**E. Allow Download:** Select the **Yes**/**No** options toggle to enable **PDF** downloads.
+Below the body content, you can use conditional content in the PDF body. Select the **Documentation** link there to learn more.
 
-**F. Shortcode:** You can use this shortcode on the submission message to generate a **PDF** link.
+![Add Shortcodes menu in the footer content](/images/modules/pdf-module/pdf-content-shortcodes-07.webp)
 
-![Fluent Forms PDF Module step](/images/modules/pdf-module/3333-scaled.webp)
+At the bottom of the tab, set the download options.
+
+**Allow Download:** Select **Yes** to let users download the PDF when they submit the form. Only logged-in users can download it.
+
+**Shortcode:** Copy this shortcode into the form's confirmation message to show a PDF download link.
 
 ### Appearance
 
-You can override the PDF appearance you have set up globally from the Appearance tab. 
+Open the **Appearance** tab to override the global PDF settings for this feed.
 
-**A. Paper Size:** Select the page format from the dropdown options.
+- **Page layout:** Set the **Paper size**, **Orientation**, and **Language Direction**.
+- **Typography:** Set the **Font Family** and **Font size**. Use the **Plus** and **Minus** buttons to change the size.
+- **Colors:** Set the **Font color**, **Heading color**, and **Accent color**.
 
-**B.** **Orientation**: Choose the orientation, Portrait or Landscape, from the dropdown options.
+![Appearance tab with page layout, typography, and colors](/images/modules/pdf-module/Appearance-09-scaled.webp)
 
-**C. Font Family:** Select a font for the PDF text from the dropdown options.
+Scroll down for the **Watermark** and **Security** options.
 
-**D. Font Size:** You can adjust your font size by clicking the **Plus** or **Minus** Icon.
+- **Watermark Image:** Click **Upload Media** to add an image as a watermark.
+- **Watermark Text:** Enter text to use as a watermark.
+- **Watermark Opacity:** Enter a value between **1** and **100**.
+- **Watermark Position:** Check **Set as background** to place the watermark behind the content.
+- **PDF Password:** Enter a password to protect the PDF. Leave it empty for no password.
 
-**E. Font Color:** Select font color from the color plate.
+Click **Save** at the top right to add the feed to your form.
 
-**F. Heading color:** Select the heading color from the color plate.
+![Appearance tab with the Watermark and Security options](/images/modules/pdf-module/Appearance-09-scaled-2.webp)
 
-**G. Accent Color:** Select the accent color from the color plate. The accent color is used for borders, breaks, etc.
+### Certificate Template
 
-**H. Language Direction:** Scripts like Arabic and Hebrew are written right to left. For Arabic/Hebrew, please select **RTL**. Others, by default, select **LTR** options.
+The **Certificate** template builds a ready-made certificate from each submission. Its **PDF Content** tab has its own fields, grouped in cards, instead of the header, body, and footer editors. Fluent Forms fills most fields with default text, so you only change what you need.
 
-I. **Watermark Image:** Upload an image as a **background watermark**.
+Start with the **Feed Title**, then fill in each card.
 
-**J. Watermark Text:** Enter text to be used as a **watermark**.
+**Header**
 
-**K. Watermark Opacity:** Controls the transparency of the watermark (**1-100**). The watermark's opacity is significant, and 50 is the recommended size.
+- **Logo:** Click **Upload Media** to add an optional logo at the top.
+- **Title:** The main heading. The default is **Certificate of Achievement**.
+- **Intro Line:** The line above the recipient's name. The default is **This certificate is proudly presented to**.
 
-**L. Watermark Position:** Option to set the watermark as a background.
+**Recipient & Award**
 
-**M. PDF Password:** You can set a password for protected PDF access. If you don't want to enter the password, leave the options.
+- **Recipient:** The name on the certificate. It accepts shortcodes, such as `{inputs.name_1}`, so each certificate shows the name the user entered.
+- **Reason Line:** The line above the subject. The default is **For successfully completing**.
+- **Subject:** The course, award, or subject name.
+- **Score Line:** Fluent Forms fills this in automatically for quiz forms. Clear it to hide the score.
+- **Description:** An optional paragraph under the subject.
 
-When the change is complete, click the **Save Feed** button, and the **PDF Feed** will be added to your form.
+![Certificate template with the Header and Recipient & Award cards](/images/modules/pdf-module/certificate-template-settings-01.webp)
 
-![Appearance Fluent Forms](/images/modules/pdf-module/Appearance-09-scaled.webp)
+**Signature & Issuer**
 
-## Downloading a Form Entry as a PDF
+- **Issuer / Organisation:** An optional organization name above the date and signature.
+- **Signature Image:** Upload a signature image.
+- **Signature Label:** The text under the signature. The default is **Authorized Signature**.
+- **Date:** The default `{submission.created_at}` shows the submission date. Clear it to hide the date.
+- **Seal / Badge:** An optional seal or badge image beside the signature.
+- **Certificate ID:** An optional certificate number at the bottom. Use a shortcode such as `{inputs.certificate_no}` to pull it from a form field. Leave it empty to hide it.
 
-Once you have customized the form and added the PDF Feed, go to the [**Entries**](/managing-entries) section of the chosen form.
+**Border & Background**
 
-Now, select any submission entry you wish to work on and click the **View Icon** of that entry.
+- **Certificate Border:** Choose **Double**, **Single**, or **None**.
+- **Divider Style:** Choose **Diamonds**, **Line**, or **None**.
+- **Background Image:** Upload an image to use as the certificate background.
+- **Background Opacity:** Enter a value between **1** and **100**.
+- **Background Fit:** Choose **Stretch**, **Contain**, or **Repeat**.
 
-![Entries Fluent Forms](/images/modules/pdf-module/entries-10-scaled.webp)
+**Download & Shortcode**
 
-From here, you will see the Download option for your PDF Feed preview. Then click the **Download PDF** button to generate and save the file. 
+- **Allow Download:** Select **Yes** to let users download the certificate. Only logged-in users can download it.
+- **Shortcode:** Copy this shortcode into the confirmation message to show a download link.
 
-![PDF Download](/images/modules/pdf-module/PDf-download-10-1-scaled.webp)
+![Certificate template with the Signature & Issuer and Border & Background cards](/images/modules/pdf-module/certificate-template-settings-02.webp)
 
-## Sending Form Entries as PDFs via Email
+Open the **Appearance** tab to change the paper size, fonts, and colors. A certificate defaults to **Landscape**, the **Dejavu Sans** font, and a gold accent color. Click **Save** to add the feed.
 
-To learn how to add PDF Feed into Admin/User Email for a specific Form, follow the steps with the screenshots below –
+### Edit or Delete a PDF Feed
 
-To automatically send form entries as PDFs in emails, navigate to **Email Notifications Settings** for your form. Scroll down to **PDF Attachments** (above the Advanced tab). 
+Your new feed appears under **PDF Feeds** with its template name below it. Click the **Edit** (pencil) icon to change the feed. Click the **Delete** (trash) icon to remove it.
 
-Then, select the **PDF feed** you want to attach to emails. It ensures users receive a **PDF version of their form submission** via email.
+![PDF Feeds list with the Edit and Delete icons highlighted](/images/modules/pdf-module/edit-and-delete-pdf-feed-10.webp)
 
-When a user submits the form, this PDF Feed will be sent to the **Admin Email**.
+## Download a Form Entry as a PDF
 
-To learn more, read [How to Setup Admin/User Email Notifications](/setup-adminuser-email-notifications).
+After you add a PDF feed, open the [**Entries**](/managing-entries) page. Click the **three-dot** menu at the end of an entry row and select **View entry**.
 
-![Fluent Forms PDF Module step](/images/modules/pdf-module/11-scaled.webp)
+![Entries page with the three-dot menu and View entry highlighted](/images/modules/pdf-module/entries-10-scaled.webp)
 
-Now you can create, download, and email a PDF Template feed in your Fluent Form.
+On the entry page, the **PDF Downloads** card in the right column lists each PDF feed for the form. Click a feed name to generate and download the PDF.
+
+![PDF Downloads card on the entry page with the feed link highlighted](/images/modules/pdf-module/PDf-download-10-1-scaled.webp)
+
+## Send Form Entries as PDFs by Email
+
+To attach the PDF to an email notification, open the form and click **Configuration**. Expand **Responses** in the left sidebar, click **Email Notifications**, and edit the notification you want.
+
+Scroll to **PDF Attachments** and check the PDF feed you want to attach. Recipients then get the PDF with the notification email. For example, the **Admin Notification** sends the PDF to the admin email each time someone submits the form.
+
+Click **Save** to apply the change. To learn more about notifications, read [How to Setup Admin/User Email Notifications](/setup-adminuser-email-notifications).
+
+![PDF Attachments option in the Admin Notification settings](/images/modules/pdf-module/11-scaled.webp)
+
+You can now create, download, and email a PDF from your form entries.

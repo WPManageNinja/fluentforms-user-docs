@@ -1,27 +1,27 @@
 ---
-description: "Fluent Forms integrates with HubSpot so form submissions can create or update HubSpot contacts and add them to your lists automatically."
+description: "Integrate HubSpot with Fluent Forms to create or update HubSpot contacts from form submissions and add them to your lists automatically."
 ---
 
 # HubSpot Integration
 
-Fluent Forms integrates with **HubSpot** so form submissions can create or update HubSpot contacts and add them to your lists automatically.
+The **HubSpot** integration lets form submissions create or update HubSpot contacts and add them to your lists automatically.
 
-This guide covers enabling the integration, creating a HubSpot **Service Key**, connecting it to Fluent Forms, preparing a static list, configuring a form feed, and testing the connection.
+This guide shows you how to enable the integration, create a HubSpot **Service Key**, connect it to Fluent Forms, prepare a static list, configure a form feed, and test the connection.
 
 > [!Note]
 > **HubSpot** integration requires **Fluent Forms Pro**. See [Upgrade to Fluent Forms Pro Add-on](/upgrade-to-pro-add-on).
 
 ## Before You Start
 
-- **Fluent Forms Pro** is installed, activated, and updated to the latest version.
-- You are a **Super Admin** in your HubSpot account, or you have **Developer tools** access. Only these users can create Service Keys.
+- Install, activate, and update **Fluent Forms Pro** to the latest version.
+- Use a HubSpot account where you are a **Super Admin** or have **Developer tools** access. Only these users can create Service Keys.
 
 > [!Note]
 > **Already connected with a private app token?** You don't need to change anything. HubSpot keeps existing legacy private apps working. Use this guide when you connect for the first time or need a new key.
 
 ## Enable HubSpot Integration
 
-Go to **Integrations** in the Fluent Forms navbar, search for **HubSpot**, and turn on its **Enabled** toggle. Then click the **Settings** icon on the HubSpot card.
+Go to **Integrations** in the Fluent Forms navbar, search for **HubSpot**, and turn on its **Enabled** toggle. Then click **Manage** on the HubSpot card.
 
 ![Enable HubSpot integration module](/images/integrations/crm/hubspot-integration/enable-hubspot-integration-01-scaled.webp)
 
@@ -75,9 +75,9 @@ On the key's page, click **Copy** next to the **Service Key**. The key starts wi
 
 ## Connect HubSpot with Fluent Forms
 
-Go to **Fluent Forms** > **Global Settings** > **Configure Integrations** > **HubSpot**.
+Go to **Integrations** from the top bar and click **Manage** next to **HubSpot**.
 
-Paste the Service Key into the **HubSpot Access Token** field and click **Save Settings**.
+Paste the Service Key into the **HubSpot Access Token** field and click **Save**.
 
 ![Paste HubSpot API access token](/images/integrations/crm/hubspot-integration/hubspot-api-access-token-10-scaled.webp)
 
@@ -89,12 +89,12 @@ When the key is accepted, you see **Your HubSpot API integration is up and runni
 
 Skip this step if you only want to create contacts. HubSpot now calls lists **Segments**, and Fluent Forms can add contacts only to **Static** segments.
 
-- In HubSpot, go to **Segments** in the left sidebar.
-- Click **Create segment** > **Manually**.
-- Choose **Contacts** and click **Next**.
-- Name the segment. No filters are needed.
-- Click **Next**. Under **Choose processing type**, select **Static**.
-- Click **Save and process segment**.
+1. In HubSpot, go to **Segments** in the left sidebar.
+2. Click **Create segment** > **Manually**.
+3. Choose **Contacts** and click **Next**.
+4. Name the segment. No filters are needed.
+5. Click **Next**. Under **Choose processing type**, select **Static**.
+6. Click **Save and process segment**.
 
 > [!Note]
 > **Active** segments don't appear in Fluent Forms, because HubSpot adds and removes their members automatically.
@@ -108,31 +108,27 @@ Go to **All Forms** and open the form you want to connect, or create a new one.
 
 ![Open form settings for HubSpot integration](/images/integrations/crm/hubspot-integration/Forms-Fluent-settings-y-scaled.webp)
 
-In the form's **Settings & Integrations**, open **Configure Integrations**, click **Add New Integration**, and select **HubSpot Integration**.
+In the form's **Configuration** page, go to **Integrations & Add-ons** → **Integrations**, click **Add New Integration**, and select **HubSpot Integration** from the drawer.
 
 ![Add HubSpot integration to the form](/images/integrations/crm/hubspot-integration/41.webp)
 
 ## Configure HubSpot Integration Feed
 
-**A. Name:** Enter a name for this feed.
+- **Name:** Enter a name for this feed.
+- **HubSpot List:** Select the static segment that receives form data, or leave it empty to only create contacts.
+- **Map Fields:** Choose the form field for **Email Address** (required). Optionally map **First Name**, **Last Name**, **Website**, **Company**, **Phone**, and address fields.
+- **Other Fields:** Click the **Plus** icon to map any other HubSpot contact property.
+- **Conditional Logics:** Send data to HubSpot only when your conditions match. See [Set up Forms with Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic).
+- **Update:** Tick **Enable Contact Update** so a returning email updates the existing contact instead of failing.
+- **Enable This feed:** Keep this toggle at the top of the feed editor turned on to activate the integration.
 
-**B. HubSpot List:** Select the static segment that receives form data, or leave it empty to only create contacts.
-
-**C. Map Fields:** Choose the form field for **Email Address** (required). Optionally map **First Name**, **Last Name**, **Website**, **Company**, **Phone**, and address fields.
-
-**D. Other Fields:** Click the **Plus** icon to map any other HubSpot contact property.
-
-**E. Conditional Logics:** Send data to HubSpot only when your conditions match. See [Set up Forms with Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic).
-
-**F. Update:** Tick **Enable Contact Update** so a returning email updates the existing contact instead of failing.
-
-**G. Status:** Keep **Enable This feed** ticked to activate the integration.
-
-Click **Save Feed**.
+Click **Save**.
 
 ![Configure HubSpot integration feed](/images/integrations/crm/hubspot-integration/hubspot-feed.webp)
 
-After saving, your HubSpot feed appears in the integrations list. Edit it with the **Settings** icon, delete it with the **Trash** icon, or toggle it on or off as needed.
+![HubSpot integration feed, other fields, conditional logic, and update options](/images/integrations/crm/hubspot-integration/hubspot-feed-02.webp)
+
+After saving, your HubSpot feed appears in the integrations list. Edit it with the **Edit** icon, copy it with the **Duplicate** icon, delete it with the **Trash** icon, or toggle it on or off as needed.
 
 ![Saved HubSpot integration feed](/images/integrations/crm/hubspot-integration/14-1-scaled.webp)
 
@@ -144,16 +140,16 @@ If the old list ID cannot be mapped to a Lists v3 ID, open the feed, re-select t
 
 ## Test the Integration
 
-- Submit the form once with a test email address.
-- In Fluent Forms, open the entry under **Entries**. Its **Submission Logs** show the HubSpot feed result. The feed runs in the background, so the log can take a moment to appear. Learn more about [managing entries in Fluent Forms](/managing-entries).
+1. Submit the form once with a test email address.
+2. In Fluent Forms, open the entry under **Entries**. Its **Submission Logs** show the HubSpot feed result. The feed runs in the background, so the log can take a moment to appear. Learn more about [managing entries in Fluent Forms](/managing-entries).
 
 ![Form entries after HubSpot integration](/images/integrations/crm/hubspot-integration/15-scaled.webp)
 
-- In HubSpot, go to **CRM** > **Contacts** and find the test contact.
+3. In HubSpot, go to **CRM** > **Contacts** and find the test contact.
 
 ![HubSpot contacts from Fluent Forms submissions](/images/integrations/crm/hubspot-integration/hubspot-contact-14-scaled.webp)
 
-- If you chose a list, open the segment and check that the contact is listed. The segment's **Size** number can lag a few minutes behind the member list.
+4. If you chose a list, open the segment and check that the contact is listed. The segment's **Size** number can lag a few minutes behind the member list.
 
 ## Troubleshooting
 

@@ -1,44 +1,44 @@
 ---
-description: "Fluent Forms allows you to track, view, and manage all your form submissions without opening each form individually."
+description: "Fluent Forms allows you to track, view, filter, and export all your form submissions from one Entries dashboard without opening each form individually."
 ---
 
 # Managing Entries
 
-Fluent Forms allows you to track, view, and manage all your form submissions without opening each form individually. Every user submission is automatically saved in the backend, and you can easily see a summary of all submissions from the **All Forms** screen.
+Fluent Forms lets you track, view, and manage all your form submissions without opening each form. Fluent Forms saves every user submission in the backend, and the **All Forms** screen shows a summary of all submissions.
 
-In this article, we'll show you how to manage, view, and export entries in Fluent Forms.
+This article shows you how to view, manage, and export entries in Fluent Forms.
 
 ## Entries Dashboards
 
-To access the Entries Dashboard, go to the **Fluent Forms Dashboard** and click on the **Entries** tab from the top menu. Here you will find all your form entries in one place.
+To open the Entries Dashboard, go to the **Fluent Forms Dashboard** and click the **Entries** tab in the top menu. All your form entries appear in one place.
 
-You will see all the global entries here. You can use the dropdown menu to filter entries by form. You can also mark entries as **Read Only** or **Unread Only**, helping you easily organize your submissions.
+The dashboard shows all global entries, with summary cards for **Total Entries**, **Unread Entries**, and **Read Entries**. Use the **All Forms** dropdown to filter entries by form. Use the tabs above the table (**All**, **Unread**, **Read**, **Favorites**, **Spam**, and **Trashed**) to organize your submissions. With [Admin Approval](/admin-approval-feature) (Pro) on, extra **Unapproved**, **Approved**, and **Declined** tabs appear. 
 
-You’ll find a **Search Box** in the top right corner to quickly find specific form entries.
+On forms with payments, you can also filter by payment status and payment method.
 
-If you want to bring in entries from another source, click the **Import Entries** button in the top right. To learn more, check out [Importing Entries in Fluent Forms](/importing-entries).
+Click the **Search** icon in the table toolbar to find specific form entries. The global **Entries** screen shows the last 30 days by default.
 
-The Entries Dashboard makes it simple to search, filter, and manage your form submissions, all from one place.
+To bring in entries from another source, go to **More** > **Tools** > **Import Entries**. To learn more, see [Importing Entries in Fluent Forms](/importing-entries).
 
 ![Entries Dashboards Fluent Forms](/images/managing-submissions/entries/managing-entries/entries-dashboards-scaled.webp)
 
 ### Show Chart
 
-To view a visual chart on your **Entries** **Dashboard**, click the **Show Chart** button. This will display all your entries in a chart format, organized by date. For deeper, field-level charts, see [Visual Representation of Form Entries](/visual-representation-of-form-entries).
+The **Entries** **Dashboard** shows a bar chart of your entries by date. Use the **Show Chart** toggle at the top to display or hide it. For deeper, field-level charts, see [Visual Representation of Form Entries](/visual-representation-of-form-entries).
 
-If you want to remove the chart view, click **Hide Chart** to turn it off anytime.
+Turn the **Show Chart** toggle off at any time to remove the chart view.
 
 ![Show Chart Fluent Forms](/images/managing-submissions/entries/managing-entries/show-chart-scaled.webp)
 
 ### Filter
 
-You will find a **Filter** option in the top right corner of the entries dashboard.
+The **Date Range** field is in the top right corner of the entries dashboard.
 
-With it, you can filter your submissions by **Today**, **Yesterday**, **Last Week**, or **Last Month**. You can also use the **Date Range** option to select and view entries from a specific period.
+Click it to filter your submissions by **Today**, **Last week**, **Last month**, or **Last 3 months**. You can also pick a start date and an end date on the calendar to view entries from a specific period.
 
 ![Entries Filter Fluent Forms](/images/managing-submissions/entries/managing-entries/Entries-filter-scaled.webp)
 
-You can view your form entries by adjusting the pagination at the bottom of the page to display a maximum of a hundred pages.
+To show more entries at once, adjust the **per page** option in the pagination at the bottom of the page.
 
 ![Pagination Fluent Forms](/images/managing-submissions/entries/managing-entries/Pagination-scaled.webp)
 
@@ -48,68 +48,101 @@ You can view your form entries by adjusting the pagination at the bottom of the 
   <iframe src="https://www.youtube.com/embed/o8b2ZZl7Lxc" title="YouTube video player" frameborder="0" allow="accelerated-sensors; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-There are three ways to view submitted forms easily. 
+You can open a form's entries in three ways:
 
-First, navigate to **Fluent Forms** → **All Forms** in your WordPress dashboard. Click the **Entries** link under the form title.
+First, go to **Fluent Forms** → **Forms** in your WordPress dashboard. Click the **Entries** icon on the form row.
 
-![Unnamed Fluent Forms](/images/managing-submissions/entries/managing-entries/unnamed-1.webp)
+![Entries icon on the Forms list](/images/managing-submissions/entries/managing-entries/unnamed-1.webp)
 
-Open the form editor by clicking **Edit** under your desired form. Once in the editor, click **Entries** from the top bar.
+Second, open the form editor by clicking your form. Then click **Entries** in the top bar.
 
-![Unnamed Fluent Forms](/images/managing-submissions/entries/managing-entries/unnamed-2.webp)
+![Entries tab in the form editor top bar](/images/managing-submissions/entries/managing-entries/unnamed-2.webp)
 
-Go to the **Entries** section in the Fluent Forms sidebar. Use the dropdown menu to select a specific form and view its entries.
+Third, click **Entries** in the Fluent Forms top menu. Use the **All Forms** dropdown to select a form and view its entries.
 
-![Unnamed](/images/managing-submissions/entries/managing-entries/unnamed-3-2.webp)
+![Entries screen with the All Forms dropdown](/images/managing-submissions/entries/managing-entries/unnamed-3-2.webp)
 
 ## Managing Entries
 
-Fluent Forms offers a powerful entry management system for handling form submissions. With submitted entries, you can manage, highlight, edit, and process them individually or in bulk.
+With submitted entries, you can manage, highlight, edit, and process them individually or in bulk.
 
-**All Types:** This section shows all types of entries. Using the dropdown menu, you can quickly sort them by **Read**, **Unread**, **Favorite**, or **Trashed**.
+**Status tabs:** The tabs above the table show **All**, **Unread**, **Read**, **Favorites**, **Spam**, and **Trashed** entries. Click a tab to sort your entries.
 
-**Advanced Filter:** If you need more specific filtering, turn on the **Advanced Filter** by clicking the toggle button. For a focused walkthrough, see [How to Search and Filter Form Entries](/search-and-filter-form-entries). Then click the **Add** button to set your filter options. You can filter entries by **Inputs**, **User**, and **Entry Attributes**.
+**Advanced Filter:** On a form's **Entries** page, turn on the **Advanced Filter** with the toggle button. For a focused walkthrough, see [How to Search and Filter Form Entries](/search-and-filter-form-entries). Then click **Add** to set your filter options. You can filter entries by **Inputs**, **User**, and **Entry Attributes**. Click **Filter** to apply them.
 
-You can also click the **+OR** button to add multiple conditions. To remove a filter, click the **Delete** icon, or click the Clear Filters button to **clear** **all filters** at once.
+Conditions inside a group are joined with AND. Click **Add OR Group** to add another group of conditions. To remove a filter, click the **Delete** icon. To **clear** **all filters** at once, click **Clear Filters**.
 
 ![Advanced Filter](/images/managing-submissions/entries/managing-entries/advanced-filter-01-scaled.webp)
 
-**Search box:** Use the search box to quickly find entries by typing a **name**, **email**, or **submission ID**.
+**Search:** Click the **Search** icon and type in the **Search Entry** box to find entries.
 
-**Columns:** You can customize which columns you want to display by checking or unchecking the available options.
+**Columns:** Click the **Columns** icon to choose which columns to display.
 
-**Date Filter:** Filter your entries by selecting a specific date or date range.
+**Date Range:** Select a specific date or date range at the top of the page to filter your entries.
 
-To view the details of an entry, click the **View (eye)** icon next to it. If you want to delete a submission, simply click the **Delete** icon.
+**More actions:** On a form's **Entries** page, the **three-dot** menu at the top right opens the [Visual Report](/visual-representation-of-form-entries) and the **Import** screen for that form.
+
+To view the details of an entry, click its ID. To mark an entry as a favorite, click its **star** icon. To switch to a denser table, click the **Compact View** icon in the table toolbar.
+
+### Bulk Actions and Row Actions
+
+Select one or more entries with the checkboxes, then choose an action from the **Select bulk action** dropdown and click **Apply**. Under **Statuses**, you can mark entries as **Read**, **Unread**, **Spam**, or **Trashed**. Under **Other**, you can **Delete Permanently**.
+
+On a single form's **Entries** page, the **Other** group also has **Mark as Favorites**, **Remove from Favorites**, and **Print Entries**. **Resend Notifications** (Pro) appears there too when the form has at least one active email notification.
+
+To act on a single entry, click the **three-dot** menu at the end of the row. You can move an entry to the trash with **Move to Trash**, bring it back with **Restore**, or delete it permanently from the **Trashed** tab.
 
 ![Entries Advanced Filter](/images/managing-submissions/entries/managing-entries/entries-advanced-filter-scaled.webp)
 
-After clicking the **View** icon, you will be taken to the detailed page of the selected entry, where you can see all the information at a glance.
+When you open an entry, the detailed page shows all the information at a glance.
 
-**Form Entry Data:** Here you’ll find the main entry details like the **Name** and **Email** of the person who submitted the form.
+**Form Entry Data:** The main entry details, such as the **Name** and **Email** of the person who submitted the form.
 
-**Submission Note:** You can add notes related to the submission by clicking the **Add Notes** button. It's a great way to keep track of important information or follow-up actions.
+**Submission Notes:** Click **Add Note** to add notes about the submission. Use notes to track important information or follow-up actions.
 
-**Submission Logs:** All the logs related to the submission are displayed here, helping you track any updates or changes made over time.
+**Submission Logs:** All logs related to the submission, with **General** and **API Calls** tabs. They help you track updates and changes over time.
 
-**Submission Info:** This section shows all the detailed information about the submission. You can edit the entry by clicking the **Edit** icon. For details, see [Edit User Submitted Entries With Fluent Forms](/edit-user-submitted-entries).
+**Submission Info:** All the detailed information about the submission. To edit the entry, click the **Edit** icon (Pro). For details, see [Edit User Submitted Entries With Fluent Forms](/edit-user-submitted-entries). From this section you can also:
 
-If needed, you can also change the submission status by clicking the **Change Status To** button.
+- Click the pencil icon beside **User** to change the submitter.
+- Check **Show empty fields** to display fields the user left blank.
+- Click the **</>** icon to view the entry as JSON.
+- Click **View Front-end Entry** to open the [front-end entry view](/frontend-entry-view).
 
-**Print Entries:** To print individual form submissions, click the **Print** icon located on the right side of the submission information.
+The details also show the source URL, browser, device, and user IP. If you use FluentCRM, a FluentCRM profile card appears for the submitter.
 
-![Unnamed Fluent Forms](/images/managing-submissions/entries/managing-entries/unnamed-4.webp)
+**Resend and Replay (Pro):** Use the resend option to send the email notification again to the configured recipients or a custom email address. You can also replay an integration feed. Check **Check Conditional Logic when replaying a feed action** to apply the feed's conditions again.
+
+**Payment Details:** For entries with a payment, the entry page shows **Order Details** and **Payment Details**, such as the card's last four digits, transaction ID, and billing and shipping address. 
+
+Click **Edit Transaction** to update a transaction. For subscriptions, you can see the billing cycle and times billed, and click **Cancel Plan** to cancel. 
+
+To record a refund, enter the **New Refund Amount** and a **Refund Note**. The amount cannot exceed the payment total. Recording a refund does not refund the money. You must refund the payment at your payment provider.
+
+To change the submission status, use the **Change Status to** dropdown.
+
+**Print Entries:** To print an individual form submission, click the **Print** icon at the top right of the page. Use the **arrow** buttons next to it to move to the previous or next entry.
+
+![Single entry details page](/images/managing-submissions/entries/managing-entries/unnamed-4.webp)
 
 ### Export Entries
 
-Fluent Forms makes exporting your form entries quick and easy. You can export entries individually or in bulk, and choose from different file formats like **CSV**, **XLSX**, **ODS**, or **JSON**.
+You can export entries individually or in bulk, in **CSV**, **XLSX**, **ODS**, or **JSON** format.
 
-Whether you want to export all entries, only favorites, or just unread submissions, Fluent Forms gives you full control for easy data analysis or sharing.
+You can export all entries, only favorites, or only unread submissions for analysis or sharing.
 
-To export from the **Entries** page, click the **Export** button. Choose the **Form Inputs** you want to include, then pick a file format.
+To export from a form's **Entries** page, click **Export** at the top, then choose **Export as CSV**, **Export as Excel (xlsx)**, **Export as ODS**, or **Export as JSON Data**.
 
-![Unnamed Fluent Forms](/images/managing-submissions/entries/managing-entries/unnamed-5.webp)
+![Export options on the Entries page](/images/managing-submissions/entries/managing-entries/unnamed-5.webp)
 
-You can also choose which fields to include in the export. If you don't select any fields, Fluent Forms exports the default entry columns instead of every field in the form.
+The **Export** button appears on a form's **Entries** page, not on the global **Entries** screen. It opens a **Select fields for export** dialog with **Select All** and **Other Fields**. Check **With Notes** to add each entry's submission notes to the file. The export includes every entry that matches the current filters.
 
-Now, you can easily organize, manage, and process all your submitted entries in Fluent Forms.
+If you don't select any fields, Fluent Forms exports the default entry columns instead of every field in the form.
+
+To export without opening the form, go to **More** > **Tools** in the top navigation bar and click **Export Entries** in the left menu. On the **Export Submission Data** card, choose the form from the **Select Form** dropdown. 
+
+Then select a **File Type**: **CSV**, **Excel (xslx)**, **ODS**, or **JSON (.json) Data**. Click **Export Entries** to download the file. This page has no field selection.
+
+![Export Entries page under Tools with the file type and Export Entries button highlighted](/images/managing-submissions/entries/managing-entries/export-entries-tools.webp)
+
+

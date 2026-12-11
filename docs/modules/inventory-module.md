@@ -4,24 +4,22 @@ description: "The Inventory Module in Fluent Forms allows you to manage your ord
 
 # Inventory Module
 
-The **Inventory Module** in Fluent Forms allows you to manage your order forms and predefined item numbers. This powerful feature is ideal for event booking, reservations, product sales, or ticketing, and also it helps to keep track of inventory. 
+The **Inventory Module** in Fluent Forms lets you manage your order forms and predefined item numbers. Use it for event booking, reservations, product sales, or ticketing to keep track of inventory.
 
-This article will guide you in creating a successful Inventory Module with fluent forms.
+This guide shows you how to set up the Inventory Module.
 
 > [!Note]
-> The Fluent Form Inventory Module is only available for the Fluent Form Pro version.
+> The Inventory Module is available in **Fluent Forms Pro**.
 
 ## Enabling the Inventory Module
 
-Go to **Integrations** from the **Fluent Forms Navbar**, search for **Inventory Module** in the search bar, and open the **Inventory** module.
+Go to **Integrations** in the **Fluent Forms Navbar**. Search for **Inventory Module** in the search bar. Turn on the toggle to enable the module. An **Enabled** badge appears next to its name.
 
-Turn on the **Toggle** to enable the **Inventory** module.
-
-![Enable Module Fluent Forms Inventory Module](/images/modules/inventory-module/enable-module-01-scaled.webp)
+![Enable Module Fluent Forms Inventory Module](/images/modules/inventory-module/enable-module-01-scaled.png)
 
 ## Setting Up Inventory in a Form
 
-Once the module is enabled, you can create a new form or edit an existing one to add inventory-related fields such as:
+After you enable the module, create a new form or edit an existing one. Add inventory-related fields such as:
 
 - [Payment items](/add-payment-item-field-in-payment-forms)
 
@@ -33,30 +31,41 @@ Once the module is enabled, you can create a new form or edit an existing one to
 
 - Checkboxes
 
-You can use a [Checkbox Field](/checkbox-field) to demonstrate Inventory Management.
+This guide uses a **Radio Field** with **Yes** and **No** options to demonstrate inventory management.
 
 > [!Note]
 > If you do not have any existing forms, read [Create a Form from Scratch](/create-a-form) or [Create a Form using Templates](/using-and-customizing-pre-built-quick-forms) to create a new one.
 
-![Inventory Fluent Forms](/images/modules/inventory-module/inventory-02-scaled.webp)
+![Inventory Fluent Forms](/images/modules/inventory-module/inventory-02-scaled.png)
 
 ## Configuring Inventory Settings
 
-**Inventory Settings** will appear in the **Advanced Options** field when the **Inventory Module** is active. By default, these settings are **Disabled**. You will also see **Simple** and **Global** options. You can choose any of them.
+Click a field in the editor, then open the **Customize** tab in the right panel. The panel for that field has two sections:
 
-![Inventory Settings](/images/modules/inventory-module/Inventory-Settings-03-scaled.webp)
+- **General** (named after the field, for example **Radio Field**): Element Label, Label Placement, Admin Field Label, and the field **Options**. You do not set inventory here.
+- **Advanced Options**: Dynamic Default Value, Container Class, Help Message, Name Attribute, Conditional Logic, and **Inventory Settings**.
+
+Click **Advanced Options** to expand it. **Inventory Settings** appear here when the **Inventory Module** is active.
+
+![Inventory Settings](/images/modules/inventory-module/Inventory-Settings-03-scaled.png)
+
+Inventory Settings have three options: **Disable**, **Simple**, and **Global**. By default, **Disable** is selected. Each option shows its own settings, as described below.
+
+### Disable
+
+**Disable** turns inventory off for the field. No stock settings appear, and Fluent Forms does not track or limit the options in that field.
 
 ### Simple Inventory Settings
 
-The Inventory Settings will be visible in the **Advanced Options** field when selecting the **Simple** option. More options will appear in the dropdown.
+Select **Simple** to set the stock for the options of this field only. The stock is not shared with other fields or forms.
 
-**A. Stock Quantity:** You may easily customize the inventory quantity of your item via this option.
+**A. Stock Quantity:** Set the inventory quantity for each option. In the example below, **Yes** and **No** each have a stock of 1.
 
-**B. Stock-Out Message:** Set up your Stock-Out Message according to your needs.
+**B. Stock Out Message:** Set the message visitors see when an item is out of stock. The default is **This Item is Stock Out**.
 
-**C. Hide Choice When Stock is Out:** When you enable this option, you can hide the item when it is out of stock.
+**C. Hide Choice When Stock is Out:** Hides the item when it is out of stock.
 
-**D. Hide Input When Stock is Out:** The items in your input field will be removed if this option is checked on.
+**D. Hide Input When Stock is Out:** Removes the items from your input field when this option is on.
 
 > [!Note]
 > Stock reserved by a payment that fails or is never completed is released back to your inventory.
@@ -65,58 +74,98 @@ The Inventory Settings will be visible in the **Advanced Options** field when se
 
 **E. Disable Input When Stock is Out:** Shows the item but **grays it out/disabled** when stock hits zero.
 
-**F. Show Available Stock:** This option is turned off by default. When it is enabled, items from the available Stock will be shown.
+**F. Show Available Stock:** Off by default. When on, Fluent Forms shows the available stock for each item.
 
-**G. Inventory Label:** Set up your inventory label using this **{remaining_quantity}** shortcode. This shortcode will show how many of the items are still available.
+**G. Inventory Label:** Set your inventory label with the **{remaining_quantity}** shortcode. It shows how many of the items are still available. The default is **- {remaining_quantity} available**.
 
-![Simple Inventory Settings](/images/modules/inventory-module/Simple-Inventory-Settings-04-scaled.webp)
+![Simple Inventory Settings](/images/modules/inventory-module/simple-inventory-settings-8.png)
 
 ### Global Inventory Settings
 
-When you select the Global option, the Inventory Settings will be visible in the field’s Advanced Options. A drop-down with more options will appear. Global inventory lets you share stock across multiple forms; see [Global Inventory Manager in Fluent Forms](/global-inventory-manager) to set it up.
+Select **Global** to share one stock across multiple forms. Global inventory items live in the **Inventory Manager**, so create them before you connect them to a field. For the full guide, see [Global Inventory Manager in Fluent Forms](/global-inventory-manager).
 
-**A. Global Inventory:** You can select your item Global Inventory from the dropdown options.
+**Step 1: Open the Inventory Manager.** Click the **Settings** (gear) icon in the top right. Open **Other Settings**, select **Inventory Manager**, and click **Add Inventory**.
 
-**B. Stock-Out Message:** Set up your Stock-Out Message according to your needs.
+![Open the Inventory Manager](/images/modules/inventory-module/global-access-inventory-manager-12.webp)
 
-**C.** **Hide Choice When Stock is Out:** When you enable this option, you can hide the item when it is out of stock.
+**Step 2: Create the item.** Enter an **Inventory Name** and the **Total Quantity**, then click **Save**.
 
-**D. Hide Input When Stock is Out:** The items in your input field will be removed if this option is turned on.
+![Create a Global Inventory Item](/images/modules/inventory-module/global-add-inventory-13.webp)
+
+**Step 3: Connect the item to your field.** Back in the form, select **Global** under **Inventory Settings**. Then set the options below.
+
+**A. Global Inventory:** For each option, select a global inventory item from the dropdown. The stock comes from that item, so you do not enter a quantity here.
+
+**B. Stock Out Message:** Set the message visitors see when an item is out of stock.
+
+**C. Hide Choice When Stock is Out:** Hides the item when it is out of stock.
+
+**D. Hide Input When Stock is Out:** Removes the items from your input field when this option is on.
 
 **E. Disable Input When Stock is Out:** Shows the item but **grays it out/disabled** when stock hits zero.
 
-**F. Show Available Stock:** This option is turned off by default. When it is enabled, items from the available Stock will be shown.
+**F. Show Available Stock:** Off by default. When on, Fluent Forms shows the available stock for each item.
 
-**G. Inventory Label:** Set up your inventory label using this **{remaining_quantity}** shortcode. This shortcode will show how many of the items are still available.
+**G. Inventory Label:** Set your inventory label with the **{remaining_quantity}** shortcode. It shows how many of the items are still available.
 
-![Unnamed Fluent Forms](/images/modules/inventory-module/unnamed-6.webp)
+![Global Inventory](/images/modules/inventory-module/unnamed-6.webp)
+
+**Step 4: Track the stock.** Return to the **Inventory Manager** to see the remaining **Stock** of each item. Click the **arrow** at the start of a row to see the form options that use it. Use the **edit** and **delete** icons to change or remove an item.
+
+![Track Global Inventory](/images/modules/inventory-module/global-viewing-inventory-14.webp)
 
 ### View Inventory Item
 
-To view the inventory items, click the **Entries** option at the top bar of the form. Here, you will see the inventory items in **Stock** and their **Total** **Numbers**.
+Click **Entries** in the top bar of the form. The page shows the inventory items in **Stock** and their **Total Numbers**.
 
 ![View Inventory Fluent Forms](/images/modules/inventory-module/view-inventory--scaled.webp)
 
 ## Embed the Form into Frontend
 
-Once you complete the customization, click the **Save** **Form** button to save all your changes. Click the **Preview & Design** button in the middle to see the form preview.
+Click **Save** to save your changes. Then add the form to a page in one of three ways.
 
-To integrate and display the form on a specific page or post, **copy** the **Shortcode** from the top right side and **paste** it into your desired **Page or Post**. 
+Click the **Embed in a page** (`</>`) icon in the top bar to open the **Embed in a Page** window.
 
-![Save Fluent Forms Inventory Module](/images/modules/inventory-module/save-form-05-scaled-2.webp)
+![Embed Form Icons](/images/modules/inventory-module/embed-form-icons-06.webp)
+
+The window gives you three ways to add the form: **Select Existing Page**, **Create New Page**, and **Use a Shortcode**. It also has a **Share a Landing Page** option that shows the form on its own page.
+
+![Embed in a Page](/images/modules/inventory-module/embed-in-a-page-07.webp)
+
+### Select Existing Page
+
+- Click **Select Existing Page**.
+- Choose a page from the **Which page?** dropdown. Fluent Forms adds the form to the end of the page content.
+- Click **Embed Form**.
+
+![Select Existing Page](/images/modules/inventory-module/select-existing-page-08.webp)
+
+### Create New Page
+
+- Click **Create New Page**.
+- Enter a name in the **Name your new page** field. The **Page URL** appears below it.
+- Click **Embed Form**.
+
+![Create New Page](/images/modules/inventory-module/create-new-page-09.webp)
+
+WordPress opens the new page in the editor with your form inside it. Click **Publish** to make the page live.
+
+![Embedded Form in the Page Editor](/images/modules/inventory-module/embedded-form-page-editor-10.webp)
+
+### Use a Shortcode
+
+Click **Copy** next to the shortcode in the **Embed in a Page** window. Paste it into any page, post, or widget area.
 
 ## Preview of the Inventory Module Form
 
-Consider a form with Story Book, Kids Story Book, and Fantasy Story Book as Checkbox options, each having inventory quantities of 15, 13, and 21, respectively.
+Consider a form with a **Radio Field** named **Choose Your Book**. It has Story Book, Kids Story Book, and Fantasy Story Book as options. Their inventory quantities are 15, 13, and 21, respectively. **Show Available Stock** is on, so each option shows its remaining stock.
 
-Consider a form with Story Book, Kids Story Book, and Fantasy Story Book as Checkbox options, each having inventory quantities of 15, 13, and 21, respectively.
+- A visitor selects **Story Book** and submits the form.
 
-- A user selects Story Book and Kids Story Book.
+- After the submission, the available Story Books drop from 15 to 14.
 
-- After a form is submitted, the number of storybooks available is reduced to 14. The kid's Storybook is stocked out.
+- When an item reaches zero and **Hide Choice When Stock is Out** is enabled, that item no longer appears in the form.
 
-- If Hide Choice When Stock is Out is enabled, Orange will no longer appear in the form.
+![Preview Fluent Forms Inventory Module](/images/modules/inventory-module/inventory-form-preview-11.webp)
 
-![Preview Fluent Forms Inventory Module](/images/modules/inventory-module/preview.webp)
-
-With these settings, you can easily track orders and manage inventory in real time! Start using Fluent Forms Inventory Management today to streamline your order process.
+With these settings, Fluent Forms updates your stock after every order.

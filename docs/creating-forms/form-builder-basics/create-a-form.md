@@ -6,7 +6,7 @@ description: "Fluent Forms is a drag-and-drop WordPress form builder. You can cr
 
 [Fluent Forms](https://fluentforms.com/) is a drag-and-drop WordPress form builder. You can create contact forms, surveys, payment forms, and more without writing code.
 
-This guide walks you through building a form from scratch—adding fields, customizing settings, saving your work, and embedding the form on your site. New to the plugin? See [Getting Started With Fluent Forms](/getting-started) and the [Fluent Forms User Interface](/user-interface) overview first.
+This guide walks you through building a form from scratch. You add fields, customize settings, save your work, and embed the form on your site. New to the plugin? Read [Getting Started With Fluent Forms](/getting-started) and the Fluent Forms User Interface overview first.
 
 You can also start from a [pre-built template](/using-and-customizing-pre-built-quick-forms), use [Fluent Forms AI](/create-a-form-with-ai), or build a [conversational form](/create-a-conversational-form) instead.
 
@@ -16,75 +16,108 @@ You can also start from a [pre-built template](/using-and-customizing-pre-built-
 
 ## Creating a New Form
 
-To start, log in to your **WordPress Dashboard**. Now, navigate to the **Fluent Forms > Forms** from the left sidebar. Then click on the **+ Add New Form** button in the Forms Section. 
+Log in to your **WordPress Dashboard** and go to **Fluent Forms → Forms** in the left sidebar. Click **Add Form** at the top right of the **Forms** screen.
 
 ![Add new form](/images/creating-forms/form-builder-basics/create-a-form/1.-Add-new-form-button-scaled.webp)
 
-A popup will appear, and you will have **some options** to create a form. These are:
+The **Create A New Form** window opens with these options:
 
- * **New Blank Form:** Creating a blank form allows you to build a form from scratch.
- * **Choose a Template:** This option allows you to choose a pre-made template for your website, divided into different categories, to avoid the hassle of building form from scratch. To use the premium templates, you need to install & activate the Fluent Forms Pro Add-on.
- * **Conversational Forms:** This allows you to transform content or surveys into interactive conversations.
- * **Create Using AI:** This option allows you to create a form with AI.
+ * **New Blank Form:** Build a form from scratch.
+ * **Conversational Form:** Turn content or surveys into interactive, one-question-at-a-time conversations.
+ * **Choose a Template:** Pick a pre-made template from the categories instead of building from scratch. Premium templates need the Fluent Forms Pro Add-on installed and activated.
+ * **Create a Post Form:** Build a form that creates WordPress posts.
+ * **Create a Form Using AI:** Describe the form you need in the box below the options, or pick a suggestion, then click **Generate the Form**.
 
-You can also **import** ready-made forms by clicking the **Import Form** button. See [How to Import and Export Fluent Forms](/import-and-export-fluent-forms) for details. **For example**, here I created a **Blank From** from scratch to show you the whole process of creating a new form.
+You can also **import** a ready-made form with **Import Form** at the top right of the window. See [How to Import and Export Fluent Forms](/import-and-export-fluent-forms) for details.
 
-First, click the **Plus** **Icon** to create a new blank form.
+This example creates a form from scratch to show the whole process. Click **New Blank Form**.
 
 ![New form options](/images/creating-forms/form-builder-basics/create-a-form/Forms-Fluent-Forms-04-22-2025_03_23_PM-scaled.webp)
 
 ### Adding Fields
 
-Here comes the **Editor** page. Now, click the **Pencil Icon** in the left corner to **edit** your form name.
+The **Editor** page opens. Click the **Pencil Icon** next to the form name at the top left to **rename** your form.
 
-To add the desired fields, either click the **Plus Icon** or open the **Fields Sections** by clicking the **Dropdown Arrow** under the **Input Fields** tab.
-
-You can also **search for the desired fields** by their name using the **Search Bar.**
+To add fields, use the **Input Fields** tab on the right. Open a field group such as **General Fields**, or search for a field by name in the search box. Press the **/** key to jump to the search box.
 
 ![Form editor](/images/creating-forms/form-builder-basics/create-a-form/3.-Editor-page-1-scaled.webp)
 
-Once you click the **Pencil/Edit Icon,** a new pop-up will appear to set the form title. Now, type the desired Title Text and click the **Rename** button to set **Form Names**.
+The **Pencil Icon** opens the **Rename Form** window. Type the new title and click **Save**.
 
 ![Rename form](/images/creating-forms/form-builder-basics/create-a-form/Edit-your-form-name.webp)
 
-Now add fields according to your requirements by clicking the desired **Field** buttons or just **Drag and Drop** them into the **Editor.** To learn more about adding fields, see the [Form Fields overview](/form-fields-overview).
+Add the fields you need. Click a **Field** button, or **drag and drop** it into the **Editor**. To learn more about adding fields, see the [Form Fields overview](/form-fields-overview).
 
 ![Drag drop fields](/images/creating-forms/form-builder-basics/create-a-form/5.-Drag-Drop-feature.gif)
 
 ### Customizing Form
 
-Now, to customize the **Fields**, hover over the desired field and **click** the **Pencil/Edit Icon**.
+To customize a field, hover over it and click the **Pencil Icon** in the field toolbar. You can also click the field and open the **Customize** tab on the right.
 
-It will redirect you to the **Input Customization** tab on the right sidebar, which offers a wide range of customization possibilities, from renaming a field to setting the maximum size of a file input field.
+The **Customize** tab has many options, from renaming a field to setting the maximum size of a file input field.
 
 ![Field customization](/images/creating-forms/form-builder-basics/create-a-form/6.-Edit-Icon-or-Input-Customization-button-scaled.webp)
 
+### Form outline
+
+The **Form outline** shows every field in your form as a list, so you can find and manage fields in long forms. Click the **Form outline** (list) icon at the top right of the right panel, next to the **History** icon.
+
+* **Field list:** Each row shows the field label, its input name, and whether it is required. Containers show their columns and the fields inside them.
+* **Find a field:** Type in **Filter by label or name** to narrow the list.
+* **Go to a field:** Click a row to select that field in the **Editor**.
+* **Reorder:** Drag a row up or down to move the field.
+* **Collapse or expand:** Use the arrow next to a container to show or hide its fields.
+
+![Form outline](/images/creating-forms/form-builder-basics/create-a-form/form-outline.webp)
+
+### Delete several fields at once
+
+You can remove more than one field in a single step from the **Form outline**.
+
+* Click **Select** at the top of the **Form outline**. A checkbox appears next to each field.
+* Tick the fields you want to remove. A bar at the bottom of the **Editor** shows how many fields you selected.
+* Click **Delete** in that bar. To leave select mode without deleting, click **Done** or the **X** in the bar.
+
+![Select fields in the Form outline](/images/creating-forms/form-builder-basics/create-a-form/form-outline-select.webp)
+
+A **Delete fields?** window lists the fields you selected. If the form already has entries, it warns that the entry data for these fields will be lost. Click **Delete fields** to confirm.
+
+You can undo the delete until you save the form.
+
+![Delete fields confirmation](/images/creating-forms/form-builder-basics/create-a-form/form-outline-delete.webp)
+
 ### Form edit history
 
-Open the **History** tab in the Form Builder to view recent changes to your form.
+Click the **History** (clock) icon at the top right of the right panel to open **Saved versions** and see recent changes to your form.
 
-* **Restore:** Revert the form to a previous saved state.
-* **Delete:** Remove a history entry you no longer need.
+* **Restore:** Revert the form to that saved version.
+* **Trash icon:** Clears all saved versions at once. You find it at the top of **Saved versions**.
 
 ![Form edit history](/images/creating-forms/form-builder-basics/create-a-form/7.-History-tab-scaled.webp)
 
 ## Embedding Form into Frontend
 
-After customization, click the **Save Form** button in the top right corner to save all the changes.
-Also, click the **Preview & Design** button in the middle if you want to see the preview of your form.
+Click **Save** in the top right corner (or press **Cmd/Ctrl + S**) to save your changes. Click the **Preview** (eye) icon to preview your form.
 
-Then, copy the **Form** **ShortCode** from the top bar to display it on the front end. 
+![Save, preview, and embed icons](/images/creating-forms/form-builder-basics/create-a-form/8.-Save-form-copy-shortcode-and-Preview-scaled.webp)
 
-![Save and shortcode](/images/creating-forms/form-builder-basics/create-a-form/8.-Save-form-copy-shortcode-and-Preview-scaled.webp)
+To add the form to your site, click the **Embed in a page** (`</>`) icon in the top bar. The **Embed in a Page** window opens with these options:
 
-Paste the shortcode in your desired **Page/Post** where you want this shortcode to appear on your WordPress Site.
+* **Select Existing Page:** Add the form to a page you already have.
+* **Create New Page:** Create a new page with the form on it.
+* **Use a Shortcode:** Click **Copy** to copy the shortcode and paste it into any page, post, or widget area.
+* **Share a Landing Page:** Click **Turn on landing page** to share the form on its own distraction-free page. See [Dedicated Landing Page](/dedicated-landing-page).
+
+![Embed in a Page window](/images/creating-forms/form-builder-basics/create-a-form/embed-in-a-page.webp)
+
+To add the shortcode yourself, paste it into the **Page** or **Post** where you want the form to appear.
 
 ![Paste form shortcode](/images/creating-forms/form-builder-basics/create-a-form/shortcode-paste.webp)
 
 ## Preview of Form
 
-Here is the preview of the newly created form.
+This is the preview of the new form.
 
 ![Form preview](/images/creating-forms/form-builder-basics/create-a-form/9.-Preview-Fluent-Form.webp)
 
-Congratulations! You have successfully created a new form with Fluent Forms! This way you can create as many forms as you want with **Fluent** **Forms**.
+You have created a form. Next, [set up notifications](/notifications-confirmations-overview) or style your form.

@@ -4,166 +4,152 @@ description: "Fluent Forms offers Post Forms, making it easy for you to accept u
 
 # Create a Post Form
 
-**Fluent Forms** offers **Post Forms**, making it easy for you to accept user-submitted posts through forms and publish them directly on their site. This form automatically sets up a post after a user submits the data.
+**Fluent Forms** offers **Post Forms**, which let you accept user-submitted posts and publish them on your site. The form creates a post automatically after a user submits the data.
 
-This article will guide you through creating a **Post Form** with **Fluent Forms**. 
+This guide shows you how to create a **Post Form**, map its fields with a Post Feed, and publish it.
+
+> [!Note]
+> **Post Form** requires **Fluent Forms Pro**. See [Upgrade to Fluent Forms Pro Add-on](/upgrade-to-pro-add-on).
 
 ## Enable the Post/CPT Creation Module
 
 > [!Note]
 > Before you create a **Post Form**, enable the **Post/CPT Creation** module. Without it, **Post Fields** will not appear under **Input Fields** in the Form Builder.
 
-To enable the module, go to **Integrations** from the **WordPress** sidebar or the **Fluent Forms** navbar.
+To enable the module:
 
-Now, search for **Post/CPT Creation** through the search bar, turn on the **Toggle**, and your **Post/CPT Creation** module will be enabled.
+1. Click **Integrations** in the Fluent Forms top bar.
+2. Open the **WP Core Modules** tab.
+3. Find **Post/CPT Creation**, or search for it.
+4. Turn on the **Toggle**.
 
 ![Enable post module](/images/creating-forms/specialized-form-types/create-a-post-form/1.-Enable-PostCPT-Creation-option-scaled.webp)
 
 ## Create Post Forms
 
-From your **WordPress Dashboard**, navigate to the **Fluent Forms** **Plugin** and click the **New Form** button from the left sidebar. 
-
-Or, go to the **Fluent Forms Navbar,** click the **Forms**, and click the **+ Add New Form** button. 
+From your **WordPress Dashboard**, go to **Fluent Forms → Forms** and click **Add Form** at the top right of the **Forms** screen.
 
 ![Add new form](/images/creating-forms/specialized-form-types/create-a-post-form/2.-Add-New-Form-button-scaled.webp)
 
-A pop-up appears with several form types. Click **Create a Post Form**.
+The **Create A New Form** window opens. Click **Create a Post Form**.
 
 > [!Note]
-> The **Create a Post Form** tab appears only after you enable **Post/CPT Creation** under **Integrations**. See [Enable the Post/CPT Creation Module](#enable-the-postcpt-creation-module) above.
+> The **Create a Post Form** option appears only after you enable **Post/CPT Creation** under **Integrations**. See [Enable the Post/CPT Creation Module](#enable-the-post-cpt-creation-module) above.
 
 ![Create post form](/images/creating-forms/specialized-form-types/create-a-post-form/3.-Create-a-Post-Form-scaled.webp)
 
-After selecting the **Create Post Form**, a new pop-up will appear with two basic options **Post** and **Page**. Select the **Post** option from here. 
+The **Select Post Type** screen opens. Open the **Post Type** dropdown, select **post**, and click **Continue**.
 
 > [!Note]
-> Also, if you have third-party integrations in your site, those options will appear here as well.
+> If your site has third-party integrations, their options also appear here.
 
 ![Select post type](/images/creating-forms/specialized-form-types/create-a-post-form/4.-Select-Post-type.webp)
 
-Once you select the **Post** and **continue**, it will take you to the **Form Editor** page.
+The **Form Editor** page opens.
 
-Now, go to the **Input Fields** in the right sidebar, and you will see the **Post Fields** and **Taxonomy Fields** (this module also lets you add taxonomy fields where you can add [Categories](/add-categories-taxonomy-field-in-post-forms), [Tags](/add-tags-taxonomy-field-in-post-forms), and **Formats**.) modules are added to help you create a Post Form. 
+Open **Input Fields** in the right sidebar. You see the **Post Fields** and **Taxonomy Fields** groups. The taxonomy fields let you add [Categories](/add-categories-taxonomy-field-in-post-forms), Tags, and **Formats**.
 
 > [!Note]
-> Separate documentation is available for each field in the Post Fields and Taxonomy Fields module. Read them thoroughly to understand the detailed use of each field.
+> Each field in the Post Fields and Taxonomy Fields groups has its own guide. Read them to learn how each field works.
 
-Now, you need to click the **Arrow Icon** to open the fields modules and add the necessary **input fields** to create the form. 
+Click a group name such as **Post Fields** or **Taxonomy Fields** to open it, then add the **input fields** you need.
 
 ![Taxonomy fields](/images/creating-forms/specialized-form-types/create-a-post-form/5.-Post-Taxonomy-Fields-Module-scaled.webp)
 
 ## Add Post Fields
 
-Once you open the Post Fields module, you will get the following **Post Fields.** 
+The **Post Fields** group has these fields:
 
 - [Post Title](/add-post-title-field-in-post-forms)
-
 - [Post Content](/add-post-content-field-in-post-forms)
-
 - [Post Excerpt](/add-post-excerpt-field-in-post-forms)
-
 - [Featured Image](/add-featured-image-field-in-post-forms)
-
 - [Post Update](/add-post-update-field-in-post-forms)
 
-Now, select the necessary fields by **clicking** on them or **Drag & Drop** them into the editor.
-**For example**, I added the **Post Title**, **Post Content**, and **Featured Image** fields to show you the further process.  
+Click a field, or drag and drop it into the editor. This example adds the **Post Title**, **Post Content**, and **Featured Image** fields.
 
 ![Post form fields](/images/creating-forms/specialized-form-types/create-a-post-form/6.-All-fields-under-Post-module-scaled.webp)
 
 ## Customize the Form
 
-Now you are on the **Editor** page of your newly created Post Form. Here you can see three fields are already added that you can customize according to your needs. 
+On the **Editor** page of your new Post Form, you can customize the added fields.
 
-To customize an added field, **hover over it** and the following customization options will appear. 
+Hover over a field to see these options:
 
-**a. Drag & Drop:** With this option, you can move your fields anywhere easily.
-
-**b. Arrow**: Using this option, you can move your fields one step up or down.
-
-**c. Edit**: Click the **Pencil**/**Edit** **Icon**, and it will take you to the **Input Customization** tab on the right sidebar which offers a wide range of options for customization.
-
-**d. Duplicate**: Click this button and the field will be duplicated.
-
-**e. Delete**: Click this **Trash Icon** and your field will be deleted.
+* **Drag & Drop:** Move the field anywhere in the form.
+* **Arrow:** Move the field one step up or down.
+* **Edit:** Click the **Pencil Icon** to open the **Customize** tab on the right, which has many customization options.
+* **Duplicate:** Click this button to duplicate the field.
+* **Delete:** Click the **Trash Icon** to delete the field.
 
 ![Field customization](/images/creating-forms/specialized-form-types/create-a-post-form/7.-Input-Customization-field-scaled.webp)
 
-To see the recent changes you made in your form click the **History** tab. Plus, from this tab, you can restore or delete recent edits at any time by clicking the **Restore** button or **Delete** **Icon**.
+To see recent changes to your form, click the **History** (clock) icon at the top right of the right panel to open **Saved versions**. Click **Restore** to restore a version. The **Trash Icon** clears all saved versions.
 
 ![Form edit history](/images/creating-forms/specialized-form-types/create-a-post-form/8.-History-tab-scaled.webp)
 
-You can change your **Form Name** anytime by clicking the **Pencil Icon** in the top left corner.
-Once you finish your customization, press the **Save Form** to save all your changes. 
+To change the **Form Name**, click the **Pencil Icon** next to the form name in the top bar. When you finish customizing, click **Save**.
 
 ![Rename post form](/images/creating-forms/specialized-form-types/create-a-post-form/9.-Change-the-form-name-scaled.webp)
 
 ## Configure Post Feed Settings
 
-Lastly, **configuring** the **Post Feed** is **mandatory** to make your **Post Form** functional. It helps you map your added post fields for data collection and allows users to create more customized posts.
+You must configure the **Post Feed** for your **Post Form** to work. The feed maps your post fields to the data you collect and lets users create more customized posts.
 
-First, go to **Settings & Integrations** from the **Editor** page of your desired **Post Form** where you want to configure the **Post Feed**.
+Click **Configuration** in the top bar of your **Post Form**, then open **Integrations & Add-ons** from the left menu.
 
 ![Form settings](/images/creating-forms/specialized-form-types/create-a-post-form/10.-Settings-Integrations--scaled.webp)
 
-Now, open the **Post Feeds** tab from the left sidebar and click the + **Add Post Feed** button.
+Open **Post Feeds** and click **Add Post Feed**.
 
 ![Add post feed](/images/creating-forms/specialized-form-types/create-a-post-form/11.-Add-Post-Feed-scaled.webp)
 
-Then, a pop-up page will appear with various settings options for configuring the Post Feed.
+The feed settings page opens. It has these options:
 
-**A. Feed Name**: Here, you can give a name to your Post Feed to easily find it later. You can change the name anytime if needed.
-
-**B. Post Type**: You can not change the Post Type. That is why select the Post Type at the beginning of form creation. 
-
-**C. Submission Type**: Here, you can select the submission type. For post updates, only one feed is available. If you have more than one feed, the first one will work.
-
-**D. Allow Logged out user to create Posts**: This option is enabled by default. Disable this if you want to allow guest users to update posts. Otherwise, keep it enabled.
-
-**E. Post Status**: Here, you can select the Post status between **Draft**, **Pending**, **Private**, and **Publish**.
-
-**F. Comment Status:** Here, you can select the Comment status between **Open** and **Close**.
-
-**G. Default Category**: Here, you can select the Default Category from the existing Post Category you have in your WordPress Site.
-
-**H. Post Fields Mapping**: Use all the fields under this option to properly link your **Post Fields** with the **Form Fields**. You can easily select the **value** for the **form fields** based on the **Post Fields Shortcode** using the **Three-Dot** button on the right corner. 
-
-**I. Meta Fields Mapping:** Save extra post data beyond title, content, and taxonomies. Post meta stores custom information on each WordPress post created from your form.
+* **Feed Name:** Name your Post Feed so you can find it later. You can change the name anytime.
+* **Post Type:** You cannot change the Post Type here, so select it at the start of form creation.
+* **Submission Type:** Select **New Post** or **Update Post**. For **Update Post**, only one feed works per form; if you add more, the first one runs.
+* **Allow Logged out user to create posts:** Keep **Allowed** checked so visitors who are not logged in can submit the form. Uncheck it to require login.
+* **Post Status:** Select **Draft**, **Pending**, **Private**, or **Publish**.
+* **Comment Status and Post Format:** Select the comment status, **Open** or **Close**, and choose the post format.
+* **Default Category:** Select a default category from the post categories on your WordPress site.
+* **Post Fields Mapping:** Link your **Post Fields** to the **Form Fields**. Click the **Add Shortcodes** button (`{ }`) on the right of each row to select the **value** for each form field. Taxonomy fields and the featured image map automatically from your form fields.
+* **Meta Fields Mapping:** Save extra post data beyond title, content, and taxonomies. Post meta stores custom information on each WordPress post created from your form.
 
 * **Add Meta Field:** Click **+ Add Meta Field** in the **Meta Fields Mapping** section.
 * **Meta key:** Enter the WordPress meta key (for example, from ACF **Field Name** or your custom field slug).
-* **Form field:** Use the **three-dot** button to map a form field value to that meta key.
+* **Form field:** Click the **Add Shortcodes** button (`{ }`) to map a form field value to that meta key.
 
-Complete **Post Fields Mapping** first, then add custom meta fields. If you use **ACF**, **Meta Box**, or **JetEngine**, extra mapping sections may appear in the same feed. See [Mapping Meta Fields with Meta Keys in Fluent Forms](/mapping-meta-fields-with-meta-keys) for full setup with custom field plugins.
+Complete **Post Fields Mapping** first, then add custom meta fields. If you use **ACF**, **Meta Box**, or **JetEngine**, extra mapping sections may appear in the same feed. For the full setup with custom field plugins, see [Mapping Meta Fields with Meta Keys in Fluent Forms](/mapping-meta-fields-with-meta-keys).
 
-**J. Enable Conditional Logic:** Run this Post Feed only when your conditions are met. See [Conditional Email Notification in Fluent Forms](/conditional-email-notification).
+The last option, under **Conditional Logics**, is **Enable conditional logic**. It runs this Post Feed only when your conditions are met. See [Set Up Forms With Conditional Logic in Fluent Forms](/set-up-forms-with-conditional-logic).
 
-When finished, click **Save Feed** to save your Post Feed configuration.
+Click **Save** to save your Post Feed configuration.
 
 ![Post feed settings](/images/creating-forms/specialized-form-types/create-a-post-form/12.-Create-New-Feed-page-scaled.webp)
 
-After successful configuration, you will see that your **Post** **Feed** has been added here.
-You can modify your feed anytime by clicking the **Settings Icon** and delete it by clicking the **Trash Icon**. 
+Your **Post Feed** now appears in the list. Click the **Pencil Icon** to edit it, use the toggle to turn it on or off, or click the **Trash Icon** to delete it.
 
 ![Post feed saved](/images/creating-forms/specialized-form-types/create-a-post-form/13.-Added-Post-Feed-scaled.webp)
 
 ## Embed Form into Frontend
 
-Once you complete the process, press the **Save** **Form** button to save all your changes.
+Click **Save** to save your changes.
 
-Also, to see the form preview, click the **Preview & Design** button in the middle.
-Plus, to embed and display the form on your WordPress Site, **copy** the **Shortcode** on the top right side. 
+To preview the form, click the **Preview** (eye) icon.
+
+To display the form on your site, click the **Embed in a page** (`</>`) icon in the top bar. Click **Copy** under **Use a Shortcode** to copy the **Shortcode**, or add the form to an existing page or a new page.
 
 ![Save post form](/images/creating-forms/specialized-form-types/create-a-post-form/14.-Save-Form-scaled.webp)
 
-Then, paste the copied **Shortcode** into your desired **Page/Post.** 
+Paste the copied **Shortcode** into the **Page** or **Post** where you want the form.
 
 ![Embed post form](/images/creating-forms/specialized-form-types/create-a-post-form/15.-Paste-Shortcode-in-desired-postpage-scaled.webp)
 
 ## Preview of Post Form
 
-Here is the **preview** of the **Post Form** that we just created.
+This is the **preview** of the new **Post Form**.
 
 ![Post form preview](/images/creating-forms/specialized-form-types/create-a-post-form/16.-Form-Preview.webp)
 
-This way you can easily create the **Post Forms** in Fluent Forms!
+You can now create **Post Forms** in Fluent Forms.

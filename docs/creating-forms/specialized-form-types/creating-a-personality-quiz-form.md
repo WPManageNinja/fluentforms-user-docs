@@ -4,58 +4,61 @@ description: "Creating a personality quiz with Fluent Forms is simple and intuit
 
 # Creating a Personality Quiz Form
 
-Creating a personality quiz with Fluent Forms is simple and intuitive. The Quiz Module allows you to provide text-based answers and categorize users based on their responses. 
+The Quiz Module lets you create a personality quiz with text-based answers and sort users into categories based on their responses.
 
-This article will guide you in creating a successful Personality Quiz Form with fluent forms.
+This guide shows you how to enable the module, build the questions, and set up the personality types.
+
+> [!Note]
+> **The Quiz module** requires **Fluent Forms Pro**. See [Upgrade to Fluent Forms Pro Add-on](/upgrade-to-pro-add-on).
 
 ## Enabling the Quiz Module
 
-First, go to **Integrations** from the Fluent Forms Navbar, search for **[Quiz Module](/quiz-module)** through the search bar, and get the **Quiz Module**.
-
-Now, turn on the **Toggle** to enable the **Quiz** module.
+Click **Integrations** in the Fluent Forms top bar and search for the **[Quiz Module](/quiz-module)**. Turn on the **Toggle** to enable it.
 
 ![Enable quiz module](/images/creating-forms/specialized-form-types/creating-a-personality-quiz-form/enable-quiz-module-01-scaled-2.webp)
 
 ## Create Your Quiz Questions
 
-**Now,** use the [Radio Field](/radio-field) to craft your quiz questions. For each question, provide multiple answer options. Then, customize each question and its options by clicking on **Input Customization**.
+Use the [Radio Field](/radio-field) to write your quiz questions. Give each question several answer options. Then customize each question and its options in the **Customize** tab. Check **Show Values** so you can set a value for each answer.
 
 ![Quiz question field](/images/creating-forms/specialized-form-types/creating-a-personality-quiz-form/question-02-scaled.webp)
 
 ### Add a Quiz Score Field
 
-Add the **Quiz Score Field** from the **Advanced Fields** section to enable result calculation.
+Add the **Quiz Score** field to calculate results. Search for it in the **Input Fields** tab, or find it under **Advanced Fields**.
 
 ![Quiz score field](/images/creating-forms/specialized-form-types/creating-a-personality-quiz-form/quiz-score-field-03-scaled.webp)
 
 ## Configure Personality Quiz Settings
 
-Once the quiz score field is added, open the **input customization** of the quiz score field. Now, set the **Score Type** to **Personality Quiz**.
+Open the **Customize** tab of the quiz score field and set **Select Score Type** to **Personality Quiz**.
 
 ![Quiz answer options](/images/creating-forms/specialized-form-types/creating-a-personality-quiz-form/unnamed-1-3.webp)
 
 ### Define Personality Types and Answer Values
 
-Once the Personality Quiz mode is activated:
+After you set the Personality Quiz mode:
 
-- On the left side, add your Personality Types, and you'll define the results associated with each type.
+- In the **Quiz Score** field, add your types under **Personality Types**. The first column is the label and the second column is the value. Use the plus and minus icons to add or remove types, or click **Bulk Edit**.
+- In each **Radio Field** question, set each answer's value to the value of the personality type it stands for.
 
-- On the right side, assign each answer option a value that aligns with a personality type.
-
-This mapping helps Fluent Forms calculate which personality type best fits the user based on their selections.
+Fluent Forms adds up the answers for each personality type. The type with the highest score becomes the result.
 
 ![Personality quiz type](/images/creating-forms/specialized-form-types/creating-a-personality-quiz-form/personality-quiz-type-04-scaled.webp)
 
 ### Configure Quiz Settings
 
-Now, configure the **Quiz Settings.** Go to your form's **Settings and Integration** tab. Then, click **Quiz Settings** to access quiz options. After that, enable the quiz by checking the **Enable Quiz** **Module** checkbox.
+Click **Configuration** in the top bar of your form, then select **Quiz Settings** from the left menu.
 
-Using the **Radio Field**, ensure all your questions are included and correctly configured. Then, click **Save Settings** button to confirm your configuration.
+1. Turn on **Enable Quiz Module**.
+2. Keep **Show Result on confirmation page** checked to add the result to the confirmation message. You can also check **Randomize Questions** or **Randomize Options**.
+3. Under **Quiz Questions**, turn on the toggle for each question you want to count.
+4. Click **Save**.
 
 ![Quiz settings](/images/creating-forms/specialized-form-types/creating-a-personality-quiz-form/quiz-setting-enable-05-scaled.webp)
 
 ### Preview of the Personality Quiz Form
 
-Once your quiz is set up, **Publish** the form on a page or post. Then, your users will see a series of questions. After form submission, the personality results will be displayed based on their answers.
+Publish the form on a page or post. Users see the series of questions. After they submit, the form shows the personality result that matches their answers.
 
 ![Personality quiz preview](/images/creating-forms/specialized-form-types/creating-a-personality-quiz-form/preview-06-3.webp)

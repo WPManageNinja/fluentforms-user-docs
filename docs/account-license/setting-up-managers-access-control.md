@@ -4,64 +4,61 @@ description: "To make managing your Fluent Forms more efficient, you can assign 
 
 # Setting up Managers (Access Control)
 
-To make managing your Fluent Forms more efficient, you can assign Managers to specific WordPress user roles or individual users. Additionally, you can set customized permissions to ensure they only have access to the features you've allowed, such as [managing form entries](/managing-entries) or [payments](/payments-overview).
-
-This article will guide you through creating a **Manager** and setting their permissions.
+You can assign Managers to specific WordPress user roles or individual users. You also set permissions so each manager only reaches the features you allow, such as [managing form entries](/managing-entries) or payments. This article shows you how to create a **Manager** and set their permissions.
 
 >[!Note]
-> By default, the WordPress Administrator will have full access to all Fluent Forms features.
+> The WordPress Administrator has full access to all Fluent Forms features by default.
 
 ## Access Manager Settings
 
-Go to the Fluent Forms dashboards. From the navigation bar, click on **Global Settings** and select **Managers** from the left sidebar. You will now see the Manager Settings.
+Go to the Fluent Forms dashboard. From the top navigation bar, click the **Settings** (gear) icon and select **Permissions** from the left sidebar. You will see the **Role Based** and **Managers** sections.
 
-![Setting Up Manager](/images/account-license/setting-up-managers-access-control/setting-up-manager-01-scaled.webp)
+![Permissions page with the Settings icon and Add Manager button highlighted](/images/account-license/setting-up-managers-access-control/setting-up-manager-01-scaled.webp)
 
-### Role-Based
+### Role Based
 
-The Role-Based Manager assigns permissions based on WordPress user roles. Users who match the selected role will become Fluent Forms Managers and receive full access to all Fluent Forms features.
+The **Role Based** section assigns access by WordPress user role. It lists the roles available on your site, except Administrator, who always has full access, and Subscriber, which can't be given access. 
 
-### Advance
+Check the roles you want, or select **Check all**. Users with a selected role can use the Fluent Forms features, but they don't get **Full Access**. 
 
-In the Advanced section of the Manager, you can designate specific users as the Fluent Forms Manager and customize their permissions to control what they can access. You can also add multiple managers with different permission sets. 
+To give someone Full Access or limit them to certain permissions or forms, add them as a manager below.
 
-Now, click on the **Add Manager** button to add specific users as a Manager. 
+### Managers
+
+In the **Managers** section, you can designate specific users as Fluent Forms Managers and customize their permissions to control what they can access. You can add multiple managers with different permission sets.
+
+Click the **Add Manager** button to add a specific user as a Manager.
 
 ![Manage Fluent Forms](/images/account-license/setting-up-managers-access-control/manage-02.png)
 
-A popup will appear, allowing you to select the manager and set the permissions of that manager. 
+The **Add Manager** popup appears. Select the user and set the manager's permissions.
 
-**User Email:** Here, you have to provide the email address of your site user.
+**User Email:** Start typing to find an existing site user by email address. Users with the administrator role automatically receive all permissions.
 
-**Permission:** You will get your manager's permission below.
+**Permissions:** Select the permissions for this manager. You can also check **Select All** to choose every permission at once.
 
 - View Forms
-
 - View Entries
-
 - View Payments (required to view [payment reports](/payment-reports), including revenue and payment-type reports)
-
 - Manage Settings
-
 - Manage Forms
-
 - Manage Entries (lets the manager [edit submitted entries](/edit-user-submitted-entries))
-
 - Manage Payments (required for [payment](/payments-overview) bulk actions, such as bulk delete or status updates)
+- Full Access (gives the manager access to every Fluent Forms feature)
 
-- Full Access to all features.
+Some permissions depend on others. For example, **Manage Entries** requires **View Entries**, and **View Payments** requires **View Forms** and **View Entries**.
 
-**Access to Forms:** To access the form, first check the box to **enable the Specifics Forms Permission**. Select the forms here to grant your manager permission to use specific forms.
+**Access to Forms:** To limit the manager to certain forms, check **Enable Specific Forms Permission**. Then use the **Select the forms this manager can access** dropdown to choose the forms. If you leave it blank, the manager keeps access to all forms.
 
 > [!Note]
 > A manager with specific-form access works only within the forms you assign. They can't see or change anything that belongs to other forms. That includes entries, webhook feeds and stats in the WordPress dashboard widget. A form import also can't overwrite a form they can't access.
 
-Now, click the **Save** button to finalize the manager's permissions.
+Click the **Save** button to finalize the manager's permissions.
 
-![Fluent Forms](/images/account-license/setting-up-managers-access-control/03-2-scaled-2.webp)
+![Add Manager popup with the Enable Specific Forms Permission option](/images/account-license/setting-up-managers-access-control/03-2-scaled-2.webp)
 
-Once you've configured the Manager's permissions, you'll see their details and the assigned permissions, as shown in the screenshot below.
+Once you save, the manager appears in the **Managers** table. The table shows their ID, name, email, role, the forms they can access, and their permissions. **Specific** under **Forms** means the manager is limited to selected forms.
 
-You can edit or delete the Manager by clicking the corresponding **Edit** or **Delete** icon button next to their name and permission details.
+To change a manager's access, click the **Edit** (pencil) icon. To remove the manager, click the **Delete** (trash) icon.
 
-![Manage Fluent Forms](/images/account-license/setting-up-managers-access-control/manage-04.png)
+![Managers table with the Edit and Delete icons highlighted](/images/account-license/setting-up-managers-access-control/manage-04.webp)

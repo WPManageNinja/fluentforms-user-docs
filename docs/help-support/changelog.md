@@ -9,43 +9,29 @@ Stay updated with the latest improvements, new features, bug fixes, and performa
 
 <ChangelogFilter />
 
-## Fluent Forms v6.2.18
+## Fluent Forms Pro v6.2.18
 
 _Released on December 2, 2026_
 
 ::: code-group
 
-```markdown [✨ Newly Added]
-• Added a fluentform_form_submitted DOM event for conversion tracking
-• Added FluentHub MCP access for Fluent Forms managers, limited to the tools they may use
-• Added a FluentHub connection card to the MCP settings screen
-```
-
-```markdown [⚡ Improvements]
-• Improved MCP connection names so one AI app can connect to several sites
-• Improved Install FluentHub to say why an automatic install failed
-```
-
 ```markdown [🐞 Bug fixes]
-• Fixed a subscription plan with both a trial and a signup fee charging the fee; the trial now wins, as in the editor
-• Fixed Stripe manual-capture payments running success actions before capture
-• Fixed site-cloning tools failing on the dashboard stats cache
-• Fixed bulk resend using the first entry's page for every entry
-• Fixed AI-generated fields missing default settings
+• Fixed some PayPal and Square payment notifications failing
+• Fixed Install FluentHub not updating an older FluentHub
 ```
 
 ```markdown [🔒 Security]
-• Improved migrator security so entries import only into the migrated form, for users with entry access
-• Improved entry security when changing an entry's user
-• Improved {embed_post.*} SmartCode security for revisions, internal post types and password-protected pages
-• Improved entry navigation security
-• Improved form block security
+• Improved Entries Import security for the entry's user
+• Improved Post/CPT Selection, Post Update and taxonomy field security
+• Improved Admin Approval and Double Opt-in security
+• Improved Post Feed and User Registration feed security
+• Improved Dynamic Field and Chained Select security
+• Improved conditional content security in emails
+• Improved step-form entry-view security for rich text submissions
+• Improved {render_images} SmartCode security
 • Improved receipt-link security
 • Improved payment and subscription security
-• Improved SmartCode security in confirmation messages, links and attributes
-• Improved {user.*}, {embed_post.*} and {cookie.*} SmartCode security
-• Improved security of submitted values in shortcodes, redirects and email recipients
-• Improved entry-view security for rich text submissions
+• Improved file upload security
 ```
 
 :::
@@ -136,6 +122,30 @@ _Released on October 16, 2026_
 
 :::
 
+## Fluent Forms Pro v6.2.16
+
+_Released on October 16, 2026_
+
+::: code-group
+
+```markdown [✨ Newly Added]
+• Added a "Map all form fields" button to Google Sheets feeds
+```
+
+```markdown [🐞 Bug fixes]
+• Fixed Google Sheets feeds saving with no fields mapped and adding empty rows
+• Fixed Global Inventory options valued "0", like free tickets, not counting toward their stock limit
+• Fixed Global Inventory radio and dropdown options without an inventory item always showing as out of stock
+```
+
+```markdown [🔒 Security]
+• Hardened Global Inventory stock limits so they can't be exceeded
+• Hardened coupon use limits so they can't be bypassed, including codes typed in a different case and non-stackable coupons
+• Hardened security for User Registration feed roles, PayPal subscription notifications, guest order linking, and submitted values on confirmation pages
+```
+
+:::
+
 ## Fluent Forms v6.2.15
 
 _Released on September 30, 2026_
@@ -160,6 +170,8 @@ _Released on September 30, 2026_
 ```markdown [🔒 Security]
 • Fixed the fluentform_info shortcode output so it is escaped safely
 • Hardened input sanitization and permission checks across field settings, blocks, and entries
+• Fixed payment forms accepting a zero, negative, or unlisted payment value that could skip payment
+• Sent the Payment Success email only for paid orders, free choices, and fully discounted coupon orders
 ```
 
 :::
@@ -228,6 +240,7 @@ _Released on September 15, 2026_
 • Improved subscription installment, refund, and custom amount processing
 • Improved double opt-in and User Registration processing
 • Improved featured-image updates and Form Styler exports
+• Improved compatibility across supported Fluent Forms Free versions
 ```
 
 ```markdown [🐞 Bug fixes]
@@ -335,6 +348,7 @@ _Released on August 10, 2026_
 ```
 
 ```markdown [⚡ Improvements]
+• Improved the Steps progress indicator so you can click it to move between steps, like Tabs
 • Reports → Subscriptions now counts only active and trialling subscriptions and reports recurring revenue per currency
 ```
 
@@ -415,6 +429,7 @@ _Released on July 16, 2026_
 ::: code-group
 
 ```markdown [⚡ Improvements]
+• Improved Advanced Date Configuration to support more restriction patterns: comparison operators, combined conditions, month/day/year rules, and fixed calendar dates
 • Improved Stripe API keys encryption to prevent them from becoming unusable after the site's WordPress security salts change
 ```
 
@@ -519,11 +534,15 @@ _Released on May 25, 2026_
 • Added image cropping support to the Featured Image field on Post forms
 ```
 
+```markdown [🐞 Bug fixes]
+• Fixed conversational form pretty URLs rendering
+```
+
 :::
 
 ## Fluent Forms v6.2.3 Pro
 
-_Released on May 22, 2026_
+_Released on May 21, 2026_
 
 ::: code-group
 
@@ -656,9 +675,34 @@ _Released on April 23, 2026_
 
 :::
 
+### Fluent Forms Pro v6.2.2
+
+::: code-group
+
+```markdown [✨ Newly Added]
+• Added support for subscription payments calculation
+• Added the `fluentform/admin_approval_confirmation_message` filter hook and preserved admin approval raw HTML settings
+```
+
+```markdown [⚡ Improvements]
+• Hardens public UI output, modal shortcode attributes, save-and-resume email links, and webhook transport URLs
+• Hardens Razorpay modal verification and validates Razorpay payments against the expected order amount
+• Improved CSV and chained-select upload compatibility with framework v2 request files
+• Loaded frontend TinyMCE table and code plugins from Pro assets
+• Improved post field behavior with taxonomy hierarchy support, safer public post details lookup, and post update image state reset
+```
+
+```markdown [🐞 Bug fixes]
+• Fixed resent email attachment path hardening and public uploaded file deletion safety
+• Fixed currency-formatted payment values rejected during WPForms entry import
+• Fixed long partial entry export URLs
+```
+
+:::
+
 ## Fluent Forms v6.2.1
 
-_Released on April 16, 2026_
+_Released on April 15, 2026_
 
 ::: code-group
 
@@ -671,6 +715,7 @@ _Released on April 16, 2026_
 
 ```markdown [⚡ Improvements]
 • Hardens form-scoped permissions
+• Improved frontend submission reliability by falling back to the form instance AJAX URL when global vars are missing
 ```
 
 ```markdown [🐞 Bug fixes]
@@ -728,7 +773,7 @@ _Released on April 1, 2026_
 
 ## Fluent Forms v6.2.0 Pro
 
-_Released on March 31, 2026_
+_Released on April 1, 2026_
 
 ::: code-group
 
@@ -791,6 +836,18 @@ _Released on March 4, 2026_
 
 :::
 
+### Fluent Forms Pro v6.1.19
+
+::: code-group
+
+```markdown [🐞 Bug fixes]
+• Fixed Stripe coupon discount rounding losing cents on multi-quantity line items
+• Fixed Paddle payment redirect not following form confirmation settings after payment completion
+• Fixed Paddle payment verification using the correct transaction_id field
+```
+
+:::
+
 ## Fluent Forms v6.1.19
 
 _Released on February 25, 2026_
@@ -824,6 +881,23 @@ _Released on February 25, 2026_
 ```markdown [🐞 Bug fixes]
 • Fixed SQL LIKE wildcard injection in field uniqueness validation
 • Fixed mixed SQL escaping patterns in post type queries
+```
+
+:::
+
+## Fluent Forms Pro v6.1.16
+
+_Released on February 19, 2026_
+
+::: code-group
+
+```markdown [✨ Newly Added]
+• Added the `fluentform/paypal_verify_ipn` filter for programmatic control of IPN verification
+```
+
+```markdown [🔒 Security]
+• Always verified PayPal IPN notifications with PayPal before processing payments
+• Sanitized draft submission data to prevent stored XSS
 ```
 
 :::
@@ -899,6 +973,31 @@ _Released on January 15, 2026_
 
 :::
 
+## Fluent Forms Pro v6.1.13
+
+_Released on January 15, 2026_
+
+::: code-group
+
+```markdown [✨ Newly Added]
+• Added more string translation support for WPML
+```
+
+```markdown [⚡ Improvements]
+• Improved phone validation to correctly accept toll-free numbers
+• Improved responsiveness of Repeater fields and container tables
+```
+
+```markdown [🐞 Bug fixes]
+• Fixed a security vulnerability in chained select fields
+• Fixed Simple Inventory incorrectly deducting per transaction
+• Fixed Authorize.Net modal popup display for Elementor
+• Fixed quiz settings not saving when using special characters in form fields
+• Fixed the Max File setting to allow 0 for unlimited file uploads
+```
+
+:::
+
 ## Fluent Forms v6.1.13
 
 _Released on January 14, 2026_
@@ -970,9 +1069,34 @@ _Released on December 2, 2025_
 
 :::
 
-## Fluent Forms v6.1.8
+## Fluent Forms Pro v6.1.8
 
 _Released on December 1, 2025_
+
+::: code-group
+
+```markdown [✨ Newly Added]
+• Added an "Other" option for radio fields so users can specify custom values
+• Added smartcode options for advanced validations
+```
+
+```markdown [⚡ Improvements]
+• Improved phone field validations
+• Improved CleverReach API token request handling
+• Improved Square inline payment method error handling
+• Improved Google Maps script loading
+• Improved custom styler radio button style
+```
+
+```markdown [🐞 Bug fixes]
+• Fixed new lines in the post update editor
+```
+
+:::
+
+## Fluent Forms v6.1.8
+
+_Released on November 28, 2025_
 
 ::: code-group
 
@@ -1149,7 +1273,7 @@ _Released on August 29, 2025_
 
 ## Fluent Forms v6.1.0 Pro
 
-_Released on August 28, 2025_
+_Released on August 27, 2025_
 
 ::: code-group
 
@@ -1221,6 +1345,8 @@ _Released on August 27, 2025_
 • Added Fluent Forms Report module
 • Added conversational forms scroll-to-top option
 • Added keyboard shortcut for delete input field in the editor
+• Added an option to hide the disagree button on the Terms and Conditions field in conversational forms
+• Added an injectable custom Vue component on the form editor field view
 ```
 
 ```markdown [⚡ Improvements]
@@ -1266,12 +1392,14 @@ _Released on May 29, 2025_
 • Added Square payment SDK locale support for multiple languages
 • Added filter `fluentform/double_optin_invalid_confirmation_url_message` to customize double opt-in confirmation URL messages
 • Added support for WPML translation with the Multilingual Forms for Fluent Forms with WPML addon
+• Added a new filter `payment_types` on the payments page
 ```
 
 ```markdown [⚡ Improvements]
 • Improved step form animations for better user experience
 • Improved ChatGPT integration with HTML code support and loading indicators
 • Improved honeypot condition check
+• Improved the temp file deletion process
 ```
 
 ```markdown [🐞 Bug fixes]
@@ -1345,6 +1473,22 @@ _Released on April 7, 2025_
 
 :::
 
+## Fluent Forms Pro v6.0.1
+
+_Released on March 27, 2025_
+
+::: code-group
+
+```markdown [⚡ Improvements]
+• Updated contacts in Constant Contact v3
+```
+
+```markdown [🐞 Bug fixes]
+• Fixed webhook settings validation issue
+```
+
+:::
+
 ## Fluent Forms v6.0.1
 
 _Released on March 20, 2025_
@@ -1383,6 +1527,38 @@ _Released on March 19, 2025_
 • Fixed `customer_name` issue for Stripe
 • Fixed conditional `{dynamic.}` shortcode in Custom HTML fields
 • Fixed frontend `site_url` with `home_url`
+```
+
+:::
+
+### Fluent Forms Pro v6.0.0
+
+::: code-group
+
+```markdown [✨ Newly Added]
+• Added Save & Resume button for conversational forms
+• Added Hungarian language translation
+• Added a filter hook for validating webhook settings
+```
+
+```markdown [⚡ Improvements]
+• Improved responsive CSS for repeater fields on mobile devices
+```
+
+```markdown [🐞 Bug fixes]
+• Fixed CleanTalk suggested vulnerabilities (PSC-2025-64561)
+• Fixed FluentCRM integration replay action
+• Fixed custom HTML in repeater container
+• Fixed Notion integration date format
+• Fixed step form save on clicking the next button
+• Fixed repeater container numeric field
+• Fixed range slider quantity conditional rendering
+• Fixed {payment_total} shortcode functionality with stackable coupons
+• Fixed radio type taxonomy on post update
+• Fixed Mailster name field required
+• Fixed HubSpot list fetching up to 250 (max)
+• Fixed hiding the payment field when an applied coupon makes the total 0
+• Fixed sanitization in Discord
 ```
 
 :::

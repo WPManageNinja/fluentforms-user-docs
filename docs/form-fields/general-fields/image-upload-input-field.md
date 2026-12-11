@@ -4,29 +4,29 @@ description: "The Image Upload input field in Fluent Forms lets users submit ima
 
 # Image Upload Input Field
 
-The **Image Upload** input field in Fluent Forms lets users submit images in different formats directly through a form. Use it for applications, registrations, profile photos, and other image submissions.
+The **Image Upload** input field in Fluent Forms lets users submit images in different formats through your form. Use it for applications, registrations, profile photos, and other image submissions.
 
 > [!Note]
 > The **Image Upload** field requires **Fluent Forms Pro**. See [Upgrade to Fluent Forms Pro Add-on](/upgrade-to-pro-add-on).
 
 ## Adding Image Upload Field
 
-Go to **Forms** from the Fluent Forms navbar, select the form you want to edit, and click **Edit** to open the form editor.
+Go to **Forms** in the Fluent Forms navbar. Click the title of the form you want to edit to open the form editor.
 
 > [!Note]
-> If you do not have any existing forms, see [How to Create a Form with Fluent Forms](/create-a-form) or [Create a Form using Templates](/using-and-customizing-pre-built-quick-forms).
+> If you have no forms yet, see [How to Create a Form with Fluent Forms](/create-a-form) or [Create a Form using Templates](/using-and-customizing-pre-built-quick-forms).
 
 ![Edit form to add Image Upload field](/images/form-fields/general-fields/image-upload-input-field/Edit-Form-01-3-scaled.webp)
 
-On the **Editor** page, click the **Plus** icon and open **General Fields**. You can also find **General Fields** in the right sidebar under **Input Fields**.
+In the editor, click the **Plus Icon** and open **General Fields**. You can also find **General Fields** in the right sidebar under **Input Fields**.
 
-Select **Image Upload** by clicking it or dragging it into the editor.
+Click **Image Upload**, or drag it into the editor.
 
 ![Add Image Upload field to the form](/images/form-fields/general-fields/image-upload-input-field/new-7-scaled.webp)
 
 ## Customizing the Image Upload Field
 
-Hover over the field and click the **Pencil** icon to open **Input Customization** on the right. Available tabs:
+Hover over the field and click the **Pencil Icon** to open **Customize** on the right. It has these tabs:
 
 - Image Upload Options
 - Advanced Options
@@ -37,40 +37,40 @@ Hover over the field and click the **Pencil** icon to open **Input Customization
 
 **A. Element Label:** The field title users see on the form.
 
-**B. Button Text:** The label on the browse/upload button (for example, *Choose File* or *Upload Image*).
+**B. Button Text:** The label on the upload button. The default is **Choose File**.
 
-**C. Upload Button Interface:** Choose a standard **Button** or an interactive **Dropzone**.
+**C. Upload Button Interface:** Choose a standard **Button** (default) or an interactive **Dropzone**.
 
-**D. Label Placement:** Set label position to **Top**, **Left**, **Right**, or **Default** (uses your global label placement).
+**D. File Location Type:** Choose **As Per Global Settings** or **Custom**. With **Custom**, a **Save Uploads in** option appears. Choose **Fluent Forms Default** or the WordPress **Media Library**.
 
-**E. Admin Field Label:** A label shown only to admins when viewing submissions.
+**E. Label Placement:** Set label position to **Default**, **Top**, **Right**, **Bottom**, **Left**, or **Hide Label** (**Default** uses your global label placement).
 
-**F. Required:** Require at least one image before submission.
+**F. Admin Field Label:** A label shown only to admins when viewing submissions.
 
-**G. Max File Size:** Set a size limit in **KB** or **MB**. Customize the error message shown when a file exceeds the limit, or disable the global message to enter a custom one.
+**G. Required:** Require at least one image before submission. When it is on, a **Global Error Message** toggle appears. Leave it on to show the site-wide message (**This field is required** by default), or turn it off and enter a **Custom Error Message** for this field only. Learn more in [Error Message Customization](/error-message-customization).
 
-**H. Max File Count:** Set how many images a user can upload. Customize the error message for exceeding the limit.
+**H. Max File Size:** Set a size limit in **KB** or **MB**. The default is **1 MB**. The default error message is **Validation fails for maximum file size**. Turn off **Global Error Message** to enter your own.
 
-**I. Allowed Images:** Allow **JPG**, **PNG**, and/or **GIF**. Set a validation error message for disallowed formats.
+**I. Max Files Count:** Set how many images a user can upload. The default is **1**. The default error message is **Validation fails for maximum file count**.
 
-**J. File Location Type:** Choose **As Per Global Settings** or **Custom**. With **Custom**, store uploads in the Fluent Forms default location, the WordPress **Media Library**, or both.
+**J. Allowed Images:** Allow **JPG**, **PNG**, and/or **GIF**. The default error message for other formats is **Allowed image types does not match**.
 
 ![Image Upload field options](/images/form-fields/general-fields/image-upload-input-field/image-upload-option-1-scaled.webp)
 
 ### Image Crop
 
-**Image Crop** lets users crop images before submitting. Only the cropped image is uploaded and validated on the server. Enable **Enable Crop** to reveal crop settings. This option is off by default, so existing forms are unchanged.
+**Image Crop** lets users crop images before submitting. Only the cropped image is uploaded and validated on the server. Turn on **Enable crop** to show the crop settings. This option is off by default, so existing forms stay unchanged.
 
 #### Select a Crop Type
 
 **Crop Type** controls how the image can be cropped:
 
-- **Crop Ratio (Aspect Ratio):** Choose a predefined ratio from the **Crop Ratio** dropdown:
+- **Crop Ratio (Aspect Ratio):** Choose a predefined ratio from the **Crop ratio** dropdown:
   - **Free (Default):** Crop freely without fixed proportions
   - **1:1:** Square crop for profile or avatar images
   - **4:3:** Standard landscape ratio
   - **16:9:** Widescreen landscape format
-  - **3:4 / 9:16:** Portrait-oriented ratios
+  - **3:4:** Portrait-oriented ratio
 - **Width and Height:** Define exact dimensions. Enter **Width (px)** and **Height (px)** so users crop to a fixed pixel size.
 
 ![Image Crop settings](/images/form-fields/general-fields/image-upload-input-field/image-upload-option-2-scaled.webp)
@@ -91,9 +91,9 @@ Hover over the field and click the **Pencil** icon to open **Input Customization
 
 ## Embed the Form into Frontend
 
-Click **Save Form**, then **Preview & Design** to preview your changes.
+Click **Save** to keep your changes. Click the **Preview** (eye) icon at the top right to see the form preview.
 
-Copy the form **Shortcode** from the top right and paste it into a **Page** or **Post** to display the form on the frontend.
+To show the form on a page or post, click the **Embed in a page** (`</>`) icon in the top bar. Under **Use a Shortcode**, click **Copy**, then paste the shortcode into that page or post.
 
 ![Save and embed the form](/images/form-fields/general-fields/image-upload-input-field/Save-Form-06-6-scaled.webp)
 
