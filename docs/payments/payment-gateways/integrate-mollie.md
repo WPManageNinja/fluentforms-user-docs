@@ -69,7 +69,7 @@ Go to **Payment Methods**, check the **Mollie** option, and click the **Dropdown
 
 Click **Save** to save your changes.
 
-To display the form on a **Page/Post**, copy the **Shortcode** from the top right side and paste it into the Page or Post.
+To show the form on a page or post, click the **Embed in a page** (`</>`) icon in the top bar. Under **Use a Shortcode**, click **Copy**, then paste the shortcode into that page or post.
 
 To see a preview of the form, click the **Preview** (eye) icon in the top bar of the form editor.
 

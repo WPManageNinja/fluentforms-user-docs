@@ -131,7 +131,7 @@ To learn more about the Payment Method field, see [Payment Method Field](/add-pa
 
 Click **Save** to save your changes.
 
-To display the form on a **page or post**, **copy the shortcode** from the top-right corner of the screen and **paste it** into the content area of the page or post.
+To show the form on a page or post, click the **Embed in a page** (`</>`) icon in the top bar. Under **Use a Shortcode**, click **Copy**, then paste the shortcode into that page or post.
 
 To see how the form looks before you publish, click the **Preview** (eye) icon in the editor's top bar. You can review and adjust the design before you go live.
 

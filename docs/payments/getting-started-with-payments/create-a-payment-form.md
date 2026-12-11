@@ -69,7 +69,7 @@ You can customize payment settings **globally** for all forms or **individually*
 
 Click **Save** to save your changes. To see a preview, click the **Preview** (eye) icon in the top bar of the form editor.
 
-To display the form on a **Page**/**Post**, copy the **Shortcode** from the top right side.
+To show the form on a page or post, click the **Embed in a page** (`</>`) icon in the top bar. Under **Use a Shortcode**, click **Copy**, then paste the shortcode into that page or post.
 
 ![Save Payment Create a Payment Form](/images/payments/getting-started-with-payments/create-a-payment-form/9.-Save-Payment-Form-scaled.webp)
 

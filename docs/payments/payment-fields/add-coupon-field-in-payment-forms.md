@@ -121,7 +121,7 @@ The **Advanced Options** tab has these settings:
 
 Click **Save** to save your changes. To see a preview, click the **Preview** (eye) icon in the top bar of the form editor.
 
-To display the form on a Page or Post, copy the **Shortcode** from the top right side and paste it into the Page or Post.
+To show the form on a page or post, click the **Embed in a page** (`</>`) icon in the top bar. Under **Use a Shortcode**, click **Copy**, then paste the shortcode into that page or post.
 
 ![Save Coupon Field in Payment](/images/payments/payment-fields/add-coupon-field-in-payment-forms/10.-Save-Form-scaled.webp)
 

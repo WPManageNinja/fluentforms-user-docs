@@ -134,7 +134,7 @@ Under **Payment Methods**, check **PayPal**, click the **Dropdown Arrow**, and c
 
 Click **Save** to save your changes.
 
-To display the form on a **page** or **post**, copy the **Shortcode** from the top right and paste it into the page or post.
+To show the form on a page or post, click the **Embed in a page** (`</>`) icon in the top bar. Under **Use a Shortcode**, click **Copy**, then paste the shortcode into that page or post.
 
 Click the **Preview** (eye) icon in the top bar of the form editor to preview the form.
 

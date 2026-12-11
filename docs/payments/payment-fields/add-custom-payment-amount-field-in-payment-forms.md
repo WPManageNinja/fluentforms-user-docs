@@ -87,7 +87,7 @@ After you customize the field, add the [Payment Method](/add-payment-method-fiel
 
 Click **Save** to save your changes. To see a preview, click the **Preview** (eye) icon in the top bar of the form editor.
 
-To display the form on a Page or Post, copy the **Shortcode** from the top right side and paste it into the Page or Post.
+To show the form on a page or post, click the **Embed in a page** (`</>`) icon in the top bar. Under **Use a Shortcode**, click **Copy**, then paste the shortcode into that page or post.
 
 ![Save Custom Payment Amount Field](/images/payments/payment-fields/add-custom-payment-amount-field-in-payment-forms/7.-Save-Form-scaled-2.webp)
 
