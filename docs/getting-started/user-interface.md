@@ -82,14 +82,15 @@ Use the tabs above the list to filter your forms by type:
 
 The **Form Builder** lets you create and customize forms with drag and drop.
 
-* **Top Bar:** Switch between **Editor**, **Appearance**, **Configuration**, and **Entries** for the current form. The **More** menu is a **Go to** menu that jumps to **Forms**, **All Entries**, **Reports**, **Payments**, **Integrations**, **Tools**, **Support**, and **Global Settings**.
+* **Top Bar:** Switch between **Editor**, **Appearance**, **Configuration**, and **Entries** for the current form. Click the back arrow at the far left to return to **Forms**.
 * **Form Name:** Click the arrow next to the form name to switch to another form, or click the pencil icon to rename the form.
 * **Field Panel:** The sidebar on the right that shows [all available form fields](/form-fields-overview), including general and advanced types like text input, checkboxes, and dropdowns. Drag any field into your form, or use the search box to find a field.
 * **Customize:** Open the **Customize** tab on the right to change a field style after you add it to the form.
+* **Form Outline and History:** The icons at the top right of the right panel open the [Form outline](/create-a-form#form-outline), a list of every field in the form, and **Saved versions**, your form's edit history.
 * **Form Canvas:** The main workspace where you design and arrange your form.
 * **Field Settings:** Click a field to edit its label, placeholder, validation rules, and other options.
 * **Container:** Use containers to create multi-column layouts. You can resize them.
-* **Shortcode, Embed, Preview, and Full Screen:** Use the icons at the top right to copy the form shortcode, embed the form in a page, preview the form on the front end, or work in full screen.
+* **Embed, Preview, and Full Screen:** Use the icons at the top right to embed the form in a page or copy its shortcode, preview the form on the front end, or work in full screen.
 * **Save:** Click **Save** (or press **Cmd/Ctrl + S**) to save your changes.
 * **Form Actions:** The three-dot menu at the far right lets you **Duplicate**, **Export form**, **Find usage**, **Convert to conversational form**, or **Delete** the form.
 

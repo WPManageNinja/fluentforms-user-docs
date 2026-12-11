@@ -10,9 +10,9 @@ This guide shows you how to configure Cloudflare Turnstile in Fluent Forms. Flue
 
 ## Configuring CloudFlare Turnstile
 
-Click the **Global Settings** (gear) icon at the top right, expand **Security** in the left sidebar, click **CAPTCHA services**, and open the **Turnstile** tab.
+Click the **Global Settings** (gear) icon at the top right, expand **Security & Privacy** in the left sidebar, and click **CAPTCHA services**. Each CAPTCHA service has its own card with an on/off switch.
 
-The page asks for the **Site Key** and **Secret Key** of your **Turnstile Account**.
+Turn on the switch on the **Cloudflare Turnstile** card. The card shows a **Setup needed** badge and opens its settings. It asks for the **Site Key** and **Secret Key** of your **Turnstile Account**.
 
 ![Cloudefare Turnstile Settings Page](/images/security-spam/integrate-cloudflare-turnstile/1.-Cloudefare-Turnstile-Settings-page-scaled.webp)
 
@@ -47,7 +47,7 @@ Copy the keys by clicking the **Site Key** and **Secret Key** buttons.
 
 ## Connecting Turnstile with Fluent Forms
 
-Go back and click the **Global Settings** (gear) icon at the top right, expand **Security** in the left sidebar, click **CAPTCHA services**, and open the **Turnstile** tab.
+Go back to **Global Settings**, expand **Security & Privacy** in the left sidebar, and click **CAPTCHA services**. Make sure the switch on the **Cloudflare Turnstile** card is on.
 
 Paste the keys you copied from **Turnstile** into the **Site Key** and **Secret Key** fields.
 
@@ -55,9 +55,11 @@ Select the **Theme** (Auto, Light, or Dark) and the **Appearance Mode** (Managed
 
 ![Paste Keys And Validate Turnstile](/images/security-spam/integrate-cloudflare-turnstile/7.-Paste-keys-and-validate-turnstile-scaled.webp)
 
-After you verify the keys, click **Save** to activate your **Turnstile Integration**. To remove saved keys later, click **Clear settings**.
+After you verify the keys, click **Save** at the top right to activate your **Turnstile Integration**.
 
-To load Turnstile on every form automatically, turn on **Auto Load Captcha** at the top of the page and choose **Turnstile** as the **Captcha Type**.
+To pause Turnstile later, turn off the switch on its card. Fluent Forms keeps your saved keys, so you can turn it back on at any time.
+
+To load Turnstile on every form automatically, turn on **Auto Load CAPTCHA** at the top of the page and choose **Turnstile** as the **CAPTCHA Type**.
 
 ![Save Settings Button Integrate Cloudflare Turnstile](/images/security-spam/integrate-cloudflare-turnstile/8.-Save-Settings-button-scaled.webp)
 

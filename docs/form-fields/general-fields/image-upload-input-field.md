@@ -93,7 +93,7 @@ Hover over the field and click the **Pencil Icon** to open **Customize** on the 
 
 Click **Save** to keep your changes. Click the **Preview** (eye) icon at the top right to see the form preview.
 
-To show the form on the frontend, copy the form **Shortcode** from the top right and paste it into a page or post.
+To show the form on a page or post, click the **Embed in a page** (`</>`) icon in the top bar. Under **Use a Shortcode**, click **Copy**, then paste the shortcode into that page or post.
 
 ![Save and embed the form](/images/form-fields/general-fields/image-upload-input-field/Save-Form-06-6-scaled.webp)
 

@@ -64,7 +64,7 @@ The **User Registration** feed now appears in the list. Click the **Edit** icon 
 ## Embed the Form on the Frontend
 
 1. Open the form's **Editor** tab from the top bar.
-2. Click the **Copy** icon next to the form shortcode at the top right and **paste** the shortcode into your Page or Post.
+2. Click the **Embed in a page** (`</>`) icon in the top bar and click **Copy** under **Use a Shortcode**. Then **paste** the shortcode into your Page or Post.
 3. Click the **Eye** icon in the top bar to preview the form.
 4. Click **Save** in the top right corner to save all your changes.
 

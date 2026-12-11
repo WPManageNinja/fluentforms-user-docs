@@ -10,13 +10,15 @@ This guide shows you how to configure reCAPTCHA in Fluent Forms.
 
 ## Configuring reCAPTCHA Integration
 
-Click the **Global Settings** (gear) icon at the top right, expand **Security** in the left sidebar, click **CAPTCHA services**, and open the **reCAPTCHA** tab. Two options appear:
+Click the **Global Settings** (gear) icon at the top right, expand **Security & Privacy** in the left sidebar, and click **CAPTCHA services**. Each CAPTCHA service has its own card with an on/off switch.
+
+Turn on the switch on the **Google reCAPTCHA** card. The card shows a **Setup needed** badge and opens its settings. Under **reCAPTCHA Version**, two options appear:
 
 - **Version 2 (Visible reCAPTCHA):** Users check a box to show they are not a robot. It verifies the request with a challenge.
 
 - **Version 3 (Invisible reCAPTCHA):** It runs in the background and scores the user’s interaction to decide whether they are a bot. It verifies the request with a score.
 
-Select the **Version** of **reCAPTCHA** and enter the **Site Key** and **Secret Key** for that version. This guide uses V3 as an example.
+Select the **reCAPTCHA Version** and enter the **Site Key** and **Secret Key** for that version. This guide uses V3 as an example.
 
 ![Global Settings Security reCAPTCHA Settings](/images/security-spam/integrate-recaptcha/1.-Global-Settings-Security-reCAPTCHA-Settings-scaled.webp)
 
@@ -42,13 +44,17 @@ For additional settings, click **Go To Settings**.
 
 ## Connecting reCAPTCHA with Fluent Forms
 
-Go back and click the **Global Settings** (gear) icon at the top right, expand **Security** in the left sidebar, click **CAPTCHA services**, and open the **reCAPTCHA** tab.
+Go back to **Global Settings**, expand **Security & Privacy** in the left sidebar, and click **CAPTCHA services**. Make sure the switch on the **Google reCAPTCHA** card is on.
 
 Paste the keys you copied from the **Google reCAPTCHA Site** into the **Site Key** and **Secret Key** fields.
 
-Click **Save** to activate your **reCAPTCHA Integration**.
+Fluent Forms checks the keys with Google before it stores them. The **Save** button turns on once reCAPTCHA accepts the keys. If it stays off, check that the keys belong to the **reCAPTCHA Version** you selected.
 
-To load reCAPTCHA on every form automatically, turn on **Auto Load Captcha** and choose **Google reCAPTCHA** as the **Captcha Type**.
+Click **Save** at the top right to activate your **reCAPTCHA Integration**.
+
+To pause reCAPTCHA later, turn off the switch on its card. Fluent Forms keeps your saved keys, so you can turn it back on at any time.
+
+To load reCAPTCHA on every form automatically, turn on **Auto Load CAPTCHA** at the top of the page and choose **Google reCAPTCHA** as the **CAPTCHA Type**.
 
 ![Paste Keys Fluent Forms](/images/security-spam/integrate-recaptcha/5.-paste-keys-scaled.webp)
 

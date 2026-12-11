@@ -10,9 +10,9 @@ This guide shows you how to configure hCaptcha in Fluent Forms.
 
 ## Configuring hCaptcha Integration
 
-Click the **Global Settings** (gear) icon at the top right, expand **Security** in the left sidebar, click **CAPTCHA services**, and open the **hCaptcha** tab.
+Click the **Global Settings** (gear) icon at the top right, expand **Security & Privacy** in the left sidebar, and click **CAPTCHA services**. Each CAPTCHA service has its own card with an on/off switch.
 
-Fluent Forms asks for the **Site Key** and **Secret Key** of your **hCaptcha Account**. You can also use **Clear settings** to remove saved keys.
+Turn on the switch on the **hCaptcha** card. The card shows a **Setup needed** badge and opens its settings. Fluent Forms asks for the **Site Key** and **Secret Key** of your **hCaptcha Account**.
 
 ![hCaptcha Settings Page](/images/security-spam/integrate-hcaptcha/1.-hCAPTCHA-Settings-page-scaled.webp)
 
@@ -48,7 +48,7 @@ Your new site appears in the **Sites** list. Copy its **Site Key** from there.
 
 ## Connecting hCaptcha with Fluent Forms
 
-Go back and click the **Global Settings** (gear) icon at the top right, expand **Security** in the left sidebar, click **CAPTCHA services**, and open the **hCaptcha** tab.
+Go back to **Global Settings**, expand **Security & Privacy** in the left sidebar, and click **CAPTCHA services**. Make sure the switch on the **hCaptcha** card is on.
 
 Paste the keys you copied from **hCaptcha** into the **Site Key** and **Secret Key** fields.
 
@@ -58,9 +58,11 @@ After you provide the keys, an hCaptcha checkbox appears below them. Solve the c
 
 ![Verify Button Fluent Forms](/images/security-spam/integrate-hcaptcha/10.-Verify-button.webp)
 
-Click **Save** to activate your **hCaptcha Integration**.
+Click **Save** at the top right to activate your **hCaptcha Integration**.
 
-To load hCaptcha on every form automatically, turn on **Auto Load Captcha** and choose **hCaptcha** as the **Captcha Type**.
+To pause hCaptcha later, turn off the switch on its card. Fluent Forms keeps your saved keys, so you can turn it back on at any time.
+
+To load hCaptcha on every form automatically, turn on **Auto Load CAPTCHA** at the top of the page and choose **hCaptcha** as the **CAPTCHA Type**.
 
 ![Save Settings Button Integrate hCaptcha](/images/security-spam/integrate-hcaptcha/11.-Save-Settings-button-scaled.webp)
 

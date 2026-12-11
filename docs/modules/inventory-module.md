@@ -124,11 +124,11 @@ Click **Entries** in the top bar of the form. The page shows the inventory items
 
 Click **Save** to save your changes. Then add the form to a page in one of three ways.
 
-In the top bar, the **shortcode** (for example **[...34]**) and the **embed** (`</>`) icon sit next to each other. Click the **embed** icon to open the **Embed in a Page** window.
+Click the **Embed in a page** (`</>`) icon in the top bar to open the **Embed in a Page** window.
 
 ![Embed Form Icons](/images/modules/inventory-module/embed-form-icons-06.webp)
 
-The window gives you three options: **Select Existing Page**, **Create New Page**, and **Use a Shortcode**.
+The window gives you three ways to add the form: **Select Existing Page**, **Create New Page**, and **Use a Shortcode**. It also has a **Share a Landing Page** option that shows the form on its own page.
 
 ![Embed in a Page](/images/modules/inventory-module/embed-in-a-page-07.webp)
 
@@ -154,7 +154,7 @@ WordPress opens the new page in the editor with your form inside it. Click **Pub
 
 ### Use a Shortcode
 
-Click **Copy** next to the shortcode in the **Embed in a Page** window, or copy the shortcode from the top bar. Paste it into any page, post, or widget area.
+Click **Copy** next to the shortcode in the **Embed in a Page** window. Paste it into any page, post, or widget area.
 
 ## Preview of the Inventory Module Form
 

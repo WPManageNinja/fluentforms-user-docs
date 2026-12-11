@@ -41,7 +41,7 @@ To edit the reCAPTCHA field, hover over it and click the **Pencil Icon**. The **
 
 Click **Save** to save your changes. To preview the form, click the **Preview** (eye) icon in the top bar.
 
-To display the form on a page or post, click the **Copy** icon next to the **Shortcode** in the top bar and **paste** it into that page or post. You can also [embed the form directly in the Gutenberg layout](/embed-your-forms-directly-in-gutenberg-layout).
+To show the form on a page or post, click the **Embed in a page** (`</>`) icon in the top bar. Under **Use a Shortcode**, click **Copy**, then paste the shortcode into that page or post. You can also [embed the form directly in the Gutenberg layout](/embed-your-forms-directly-in-gutenberg-layout).
 
 ![Save reCAPTCHA Field](/images/security-spam/recaptcha-field/Save-Form-04-scaled.webp)
 

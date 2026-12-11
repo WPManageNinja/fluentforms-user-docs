@@ -23,12 +23,12 @@ Click **Activate** to activate the plugin.
 
 ## Integrating Akismet with Fluent Forms
 
-Click the **Global Settings** (gear) icon at the top right, expand **Security** in the left menu, and click **Built-in protections**.
+Click the **Global Settings** (gear) icon at the top right, expand **Security & Privacy** in the left menu, and click **Built-in protections**.
 
 - **Enable Akismet Integration:** Turn on the **Enable Akismet Integration** toggle to verify your form submissions with Akismet.
 
 - **Spam Validation:** After you turn on the toggle, select what happens when a submission is marked as spam. Choose **Mark as Spam**, **Make the Form Submission as Failed**, or **Mark as Spam and Skip Processing**.
 
-Click **Save**.
+Click **Save** at the top right.
 
 ![Global Settings Miscellaneous Enable Akismet](/images/security-spam/integrate-akismet/3.-Global-Settings-Miscellaneous-Enable-Akismet-scaled.webp)

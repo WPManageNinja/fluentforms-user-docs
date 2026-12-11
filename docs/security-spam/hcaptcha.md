@@ -42,7 +42,7 @@ After you add the hCaptcha field, hover over it and click the **Pencil Icon**. T
 
 Click **Save** to apply your changes.
 
-To display the form on a page or post, click the **Copy** icon next to the **Shortcode** in the top bar and **paste** it into that page or post.
+To show the form on a page or post, click the **Embed in a page** (`</>`) icon in the top bar. Under **Use a Shortcode**, click **Copy**, then paste the shortcode into that page or post.
 
 To preview the form, click the **Preview** (eye) icon in the top bar.
 
