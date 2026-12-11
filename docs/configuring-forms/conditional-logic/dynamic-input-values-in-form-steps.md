@@ -52,7 +52,7 @@ Where **names** is the **Name Attribute** of the Name Field.
 
 Click **Save** to save your changes. Click the **Preview** (eye) icon in the top bar to preview the form.
 
-To display the form on a page or post, **copy** the **Shortcode** from the shortcode chip in the top bar and **paste** it into that page or post.
+To show the form on a page or post, click the **Embed in a page** (`</>`) icon in the top bar. Under **Use a Shortcode**, click **Copy**, then paste the shortcode into that page or post.
 
 ![Save Dynamic Input Values In](/images/configuring-forms/conditional-logic/dynamic-input-values-in-form-steps/save-form-05-2-scaled-2.webp)
 

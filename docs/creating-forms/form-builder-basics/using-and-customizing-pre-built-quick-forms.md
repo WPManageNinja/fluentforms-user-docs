@@ -52,7 +52,7 @@ Click **Save** in the top right corner (or press **Cmd/Ctrl + S**) to save your 
 
 Click the **Preview** (eye) icon to preview your form.
 
-Then click the copy icon next to the form shortcode in the top bar to copy it.
+To copy the form shortcode, click the **Embed in a page** (`</>`) icon in the top bar and click **Copy** under **Use a Shortcode**.
 
 ![Save form](/images/creating-forms/form-builder-basics/using-and-customizing-pre-built-quick-forms/Save-form-button-scaled.webp)
 

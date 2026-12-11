@@ -107,7 +107,7 @@ When you turn on either email option, these fields appear:
 
 Click **Save** to keep your changes. Click the **Preview** (eye) icon at the top right to see the form preview.
 
-To show the form on a page or post, copy the **Shortcode** from the top right and paste it into that page or post.
+To show the form on a page or post, click the **Embed in a page** (`</>`) icon in the top bar. Under **Use a Shortcode**, click **Copy**, then paste the shortcode into that page or post.
 
 > [!Note]
 > **Save & Resume** also works on **multi-step forms**. See [Creating a Multi-Step Form in Fluent Forms](/creating-a-multi-step-form).

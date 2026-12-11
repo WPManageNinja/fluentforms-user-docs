@@ -42,7 +42,7 @@ Hover over a field to see these options:
 
 Click **Save** in the top right corner (or press **Cmd/Ctrl + S**) to save your changes.
 
-Click the **Preview** (eye) icon to preview your form. To display the form on the front end, click the copy icon next to the shortcode in the top bar.
+Click the **Preview** (eye) icon to preview your form. To display the form on the front end, click the **Embed in a page** (`</>`) icon in the top bar and click **Copy** under **Use a Shortcode**.
 
 ![Save conversational form](/images/creating-forms/conversational-forms/create-a-conversational-form/4.-Save-Form-button-scaled.webp)
 

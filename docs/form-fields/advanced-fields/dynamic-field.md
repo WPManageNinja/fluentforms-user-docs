@@ -146,7 +146,7 @@ Click the **Three-Dot** option on the right to add the default value.
 
 Click **Save** to keep your changes. Click the **Preview** (eye) icon at the top right to see the form preview.
 
-To show the form on a page or post, copy the **Shortcode** from the top right and paste it into that page or post.
+To show the form on a page or post, click the **Embed in a page** (`</>`) icon in the top bar. Under **Use a Shortcode**, click **Copy**, then paste the shortcode into that page or post.
 
 ![Save Dynamic Field in Fluent](/images/form-fields/advanced-fields/dynamic-field/Save-Form-12-scaled.webp)
 

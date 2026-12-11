@@ -23,7 +23,7 @@ For more details, see [How to Import and Export Fluent Forms](/import-and-export
 
 Open the imported form in the **Form Editor**. Click **Configuration** in the top bar, then open **Integrations & Add-ons**. Choose your email marketing platform, such as [Mailchimp](/integrate-mailchimp), Kit (formerly ConvertKit), FluentCRM, or others. Complete the integration with your account details.
 
-After you save, copy the **form shortcode** from the top bar of the editor.
+After you save, click the **Embed in a page** (`</>`) icon in the top bar of the editor and click **Copy** under **Use a Shortcode**.
 
 ![Inline opt-in preview](/images/creating-forms/specialized-form-types/inline-opt-in-form/02-1-scaled-2.webp)
 

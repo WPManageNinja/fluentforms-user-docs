@@ -58,6 +58,34 @@ The **Customize** tab has many options, from renaming a field to setting the max
 
 ![Field customization](/images/creating-forms/form-builder-basics/create-a-form/6.-Edit-Icon-or-Input-Customization-button-scaled.webp)
 
+### Form outline
+
+The **Form outline** shows every field in your form as a list, so you can find and manage fields in long forms. Click the **Form outline** (list) icon at the top right of the right panel, next to the **History** icon.
+
+* **Field list:** Each row shows the field label, its input name, and whether it is required. Containers show their columns and the fields inside them.
+* **Find a field:** Type in **Filter by label or name** to narrow the list.
+* **Go to a field:** Click a row to select that field in the **Editor**.
+* **Reorder:** Drag a row up or down to move the field.
+* **Collapse or expand:** Use the arrow next to a container to show or hide its fields.
+
+![Form outline](/images/creating-forms/form-builder-basics/create-a-form/form-outline.webp)
+
+### Delete several fields at once
+
+You can remove more than one field in a single step from the **Form outline**.
+
+* Click **Select** at the top of the **Form outline**. A checkbox appears next to each field.
+* Tick the fields you want to remove. A bar at the bottom of the **Editor** shows how many fields you selected.
+* Click **Delete** in that bar. To leave select mode without deleting, click **Done** or the **X** in the bar.
+
+![Select fields in the Form outline](/images/creating-forms/form-builder-basics/create-a-form/form-outline-select.webp)
+
+A **Delete fields?** window lists the fields you selected. If the form already has entries, it warns that the entry data for these fields will be lost. Click **Delete fields** to confirm.
+
+You can undo the delete until you save the form.
+
+![Delete fields confirmation](/images/creating-forms/form-builder-basics/create-a-form/form-outline-delete.webp)
+
 ### Form edit history
 
 Click the **History** (clock) icon at the top right of the right panel to open **Saved versions** and see recent changes to your form.
@@ -71,15 +99,14 @@ Click the **History** (clock) icon at the top right of the right panel to open *
 
 Click **Save** in the top right corner (or press **Cmd/Ctrl + S**) to save your changes. Click the **Preview** (eye) icon to preview your form.
 
-Then click the copy icon next to the form shortcode in the top bar to copy it.
+![Save, preview, and embed icons](/images/creating-forms/form-builder-basics/create-a-form/8.-Save-form-copy-shortcode-and-Preview-scaled.webp)
 
-![Save and shortcode](/images/creating-forms/form-builder-basics/create-a-form/8.-Save-form-copy-shortcode-and-Preview-scaled.webp)
-
-You can also click the **Embed in a page** (`</>`) icon in the top bar. The **Embed in a Page** window opens with these options:
+To add the form to your site, click the **Embed in a page** (`</>`) icon in the top bar. The **Embed in a Page** window opens with these options:
 
 * **Select Existing Page:** Add the form to a page you already have.
 * **Create New Page:** Create a new page with the form on it.
 * **Use a Shortcode:** Click **Copy** to copy the shortcode and paste it into any page, post, or widget area.
+* **Share a Landing Page:** Click **Turn on landing page** to share the form on its own distraction-free page. See [Dedicated Landing Page](/dedicated-landing-page).
 
 ![Embed in a Page window](/images/creating-forms/form-builder-basics/create-a-form/embed-in-a-page.webp)
 

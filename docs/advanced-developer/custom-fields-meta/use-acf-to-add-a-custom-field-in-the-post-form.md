@@ -120,7 +120,7 @@ To **Edit** or **Customize** the field, hover over it and click the **Pencil Ico
 
 1. Click **Save** to save your changes.
 2. Click the **Preview** (eye) icon at the top right to preview the form.
-3. **Copy** the **Shortcode** from the top right side.
+3. Click the **Embed in a page** (`</>`) icon in the top bar and click **Copy** under **Use a Shortcode** to copy the **Shortcode**.
 4. **Paste** it into the **Page/Post** where you want the form to appear.
 
 ![Save Button Use ACF to Add](/images/advanced-developer/custom-fields-meta/use-acf-to-add-a-custom-field-in-the-post-form/12.-Save-form-button-scaled.webp)

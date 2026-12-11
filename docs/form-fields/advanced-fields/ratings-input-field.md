@@ -103,7 +103,7 @@ Hover feedback is derived from the inactive color.
 
 Click **Save** to apply your changes.
 
-Copy the form **Shortcode** from the top right and paste it into a **Page** or **Post**. Click **Preview** to preview the form.
+To show the form on a page or post, click the **Embed in a page** (`</>`) icon in the top bar and click **Copy** under **Use a Shortcode**. Paste the shortcode into that page or post. Click the **Preview** (eye) icon to preview the form.
 
 ![Save and embed the form](/images/form-fields/advanced-fields/ratings-input-field/Save-Form-06-15-scaled.webp)
 

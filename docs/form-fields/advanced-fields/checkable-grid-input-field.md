@@ -102,7 +102,7 @@ Advanced settings let you adapt the field to specific use cases.
 
 Click **Save** to apply your changes.
 
-To show the form on a page or post, copy the **Shortcode** from the top-right corner and paste it into that page or post.
+To show the form on a page or post, click the **Embed in a page** (`</>`) icon in the top bar. Under **Use a Shortcode**, click **Copy**, then paste the shortcode into that page or post.
 
 To preview the form, click the **Preview** (eye) icon at the top right.
 

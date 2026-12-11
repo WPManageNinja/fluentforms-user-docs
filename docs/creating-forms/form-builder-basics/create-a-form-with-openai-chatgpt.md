@@ -76,7 +76,7 @@ You can also search for a field by name in the search box.
 
 ## Embed Form into Frontend
 
-Click the copy icon next to the **Shortcode** in the top bar, then paste the shortcode into the **Page** or **Post** where you want the form.
+Click the **Embed in a page** (`</>`) icon in the top bar and click **Copy** under **Use a Shortcode**. Then paste the shortcode into the **Page** or **Post** where you want the form.
 
 To preview the form, click the **Preview** (eye) icon.
 

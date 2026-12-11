@@ -81,7 +81,7 @@ Advanced settings let you adapt the field to specific use cases. The settings un
 
 Click **Save** to keep your changes. Click the **Preview** (eye) icon at the top right to see the form preview.
 
-To show the form on a page or post, copy the **Shortcode** from the top right and paste it into that page or post.
+To show the form on a page or post, click the **Embed in a page** (`</>`) icon in the top bar. Under **Use a Shortcode**, click **Copy**, then paste the shortcode into that page or post.
 
 ![Save Password Input Field](/images/form-fields/advanced-fields/password-input-field/Save-form-06-23-scaled.webp)
 

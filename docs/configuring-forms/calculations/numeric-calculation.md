@@ -61,7 +61,7 @@ The list also includes other fields that can feed a calculation:
 
 Click **Save** to save your changes. Click the **Preview** (eye) icon in the top bar to preview the form.
 
-To display the form on a page or post, **copy** the **Shortcode** from the top right and **paste** it into that page or post.
+To show the form on a page or post, click the **Embed in a page** (`</>`) icon in the top bar. Under **Use a Shortcode**, click **Copy**, then paste the shortcode into that page or post.
 
 ![Save Numeric Calculation](/images/configuring-forms/calculations/numeric-calculation/save-form-05-3-scaled.webp)
 

@@ -62,7 +62,7 @@ Once you complete the customization, follow these steps.
 
 1. Click **Save** to save all your changes.
 2. Click the **Preview** (eye) icon at the top right to see the form preview.
-3. Click the shortcode chip at the top right to copy the **Shortcode**. You can also click the **Embed** (`</>`) icon to open the **Embed in a Page** popup, where you can add the form to an existing page or create a new page.
+3. Click the **Embed in a page** (`</>`) icon in the top bar to open the **Embed in a Page** window. Click **Copy** under **Use a Shortcode** to copy the **Shortcode**. In the same window, you can also add the form to an existing page or create a new page.
 4. **Paste** the shortcode into the **page** or **post** where you want the form to appear.
 
 ![Save Pre-Fill Form Fields with](/images/advanced-developer/shortcodes/pre-fill-form-fields-with-fluentcrm-data/save-form-07-2-scaled.webp)

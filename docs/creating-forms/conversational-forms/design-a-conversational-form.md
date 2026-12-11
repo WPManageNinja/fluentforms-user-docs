@@ -92,7 +92,7 @@ The **Sharing & Meta** menu also has **Meta & Messages** and **Per Step Save**.
 
 Click **Save** in the top right corner to save your changes.
 
-Click the **Preview** (eye) icon to preview your form. To display the form on the front end, click the copy icon next to the shortcode in the top bar.
+Click the **Preview** (eye) icon to preview your form. To display the form on the front end, click the **Embed in a page** (`</>`) icon in the top bar and click **Copy** under **Use a Shortcode**.
 
 ![Save and shortcode](/images/creating-forms/conversational-forms/design-a-conversational-form/5.-Save-form-button-scaled.webp)
 

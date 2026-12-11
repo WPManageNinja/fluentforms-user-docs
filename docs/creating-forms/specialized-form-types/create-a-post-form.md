@@ -138,7 +138,7 @@ Click **Save** to save your changes.
 
 To preview the form, click the **Preview** (eye) icon.
 
-To display the form on your site, click the copy icon next to the **Shortcode** in the top bar. You can also click the **Embed in a page** icon (`</>`) to add the form to an existing page or a new page.
+To display the form on your site, click the **Embed in a page** (`</>`) icon in the top bar. Click **Copy** under **Use a Shortcode** to copy the **Shortcode**, or add the form to an existing page or a new page.
 
 ![Save post form](/images/creating-forms/specialized-form-types/create-a-post-form/14.-Save-Form-scaled.webp)
 

@@ -83,7 +83,7 @@ To customize a field inside a column, hover over it and click the **Pencil Icon*
 
 Click **Save** to keep your changes. Click the **Preview** (eye) icon at the top right to see the form preview.
 
-To show the form on a page or post, copy the **Shortcode** from the top right and paste it into that page or post.
+To show the form on a page or post, click the **Embed in a page** (`</>`) icon in the top bar. Under **Use a Shortcode**, click **Copy**, then paste the shortcode into that page or post.
 
 ![Save Repeat Container Field](/images/form-fields/container-fields/add-repeat-container-field/save-form-7-scaled.webp)
 

@@ -102,7 +102,7 @@ Hover over the field and click the **Pencil Icon** to customize it.
 
 Click **Save** to save your changes. Click the **Preview** (eye) icon to preview the form.
 
-To display the form on a page or post, click the copy icon next to the **Shortcode** in the top bar and paste it there.
+To show the form on a page or post, click the **Embed in a page** (`</>`) icon in the top bar. Under **Use a Shortcode**, click **Copy**, then paste the shortcode into that page or post.
 
 ![Save multi-step form](/images/creating-forms/specialized-form-types/creating-a-multi-step-form/Save-Form-05-8-scaled.webp)
 
