@@ -53,6 +53,7 @@ Inputs for richer forms: quizzes, bookings, agreements, dynamic data, and more. 
 - [Save Progress Button](/save-progress-button) (Pro) — let users save and resume later.
 - [Section Break](/section-break) — divide a form into clear sections.
 - [Shortcode](/shortcode-input-field) (Pro) — render a shortcode inside the form.
+- [Signature](/signature-field) (Signature Add-on) — let users sign the form.
 - [Terms & Conditions](/terms-conditions-field) — require agreement before submitting.
 - [Ranking](/ranking-field) (Pro) — let users rank options in order.
 - [Form Step](/creating-a-multi-step-form) (Pro) — split a long form into steps.

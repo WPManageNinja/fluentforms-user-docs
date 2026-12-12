@@ -280,6 +280,10 @@
             "link": "/shortcode-input-field"
           },
           {
+            "text": "Signature",
+            "link": "/signature-field"
+          },
+          {
             "text": "Terms & Conditions",
             "link": "/terms-conditions-field"
           }
