@@ -195,6 +195,9 @@ When a visitor selects a wallet, the form shows the message **Another step will 
 
 ![Preview Integrate Stripe Gpay Pay](/images/payments/payment-gateways/integrate-stripe/gpay-form.png)
 
+> [!Note]
+> If Stripe only authorizes a payment and waits for you to capture it, the transaction shows an **Action Required** note with a link to capture it on stripe.com. Fluent Forms runs the success actions, such as emails and integrations, only after you capture the payment.
+
 ## Form Specific Stripe Settings
 
 You can customize the **Stripe Settings** for a specific form.

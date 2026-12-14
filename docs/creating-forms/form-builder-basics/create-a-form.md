@@ -48,6 +48,8 @@ The **Pencil Icon** opens the **Rename Form** window. Type the new title and cli
 
 Add the fields you need. Click a **Field** button, or **drag and drop** it into the **Editor**. To learn more about adding fields, see the [Form Fields overview](/form-fields-overview).
 
+After you change the form, the **Undo** and **Redo** arrows appear at the top of the right panel. Use them, or press **Cmd/Ctrl + Z** and **Shift + Cmd/Ctrl + Z**, to step back and forward through your changes.
+
 ![Drag drop fields](/images/creating-forms/form-builder-basics/create-a-form/5.-Drag-Drop-feature.gif)
 
 ### Customizing Form

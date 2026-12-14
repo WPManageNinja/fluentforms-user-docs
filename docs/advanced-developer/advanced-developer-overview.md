@@ -33,6 +33,7 @@ Stay in control. Monitor activity, track conversions, and find anything fast.
 - [API Logs](/api-logs) — review outgoing API requests and responses.
 - [Activity Logs](/activity-logs) — see a record of actions on your forms.
 - [Event Tracking (GA4)](/event-tracking-with-google-analytics-ga4-via-google-tag-manager) — track form events in Google Analytics 4.
+- [Form Submitted Event](/form-submitted-event-for-conversion-tracking) — count real submissions as conversions with a browser event.
 - [Global Search](/global-search) — find forms, settings, and help articles from one place.
 - [Phone Geo-Location (Pro)](/phone-field-geo-location-provider) — detect a user's country in phone fields with a geo-location provider.
 

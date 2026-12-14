@@ -68,7 +68,7 @@ Use this option when you offer one recurring plan. Configure these settings:
 - **Billing Interval:** Choose **Daily**, **Weekly**, **Monthly**, or **Yearly**.
 - **Enable User Input Amount:** Let users enter their own amount. Set a **Minimum Amount** and a **Default Amount**, and add a **User Input Amount label** for the amount field.
 - **Has Signup Fee?:** Charge a one-time signup fee when the user subscribes.
-- **Has Trial Days? (in days):** Offer a free trial before billing starts.
+- **Has Trial Days? (in days):** Offer a free trial before billing starts. If a plan has both a signup fee and trial days, the trial comes first and Fluent Forms does not charge the signup fee at checkout.
 - **Has End Date?:** Turn this on and pick a **Subscription End Date**. Fluent Forms calculates the billing times from that date.
 - **Total Billing times:** Set how many times to bill the customer. Leave blank or enter **0** for unlimited billing.
 

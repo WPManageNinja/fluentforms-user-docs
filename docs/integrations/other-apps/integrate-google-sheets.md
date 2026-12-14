@@ -125,6 +125,8 @@ Enter a label for each field and use the **Shortcode** button to map its value.
 
 Click the **Plus Icon** to add fields, and the **Minus Icon** to delete a field.
 
+To send every field, click **Map all form fields**. Fluent Forms adds a row for each field in your form, so you do not have to map them one by one. Map at least one field. A feed with no mapped fields cannot add rows to your sheet.
+
 ### D. Conditional Logics
 
 Run the Google Sheets integration only when your submission values match the conditions you set. See the [Conditional Logic guide](/set-up-forms-with-conditional-logic).

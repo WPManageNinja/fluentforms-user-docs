@@ -75,6 +75,8 @@ Logged-out visitors see nothing. To show them a message, wrap it in the shortcod
 
 Click **Save**, then preview the WordPress page to see the result.
 
+If a customer paid as a guest with the same email address as their account, the page shows an **Add my past orders** button. Clicking it emails a secure link to that address. When the customer opens the link while signed in, Fluent Forms adds those guest orders to their account. Fluent Forms links guest orders only after this email confirmation. If the customer clicks the button again within a minute, the page asks them to check their inbox first.
+
 ![Payment History Shortcode](/images/payments/getting-started-with-payments/configure-payment-settings/4.-Payment-History-shortcode-scaled.webp)
 
 The preview below shows the **Payment History Page**. It has these sections:
