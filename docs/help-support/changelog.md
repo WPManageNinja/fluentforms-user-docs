@@ -9,6 +9,79 @@ Stay updated with the latest improvements, new features, bug fixes, and performa
 
 <ChangelogFilter />
 
+## Fluent Forms v7.0.0
+
+_Released on December 11, 2026_
+
+::: code-group
+
+```markdown [✨ Newly Added]
+• Added a completely redesigned, faster admin with dark mode and in-place embed and integration setup
+• Added a form outline, quick-add fields, and bulk field deletion
+• Added CAPTCHA toggles and developer hooks
+```
+
+```markdown [⚡ Improvements]
+• Improved translations and made Fluent Forms wording consistent
+```
+
+```markdown [🐞 Bug fixes]
+• Fixed field ordering
+• Fixed inactive form status
+• Fixed concurrent entry limits
+• Fixed payment export decimals
+• Fixed doubled textarea line breaks in entries and emails
+• Fixed integration feeds saving and styling with older Pro versions
+```
+
+```markdown [🔒 Security]
+• Strengthened Stripe checkout validation and protected payment secrets
+• Improved security across form settings, submissions, coupons, uploads, and imports
+```
+
+:::
+
+## Fluent Forms v6.2.18
+
+_Released on December 2, 2026_
+
+::: code-group
+
+```markdown [✨ Newly Added]
+• Added a fluentform_form_submitted DOM event for conversion tracking
+• Added FluentHub MCP access for Fluent Forms managers, limited to the tools they may use
+• Added a FluentHub connection card to the MCP settings screen
+```
+
+```markdown [⚡ Improvements]
+• Improved MCP connection names so one AI app can connect to several sites
+• Improved Install FluentHub to say why an automatic install failed
+```
+
+```markdown [🐞 Bug fixes]
+• Fixed a subscription plan with both a trial and a signup fee charging the fee. The trial now wins, as in the editor
+• Fixed Stripe manual-capture payments running success actions before capture
+• Fixed site-cloning tools failing on the dashboard stats cache
+• Fixed bulk resend using the first entry's page for each entry
+• Fixed AI-generated fields missing default settings
+```
+
+```markdown [🔒 Security]
+• Improved migrator security so entries import only into the migrated form, for users with entry access
+• Improved entry security when changing an entry's user
+• Improved {embed_post.*} SmartCode security for revisions, internal post types, and password-protected pages
+• Improved entry navigation security
+• Improved form block security
+• Improved receipt-link security
+• Improved payment and subscription security
+• Improved SmartCode security in confirmation messages, links, and attributes
+• Improved {user.*}, {embed_post.*}, and {cookie.*} SmartCode security
+• Improved security of submitted values in shortcodes, redirects, and email recipients
+• Improved entry-view security for rich text submissions
+```
+
+:::
+
 ## Fluent Forms Pro v6.2.18
 
 _Released on December 2, 2026_
