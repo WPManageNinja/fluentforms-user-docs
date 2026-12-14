@@ -37,6 +37,7 @@ Click **Install**. WordPress installs and activates the plugin in the background
 
 - If FluentHub is installed but not active, the notice shows an **Open Plugins page** button instead. Activate **FluentHub** there and reload the page.
 - If your user cannot install plugins, the notice shows a **Get FluentHub** link to download it.
+- If the automatic install fails, the notice now tells you why. Fix that problem and click **Install** again, or install FluentHub manually as shown below.
 
 > [!Note]
 > To install it yourself, download FluentHub from [https://static.wpmanageninja.com/fluent-toolkit.zip](https://static.wpmanageninja.com/fluent-toolkit.zip). Upload the ZIP via **Plugins → Add New → Upload Plugin** and activate it. Then return to this page to see the endpoint fields.
@@ -51,6 +52,8 @@ When the toggle is on, the page shows these details:
 | **Endpoint URL** | The address your AI client connects to, usually `https://your-site.com/wp-json/fluentform/mcp`. Click **Copy** to grab it in one click. |
 
 If the tool count shows `0`, the toggle in Step 1 is probably off, or FluentHub is not active.
+
+The MCP settings screen also shows a **FluentHub** connection card. Use it to connect your site through FluentHub.
 
 > [!Note]
 > The MCP tools are also registered with the **WordPress Abilities REST API**. Any client that reads abilities from WordPress can discover and run them, and every request still runs with the permissions of the authenticated WordPress user.
@@ -83,6 +86,8 @@ Back on **MCP for AI Agents**, scroll to the connection fields. Fluent Forms enc
 4. Click **Copy snippet**.
 
 ![MCP settings page with the username and application password filled in and an arrow pointing at the Copy snippet button](/images/modules/mcp-for-ai-agents/connect-client-copy-snippet.png)
+
+Each connection has its own name, so you can connect one AI app to several sites and tell them apart.
 
 The browser base64-encodes the Basic auth header for you. You do not encode anything manually, and your password never leaves the page.
 
@@ -252,6 +257,7 @@ Application passwords are scoped to a single connection, so revoking one only di
 - **Revoke an MCP connection:** Go to **Users → Profile → Application Passwords**, find the row by name, and click **Revoke**.
 - **Disable MCP entirely:** Turn off the **Enable MCP Server** toggle on the settings page. The endpoint stops responding to MCP requests immediately.
 - **Rotate credentials:** Revoke the old password and generate a new one. Re-copy the snippet from the settings page and paste it into your AI client.
+- **Manager access:** [Fluent Forms managers](/setting-up-managers-access-control) can use MCP too. They get only the tools their permissions allow, and only for their assigned forms.
 - **Writes stay under review:** Every tool tagged **Write** runs a preview-then-confirm step, so an agent cannot change a form or an entry without your confirmation.
 
 > [!Tip]
