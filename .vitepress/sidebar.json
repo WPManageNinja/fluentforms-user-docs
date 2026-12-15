@@ -1090,6 +1090,10 @@
             "link": "/event-tracking-with-google-analytics-ga4-via-google-tag-manager"
           },
           {
+            "text": "Form Submitted Event",
+            "link": "/form-submitted-event-for-conversion-tracking"
+          },
+          {
             "text": "Global Search",
             "link": "/global-search"
           },
