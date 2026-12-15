@@ -414,6 +414,10 @@
             "link": "/unique-field-validation"
           },
           {
+            "text": "Advanced Form Validation",
+            "link": "/advanced-form-validation"
+          },
+          {
             "text": "Step Scroll Offset",
             "link": "/set-scroll-offset-of-form-steps"
           }
@@ -442,6 +446,10 @@
       {
         "text": "Official Form Styler",
         "link": "/official-form-styler"
+      },
+      {
+        "text": "Default Style Template",
+        "link": "/default-form-style-template"
       },
       {
         "text": "Layout Settings",
@@ -984,6 +992,10 @@
       {
         "text": "Akismet",
         "link": "/integrate-akismet"
+      },
+      {
+        "text": "CleanTalk",
+        "link": "/cleantalk-spam-protection"
       }
     ]
   },

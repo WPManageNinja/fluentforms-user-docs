@@ -6,7 +6,7 @@ description: "Fluent Forms lets you style your forms using custom CSS and JavaSc
 
 Fluent Forms lets you style your forms with custom CSS and JavaScript. You can adjust buttons, fonts, input fields, and more. If you prefer a no-code approach, use the visual [Form Styler](/official-form-styler) instead.
 
-This guide shows you how to apply custom CSS and JavaScript to your forms. You can also use the `{form_id}` placeholder when you save CSS as part of a Default Style Template in **Global Settings**.
+This guide shows you how to apply custom CSS and JavaScript to your forms. You can also use the `{form_id}` placeholder when you save CSS as part of a [Default Style Template](/default-form-style-template) in **Global Settings**.
 
 <div class="youtube-embed">
   <iframe src="https://www.youtube.com/embed/KlstfZbyVuw" title="YouTube video player" frameborder="0" allow="accelerated-sensors; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

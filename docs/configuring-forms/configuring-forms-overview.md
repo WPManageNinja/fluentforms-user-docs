@@ -27,6 +27,7 @@ Show the right fields, pre-fill values, and validate input based on context.
 - [Default Value from URL](/set-default-form-value-from-url-parameters) — populate fields from URL parameters.
 - [Dynamic Values in Steps](/dynamic-input-values-in-form-steps) — carry values across multi-step forms.
 - [Unique Field Validation](/unique-field-validation) — prevent duplicate entries in a field.
+- [Advanced Form Validation (Pro)](/advanced-form-validation) — accept or reject submissions based on your own rules.
 - [Step Scroll Offset](/set-scroll-offset-of-form-steps) — fine-tune scrolling between form steps.
 
 ## Calculations
