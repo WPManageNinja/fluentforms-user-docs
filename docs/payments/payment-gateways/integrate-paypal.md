@@ -112,6 +112,40 @@ To change your notification URL later, click **Edit Settings**. To disable PayPa
 
 ![Edit Settings Or Turn Off Button Integrate PayPal](/images/payments/payment-gateways/integrate-paypal/8.-Edit-Settings-or-Turn-Off-button.webp)
 
+## Subscription Trials and Held Payments
+
+Fluent Forms checks PayPal's notifications against the order before it marks a payment as paid. This protects you from payments that do not match what the visitor ordered.
+
+### Subscription Trials
+
+If a plan in your [Subscription](/add-subscription-field-in-payment-forms) field has **Has Trial Days?** turned on, the subscription shows the **trialling** status while the trial runs. What happens to the entry depends on what is due at signup:
+
+- **Nothing is due:** Fluent Forms marks the entry as **paid** as soon as PayPal activates the subscription.
+- **Something is due:** If the order also includes an amount due at signup, such as another product in the form, PayPal charges it with the trial. The entry stays **pending** until PayPal confirms that payment. The visitor sees a message that Fluent Forms is waiting for PayPal, and the entry log shows **PayPal Subscription Awaiting First Payment**.
+
+A plan without trial days stays **pending** until PayPal confirms the first payment. Fluent Forms does not end a running trial when PayPal sends the same activation notification again.
+
+### What Fluent Forms Checks
+
+With **Checkout API (Recommended)**, Fluent Forms compares the amount and the currency in each PayPal payment with the order. If they do not match, the entry log shows **PayPal Amount Mismatch**, **PayPal Subscription Amount Mismatch**, or **PayPal Subscription Currency Mismatch**.
+
+With **Standard (Legacy)**, Fluent Forms also checks these things:
+
+- The receiver email in PayPal's notification must match the **PayPal Email** in your settings. If it does not, Fluent Forms rejects the payment and logs **PayPal Receiver Mismatch**.
+- A subscription signup must match the plan price, currency, and trial length. If it does not, the log shows **PayPal Subscription Signup Mismatch**.
+- The billing interval and the number of billing times must match the checkout. If they do not, the log shows **PayPal Subscription Schedule Mismatch**.
+- The payment reference must be present and must not belong to another entry. If it does not match, the log shows **PayPal payment requires review**.
+
+### Held Payments
+
+When one of these checks fails, Fluent Forms holds the payment. The entry shows the **requires_review** payment status under **Payment Details**. The **Submission Logs** explain the reason, and the log message ends with **Held for review**.
+
+![Held PayPal Payment](/images/payments/payment-gateways/integrate-paypal/paypal-held-payment.webp)
+
+A held payment stays on hold. A later PayPal notification does not turn it into a paid order. When the visitor returns to your site, they may see **We could not confirm your payment. Please contact the site owner.**
+
+To release a held payment, check the transaction in your PayPal account first. If it is correct, open the entry and click the **Edit** (pencil) icon in **Payment Details** to change the status. See [Managing Entries](/managing-entries).
+
 ## Integrate PayPal in Forms
 
 You can add **PayPal** to any existing **payment form**, which is a form with [Payment Item](/add-payment-item-field-in-payment-forms) and [Payment Method](/add-payment-method-field-in-payment-forms) fields.

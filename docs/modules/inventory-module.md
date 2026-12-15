@@ -116,9 +116,20 @@ Select **Global** to share one stock across multiple forms. Global inventory ite
 
 ### View Inventory Item
 
-Click **Entries** in the top bar of the form. The page shows the inventory items in **Stock** and their **Total Numbers**.
+Open your form and click **More** in the top bar. Under **This Form**, select **Inventory**.
 
-![View Inventory Fluent Forms](/images/modules/inventory-module/view-inventory--scaled.webp)
+The **Inventory** screen shows one section for each field that uses inventory, such as **T-Shirt** or **Ticket Type**. Click a section to open it. Each table lists the items of that field with these columns:
+
+- **Name:** The name of the item.
+- **Total:** The stock you set.
+- **Remaining:** The stock still available.
+- **Status:** **In Stock** or **Out of Stock**.
+
+Click **Manage global inventory** at the top right to open the [Global Inventory Manager](/global-inventory-manager).
+
+![Form Inventory Screen](/images/modules/inventory-module/form-inventory-screen.webp)
+
+The screen appears only when the form uses inventory. If it shows **No inventory yet**, turn on simple inventory for a field to track its stock here.
 
 ## Embed the Form into Frontend
 

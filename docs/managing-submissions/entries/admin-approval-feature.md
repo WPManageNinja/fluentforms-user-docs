@@ -13,11 +13,14 @@ This article shows you how to set up the admin approval feature in Fluent Forms.
 
 ## Enabling the Admin Approval Module
 
-Go to **Integrations** in the Fluent Forms Navbar and search for **Admin Approval** in the search bar.
+Click the **Global Settings** (gear) icon at the top right and click **Admin Approval** in the left sidebar. Turn on the **Enable Admin Approval** toggle. Until you turn it on, the page shows **Turn it on to change its settings.** and you cannot change the approval options.
 
-Turn on the toggle to activate the approval functionality.
+You can also turn the module on from **Integrations** in the Fluent Forms navbar. Search for **Admin Approval** and turn on the toggle.
 
 ![Admin Approval](/images/managing-submissions/entries/admin-approval-feature/admin-approval-01.webp)
+
+> [!Note]
+> If you are a manager and Admin Approval is off, the form settings tell you to ask an administrator to turn it on.
 
 ## Configuring Global Settings
 
@@ -48,6 +51,9 @@ To enable Admin Approval for a form, follow these steps:
 2. Expand **Security & Validation** in the left menu and click **Admin Approval**.
 3. Turn on the **Enable Admin approval before Form Data Processing** toggle for that form.
 4. Customize the **Approval Pending Message**. You can use shortcodes for dynamic content.
+
+> [!Note]
+> If Admin Approval is still off for the site, an administrator who turns on this toggle also turns it on for the whole site.
 
 ![Admin Approval Feature step](/images/managing-submissions/entries/admin-approval-feature/03.webp)
 

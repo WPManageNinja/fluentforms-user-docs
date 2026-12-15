@@ -48,12 +48,12 @@ When the toggle is on, the page shows these details:
 
 | Field | What it shows |
 | --- | --- |
-| **Available Tools** | The full list of tool names with the number of tools in brackets, for example **Available Tools (20)**. Each tool is tagged **Read** or **Write** so you can see what an agent can change. Tools that need Fluent Forms Pro carry a **Pro** tag. Use the **Search tools** box to filter the list. |
+| **Available Tools** | The full list of tool names with the number of tools in brackets, for example **Available Tools (20)**. The tools are grouped by area: **Discovery**, **Forms**, **Entries**, **Reports**, **Integrations**, **Design**, and **Notifications**. Each tool is tagged **Read** or **Write** so you can see what an agent can change. Tools that need Fluent Forms Pro carry a **Pro** tag. Use the **Search tools** box to filter the list. |
 | **Endpoint URL** | The address your AI client connects to, usually `https://your-site.com/wp-json/fluentform/mcp`. Click **Copy** to grab it in one click. |
 
 If the tool count shows `0`, the toggle in Step 1 is probably off, or FluentHub is not active.
 
-The MCP settings screen also shows a **FluentHub** connection card. Use it to connect your site through FluentHub.
+If FluentHub is active, the page can also show a **FluentHub** connection card. Use it to connect your AI app through FluentHub. Only a site administrator can turn the FluentHub MCP server on. If it cannot be turned on, the card tells you why.
 
 > [!Note]
 > The MCP tools are also registered with the **WordPress Abilities REST API**. Any client that reads abilities from WordPress can discover and run them, and every request still runs with the permissions of the authenticated WordPress user.
@@ -87,7 +87,7 @@ Back on **MCP for AI Agents**, scroll to the connection fields. Fluent Forms enc
 
 ![MCP settings page with the username and application password filled in and an arrow pointing at the Copy snippet button](/images/modules/mcp-for-ai-agents/connect-client-copy-snippet.png)
 
-Each connection has its own name, so you can connect one AI app to several sites and tell them apart.
+Fluent Forms names each connection after your site's address, for example `ff-crm-local` for `crm.local`. Because every site gets its own name, you can connect one AI app to several sites and tell them apart.
 
 The browser base64-encodes the Basic auth header for you. You do not encode anything manually, and your password never leaves the page.
 
@@ -125,17 +125,17 @@ This is the full Claude Code flow as a worked example. The other clients follow 
 ```
 claude mcp add \
   --transport http \
-  fluentform https://your-site.com/wp-json/fluentform/mcp \
+  ff-your-site https://your-site.com/wp-json/fluentform/mcp \
   --header "Authorization: Basic <encoded-credentials>"
 ```
 
 **2. Run it in your terminal.** Paste the snippet into the terminal where Claude Code is installed and press Enter.
 
-**3. Check the confirmation.** Claude Code confirms that the `fluentform` MCP server was added to your local config, pointed at your endpoint with the Basic auth header:
+**3. Check the confirmation.** Claude Code confirms that the `ff-your-site` MCP server was added to your local config, pointed at your endpoint with the Basic auth header:
 
 ![Claude Code terminal confirming the fluentform MCP server was added to the local config](/images/modules/mcp-for-ai-agents/claude-code-terminal-confirm.png)
 
-To verify the connection at any time, run `claude mcp list` or `claude mcp get fluentform`.
+To verify the connection at any time, run `claude mcp list` or `claude mcp get ff-your-site`. Use the connection name from your snippet.
 
 ### Connecting Claude Desktop
 
@@ -257,7 +257,7 @@ Application passwords are scoped to a single connection, so revoking one only di
 - **Revoke an MCP connection:** Go to **Users → Profile → Application Passwords**, find the row by name, and click **Revoke**.
 - **Disable MCP entirely:** Turn off the **Enable MCP Server** toggle on the settings page. The endpoint stops responding to MCP requests immediately.
 - **Rotate credentials:** Revoke the old password and generate a new one. Re-copy the snippet from the settings page and paste it into your AI client.
-- **Manager access:** [Fluent Forms managers](/setting-up-managers-access-control) can use MCP too. They get only the tools their permissions allow, and only for their assigned forms.
+- **Manager access:** [Fluent Forms managers](/setting-up-managers-access-control) can connect through FluentHub if they have at least one Fluent Forms permission, such as forms manager, entries viewer, or view payments. They see only the tools their permissions allow, and only for their assigned forms.
 - **Writes stay under review:** Every tool tagged **Write** runs a preview-then-confirm step, so an agent cannot change a form or an entry without your confirmation.
 
 > [!Tip]
