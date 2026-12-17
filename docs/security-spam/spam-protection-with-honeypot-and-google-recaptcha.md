@@ -63,7 +63,7 @@ The **Built-in protections** page has more toggles:
 - **Token Based Spam Protection:** Adds a token check to form submissions.
 - **No-Conflict Mode:** Prevents conflicts caused by scripts from other plugins.
 - **Akismet:** See [Integrate Akismet](/integrate-akismet).
-- **CleanTalk:** **Enable CleanTalk Integration** requires the Anti-Spam by CleanTalk plugin. You can also connect CleanTalk without the plugin. Go to **Security & Privacy** > **CAPTCHA services**, turn on the switch on the **CleanTalk** card, and enter your **Access Key**. Choose what happens to spam under **Spam Validation**, then click **Save**.
+- **CleanTalk:** **Enable CleanTalk Integration** requires the Anti-Spam by CleanTalk plugin. You can also connect CleanTalk without the plugin. Go to **Security & Privacy** > **CAPTCHA services**, turn on the switch on the **CleanTalk** card, and enter your **Access Key**. Choose what happens to spam under **Spam Validation**, then click **Save**. See [CleanTalk Spam Protection](/cleantalk-spam-protection).
 
 ## Spam protection in a specific Form
 
