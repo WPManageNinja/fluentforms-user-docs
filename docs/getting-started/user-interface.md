@@ -150,9 +150,8 @@ After you enable the payment feature, you can set up your payment methods.
 **Global Settings** holds your site-wide settings. Click the gear icon in the top bar to open it. A menu on the left groups the settings:
 
 * **General:** Set the default **Layout**, **Email Summaries**, **Integration Failure** alerts, **Validation Messages**, **Default Style Template**, and **Date & Time Format**.
-* **Data & Privacy:** Manage how Fluent Forms handles your data.
 * **Payment Settings:** Configure your payment gateways.
-* **Security:** Set up spam protection such as reCAPTCHA, hCaptcha, and Turnstile.
+* **Security & Privacy:** Set up spam protection such as reCAPTCHA, hCaptcha, and Turnstile, and manage how Fluent Forms handles your data.
 * **Permissions:** Control who can manage forms and entries.
 * **Double Opt-in Settings:** Configure email confirmation for subscribers.
 * **Admin Approval:** Review and approve submissions before they go through.
