@@ -76,7 +76,12 @@ Conditions inside a group are joined with AND. Click **Add OR Group** to add ano
 
 **Search:** Click the **Search** icon and type in the **Search Entry** box to find entries.
 
-**Columns:** Click the **Columns** icon to choose which columns to display.
+**Columns:** Click the **Columns** icon to choose which columns to display. On a form's **Entries** page, the same panel also lets you arrange the table:
+
+- **Pin column:** Select a column from the dropdown to keep it in place while you scroll the table sideways. Select **None** to unpin it.
+- **Reorder columns:** Drag a form field by its handle to move it up or down in the list.
+
+![pin and reorder entry columns](/images/managing-submissions/entries/managing-entries/entries-pin-column.webp)
 
 **Date Range:** Select a specific date or date range at the top of the page to filter your entries.
 

@@ -17,6 +17,10 @@ To install the connector, go to **Integrations** in the Fluent Forms top menu an
 
 ![Install the Multilingual Forms for Fluent Forms (WPML) add-on from the Integrations page](/images/advanced-developer/localization/translate-forms-with-wpml/install-wpml-connector.webp)
 
+If WPML is active but the connector is not, Fluent Forms shows a notice on its screens. Click **Install** to add the connector. If it is already installed, click **Activate** instead. Click **Dismiss** to hide the notice.
+
+![wpml add-on notice with the activate button](/images/advanced-developer/localization/translate-forms-with-wpml/wpml-addon-notice.webp)
+
 Once everything is ready, you are just a few clicks away from a multilingual form experience.
 
 ## Add Languages in WPML

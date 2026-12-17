@@ -9,6 +9,47 @@ Stay updated with the latest improvements, new features, bug fixes, and performa
 
 <ChangelogFilter />
 
+## Fluent Forms v7.0.1
+
+_Released on December 15, 2026_
+
+::: code-group
+
+```markdown [✨ Newly Added]
+• Adds a notice to install the WPML add-on when WPML is active
+• Adds pinning a form action beside the title in the forms list
+```
+
+```markdown [⚡ Improvements]
+• Improves the Entries list with column pinning, column reordering and a warning when entries are deleted on submission
+```
+
+```markdown [🐞 Bug fixes]
+• Fixes the saved entry column order and hidden columns not applying after the 7.0 update
+• Fixes hidden list columns coming back after every plugin update
+• Fixes the form editor collapsing inside FluentHub Unified UI
+• Fixes dynamic tag rules missing from integration feeds
+• Fixes the Email Body Code/Text tab collapsing to a narrow box
+```
+
+:::
+
+## Fluent Forms Pro v7.0.1
+
+_Released on December 15, 2026_
+
+::: code-group
+
+```markdown [✨ Newly Added]
+• Adds Partial Entries to the form navigation
+```
+
+```markdown [🐞 Bug fixes]
+• Fixes the form's Double Opt-in setting missing when the global settings were never saved
+```
+
+:::
+
 ## Fluent Forms v7.0.0
 
 _Released on December 11, 2026_

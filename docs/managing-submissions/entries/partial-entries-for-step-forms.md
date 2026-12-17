@@ -32,9 +32,9 @@ Turn on **Resume Step from last form session** so users can continue from their 
 
 ### View Partial Entries
 
-When a form saves partial entries, a **More** menu appears in the form's top bar. Open your form, click **More**, and select **Partial Entries** under **This Form**.
+When a form saves partial entries, a **Partial Entries** tab appears in the form's top bar. Open your form and click **Partial Entries**.
 
-![Open Partial Entries From the More Menu](/images/managing-submissions/entries/partial-entries-for-step-forms/partial-entries-more-menu.webp)
+![partial entries tab in the form top bar](/images/managing-submissions/entries/partial-entries-for-step-forms/partial-entries-tab.webp)
 
 The **Partial Entries** screen lists every unfinished submission for the form. It shows these columns:
 

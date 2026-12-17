@@ -53,15 +53,32 @@ Each form row ends with quick actions, so you can manage the form from the dashb
 * **Entries (document icon):** Shows all submissions made through that form.
 * **Preview (eye icon):** Appears next to the title when you hover over a form. It shows how the form looks on the front end.
 * **More actions (three dots):** Opens a menu with these options:
+  * **Preview:** Shows how the form looks on the front end.
   * **Appearance:** Opens the design settings of the form.
   * **Embed:** Shows how to add the form to your site.
+  * **Integrations:** Opens the form's integration settings.
   * **Duplicate:** Creates a copy of the form with the same structure and settings.
   * **Export form:** Exports the form for backup or use on another site.
   * **Find usage:** Helps you locate where the form is used on your site.
+  * **Configuration:** Opens the form's configuration settings.
+  * **Entries:** Shows the form's submissions.
   * **Convert to conversational form:** Turns the form into a chat-like, conversational form.
   * **Delete:** Permanently removes the form from your site.
 
-![Form Menu](/images/getting-started/user-interface/unnamed-3.webp)
+### Pin a Form Action
+
+Pin the actions you use often, so you can open them without the menu.
+
+1. Click the **three-dot** menu on a form row.
+2. Point to an action, then click the **pin** icon or press **P**.
+
+![pin a form action from the three-dot menu](/images/getting-started/user-interface/form-menu-pin.webp)
+
+The pinned action appears beside the form title when you hover over the form. To unpin it, open the menu again and click the **pin** icon or press **P**.
+
+![pinned embed action beside the form title](/images/getting-started/user-interface/pinned-form-action.webp)
+
+You can't pin **Duplicate**, **Convert to conversational form**, or **Delete**.
 
 ## Forms Category
 
